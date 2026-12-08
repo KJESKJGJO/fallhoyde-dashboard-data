@@ -1,9 +1,9 @@
 {
   "disclaimer": "Alle signaler under er regelbaserte, systematiske tekniske/kvantitative beregninger basert på historiske kursdata og offentlige nøkkeltall. Dette er IKKE personlig eller lisensiert investeringsrådgivning, og skal ikke tolkes som en anbefaling om å kjøpe eller selge konkrete verdipapirer. Historisk avkastning er ingen garanti for fremtidig avkastning.",
-  "generated_at": "2026-12-05T05:07:30Z",
+  "generated_at": "2026-12-08T05:05:01Z",
   "momentum": {
     "methodology": "Tidsserie- og tverrsnittsmomentum: rangerer alle aksjer i universet etter kursutvikling de siste 63 handelsdagene (~3 måneder). Topp kvartil med positiv avkastning = Kjøp, bunn kvartil = Selg, resten = Hold. Samme lookback-periode og rangeringslogikk som ble brukt i de tidligere backtestede momentum-demoene for norske vekst- og bredt-univers-aksjer.",
-    "generated_at": "2026-12-05T05:07:30Z",
+    "generated_at": "2026-12-08T05:05:01Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -387,7 +387,7 @@
   },
   "kontrarian": {
     "methodology": "Kontrarian/bunnfangst: bruker eksisterende drawdown-tall fra Fallhøyde-beregningen. Aksjer med betydelig fall fra toppen (≤ -40%) som nå handles over sitt 20-dagers glidende snitt og ikke lenger setter nye bunner, flagges som Kjøp-kandidater (tegn til reversering). Aksjer som fortsatt setter nye bunner eller handles under glidende snitt får Vent. Aksjer uten stort fall får ingen signal fra denne strategien.",
-    "generated_at": "2026-12-05T05:07:30Z",
+    "generated_at": "2026-12-08T05:05:01Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -771,7 +771,7 @@
   },
   "teknisk_nyheter": {
     "methodology": "Kombinerer et enkelt teknisk trendsignal (20-dagers glidende snitt vs. 50-dagers - samme SMA-krysningslogikk som i strategies.py) med nyhetsdata fra hendelseslisten. Selskapsspesifikke negative nyheter demper et positivt teknisk signal til Hold; sektordrevne negative bevegelser demper et negativt signal fra Selg til Hold, siden slike fall ofte normaliserer med resten av sektoren.",
-    "generated_at": "2026-12-05T05:07:30Z",
+    "generated_at": "2026-12-08T05:05:01Z",
     "signals": [
       {
         "ticker": "PROT.OL",
@@ -1197,26 +1197,26 @@
   },
   "fundamental": {
     "methodology": "Enkel verdi- og lønnsomhetsscreen basert på nøkkeltall (P/E, resultat per aksje og dividendeavkastning) hentet direkte fra markedsdata. Selskaper med negativt resultat (EPS ≤ 0) flagges Selg uavhengig av kurs. Blant lønnsomme selskaper rangeres de laveste 30% på P/E som Kjøp (billigst), de høyeste 30% som Selg (dyrest), resten Hold. NB: fulle lønnsomhets- og gjeldsnøkkeltall (margin, ROE, D/E) har begrenset historikk-dekning for enkelte Oslo Børs-noterte selskaper i datakilden, så denne strategien bruker kun P/E, EPS-tegn og dividendeavkastning - en forenklet fundamental-screen, ikke en full kvalitetsanalyse.",
-    "generated_at": "2026-12-05T05:07:30Z",
+    "generated_at": "2026-12-08T05:05:01Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
         "navn": "Hunter Group",
         "sektor": "Shipping",
         "label": "Kjøp",
-        "pe": 1.327792973498663,
+        "pe": 1.346859044493071,
         "eps": 16.038,
-        "dividend_yield_pct": 18.61,
-        "rationale": "Lønnsomt selskap (EPS 16.04) med lav prising: P/E 1.3 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 18.6% dividendeavkastning."
+        "dividend_yield_pct": 18.36,
+        "rationale": "Lønnsomt selskap (EPS 16.04) med lav prising: P/E 1.3 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 18.4% dividendeavkastning."
       },
       {
         "ticker": "AKER.OL",
         "navn": "Aker ASA",
         "sektor": "Holding",
         "label": "Kjøp",
-        "pe": 2.817051415182256,
+        "pe": 2.811726176212157,
         "eps": 375.53,
-        "dividend_yield_pct": 5.48,
+        "dividend_yield_pct": 5.49,
         "rationale": "Lønnsomt selskap (EPS 375.53) med lav prising: P/E 2.8 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 5.5% dividendeavkastning."
       },
       {
@@ -1224,49 +1224,49 @@
         "navn": "Okeanis Eco Tankers",
         "sektor": "Shipping",
         "label": "Kjøp",
-        "pe": 4.49016439909297,
+        "pe": 4.629277777777777,
         "eps": 17.69,
-        "dividend_yield_pct": 19.12,
-        "rationale": "Lønnsomt selskap (EPS 17.69) med lav prising: P/E 4.5 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 19.1% dividendeavkastning."
+        "dividend_yield_pct": 18.55,
+        "rationale": "Lønnsomt selskap (EPS 17.69) med lav prising: P/E 4.6 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 18.6% dividendeavkastning."
       },
       {
         "ticker": "BWLPG.OL",
         "navn": "BW LPG",
         "sektor": "Shipping",
         "label": "Kjøp",
-        "pe": 4.8141830065359486,
+        "pe": 4.908941176470588,
         "eps": 26.47,
-        "dividend_yield_pct": 15.17,
-        "rationale": "Lønnsomt selskap (EPS 26.47) med lav prising: P/E 4.8 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 15.2% dividendeavkastning."
+        "dividend_yield_pct": 14.88,
+        "rationale": "Lønnsomt selskap (EPS 26.47) med lav prising: P/E 4.9 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 14.9% dividendeavkastning."
       },
       {
         "ticker": "FRO.OL",
         "navn": "Frontline",
         "sektor": "Shipping",
         "label": "Kjøp",
-        "pe": 5.1568836712913555,
+        "pe": 5.382070437566703,
         "eps": 91.85,
-        "dividend_yield_pct": 12.79,
-        "rationale": "Lønnsomt selskap (EPS 91.85) med lav prising: P/E 5.2 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 12.8% dividendeavkastning."
+        "dividend_yield_pct": 12.26,
+        "rationale": "Lønnsomt selskap (EPS 91.85) med lav prising: P/E 5.4 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 12.3% dividendeavkastning."
       },
       {
         "ticker": "AKSO.OL",
         "navn": "Aker Solutions",
         "sektor": "Oljeservice",
         "label": "Kjøp",
-        "pe": 5.674565560821485,
+        "pe": 5.709320695102685,
         "eps": 5.42,
-        "dividend_yield_pct": 23.94,
-        "rationale": "Lønnsomt selskap (EPS 5.42) med lav prising: P/E 5.7 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 23.9% dividendeavkastning."
+        "dividend_yield_pct": 23.8,
+        "rationale": "Lønnsomt selskap (EPS 5.42) med lav prising: P/E 5.7 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 23.8% dividendeavkastning."
       },
       {
         "ticker": "YAR.OL",
         "navn": "Yara International",
         "sektor": "Industri",
         "label": "Kjøp",
-        "pe": 7.128566787003608,
+        "pe": 7.116816606498194,
         "eps": 54.67,
-        "dividend_yield_pct": 5.62,
+        "dividend_yield_pct": 5.63,
         "rationale": "Lønnsomt selskap (EPS 54.67) med lav prising: P/E 7.1 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 5.6% dividendeavkastning."
       },
       {
@@ -1274,67 +1274,67 @@
         "navn": "Vår Energi",
         "sektor": "Energi",
         "label": "Kjøp",
-        "pe": 7.666116255144033,
+        "pe": 7.79108281893004,
         "eps": 5.58226,
-        "dividend_yield_pct": 11.38,
-        "rationale": "Lønnsomt selskap (EPS 5.58) med lav prising: P/E 7.7 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 11.4% dividendeavkastning."
+        "dividend_yield_pct": 11.2,
+        "rationale": "Lønnsomt selskap (EPS 5.58) med lav prising: P/E 7.8 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 11.2% dividendeavkastning."
       },
       {
         "ticker": "EQNR.OL",
         "navn": "Equinor",
         "sektor": "Energi",
         "label": "Kjøp",
-        "pe": 8.195765072765072,
+        "pe": 8.283776507276505,
         "eps": 45.32,
-        "dividend_yield_pct": 3.73,
-        "rationale": "Lønnsomt selskap (EPS 45.32) med lav prising: P/E 8.2 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 3.7% dividendeavkastning."
+        "dividend_yield_pct": 3.69,
+        "rationale": "Lønnsomt selskap (EPS 45.32) med lav prising: P/E 8.3 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 3.7% dividendeavkastning."
       },
       {
         "ticker": "TEL.OL",
         "navn": "Telenor",
         "sektor": "Telekom",
         "label": "Kjøp",
-        "pe": 9.201651754989676,
+        "pe": 9.270474879559531,
         "eps": 8.35,
-        "dividend_yield_pct": 7.26,
-        "rationale": "Lønnsomt selskap (EPS 8.35) med lav prising: P/E 9.2 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 7.3% dividendeavkastning."
-      },
-      {
-        "ticker": "FLNG",
-        "navn": "Flex LNG",
-        "sektor": "Shipping",
-        "label": "Kjøp",
-        "pe": 9.525210084033615,
-        "eps": 1.96,
-        "dividend_yield_pct": 13.23,
-        "rationale": "Lønnsomt selskap (EPS 1.96) med lav prising: P/E 9.5 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 13.2% dividendeavkastning."
+        "dividend_yield_pct": 7.2,
+        "rationale": "Lønnsomt selskap (EPS 8.35) med lav prising: P/E 9.3 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 7.2% dividendeavkastning."
       },
       {
         "ticker": "AKRBP.OL",
         "navn": "Aker BP",
         "sektor": "Energi",
-        "label": "Hold",
-        "pe": 9.535802985074627,
+        "label": "Kjøp",
+        "pe": 9.624904477611938,
         "eps": 31.14112,
-        "dividend_yield_pct": 7.89,
-        "rationale": "Lønnsomt selskap (EPS 31.14) med P/E 9.5 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "dividend_yield_pct": 7.83,
+        "rationale": "Lønnsomt selskap (EPS 31.14) med lav prising: P/E 9.6 er blant de 11 laveste av 36 lønnsomme aksjer i universet, pluss 7.8% dividendeavkastning."
+      },
+      {
+        "ticker": "FLNG",
+        "navn": "Flex LNG",
+        "sektor": "Shipping",
+        "label": "Hold",
+        "pe": 9.672268907563025,
+        "eps": 1.96,
+        "dividend_yield_pct": 13.03,
+        "rationale": "Lønnsomt selskap (EPS 1.96) med P/E 9.7 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "NHY.OL",
         "navn": "Norsk Hydro",
         "sektor": "Industri",
         "label": "Hold",
-        "pe": 9.92412746585736,
+        "pe": 10.02124430955994,
         "eps": 5.449,
-        "dividend_yield_pct": 4.59,
-        "rationale": "Lønnsomt selskap (EPS 5.45) med P/E 9.9 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "dividend_yield_pct": 4.54,
+        "rationale": "Lønnsomt selskap (EPS 5.45) med P/E 10.0 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "CDLR",
         "navn": "Cadeler",
         "sektor": "Shipping/offshore vind",
         "label": "Hold",
-        "pe": 10.42927648,
+        "pe": 10.408825279999999,
         "eps": 2.51,
         "dividend_yield_pct": 0,
         "rationale": "Lønnsomt selskap (EPS 2.51) med P/E 10.4 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
@@ -1344,19 +1344,19 @@
         "navn": "Odfjell Drilling",
         "sektor": "Oljeservice",
         "label": "Hold",
-        "pe": 11.141041666666668,
+        "pe": 11.252833333333333,
         "eps": 9.39,
-        "dividend_yield_pct": 8.92,
-        "rationale": "Lønnsomt selskap (EPS 9.39) med P/E 11.1 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "dividend_yield_pct": 8.84,
+        "rationale": "Lønnsomt selskap (EPS 9.39) med P/E 11.3 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "WAWI.OL",
         "navn": "Wallenius Wilhelmsen",
         "sektor": "Shipping",
         "label": "Hold",
-        "pe": 11.776181208053691,
+        "pe": 11.762856375838924,
         "eps": 17.06,
-        "dividend_yield_pct": 8.86,
+        "dividend_yield_pct": 8.87,
         "rationale": "Lønnsomt selskap (EPS 17.06) med P/E 11.8 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
@@ -1364,19 +1364,19 @@
         "navn": "DNB",
         "sektor": "Finans",
         "label": "Hold",
-        "pe": 11.994856722997795,
+        "pe": 12.090374724467305,
         "eps": 26.96,
-        "dividend_yield_pct": 5.51,
-        "rationale": "Lønnsomt selskap (EPS 26.96) med P/E 12.0 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "dividend_yield_pct": 5.47,
+        "rationale": "Lønnsomt selskap (EPS 26.96) med P/E 12.1 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "ELO.OL",
         "navn": "Elopak",
         "sektor": "Industri",
         "label": "Hold",
-        "pe": 12.883151997812615,
+        "pe": 12.9415096390813,
         "eps": 2.882,
-        "dividend_yield_pct": 4.71,
+        "dividend_yield_pct": 4.68,
         "rationale": "Lønnsomt selskap (EPS 2.88) med P/E 12.9 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
@@ -1384,19 +1384,19 @@
         "navn": "DNO",
         "sektor": "Energi",
         "label": "Hold",
-        "pe": 13.34483870967742,
+        "pe": 13.417909677419354,
         "eps": 0.17977,
-        "dividend_yield_pct": 7.32,
-        "rationale": "Lønnsomt selskap (EPS 0.18) med P/E 13.3 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "dividend_yield_pct": 7.28,
+        "rationale": "Lønnsomt selskap (EPS 0.18) med P/E 13.4 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "SUBC.OL",
         "navn": "Subsea7",
         "sektor": "Oljeservice",
         "label": "Hold",
-        "pe": 15.573336065573773,
+        "pe": 15.623973770491803,
         "eps": 23.59,
-        "dividend_yield_pct": 5.18,
+        "dividend_yield_pct": 5.16,
         "rationale": "Lønnsomt selskap (EPS 23.59) med P/E 15.6 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
@@ -1404,9 +1404,9 @@
         "navn": "Mowi",
         "sektor": "Sjømat",
         "label": "Hold",
-        "pe": 15.71460324671533,
+        "pe": 15.671561014598542,
         "eps": 10.49,
-        "dividend_yield_pct": 3.63,
+        "dividend_yield_pct": 3.64,
         "rationale": "Lønnsomt selskap (EPS 10.49) med P/E 15.7 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
@@ -1414,7 +1414,7 @@
         "navn": "Orkla",
         "sektor": "Forbruksvarer",
         "label": "Hold",
-        "pe": 16.279411764705884,
+        "pe": 16.294117647058822,
         "eps": 6.48,
         "dividend_yield_pct": 5.42,
         "rationale": "Lønnsomt selskap (EPS 6.48) med P/E 16.3 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
@@ -1424,17 +1424,17 @@
         "navn": "Protector Forsikring",
         "sektor": "Finans",
         "label": "Hold",
-        "pe": 17.440677966101696,
+        "pe": 17.847457627118644,
         "eps": 29.39,
-        "dividend_yield_pct": 4.28,
-        "rationale": "Lønnsomt selskap (EPS 29.39) med P/E 17.4 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "dividend_yield_pct": 4.18,
+        "rationale": "Lønnsomt selskap (EPS 29.39) med P/E 17.8 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "BAKKA.OL",
         "navn": "Bakkafrost",
         "sektor": "Sjømat",
         "label": "Hold",
-        "pe": 19.20438491547464,
+        "pe": 19.20806501950585,
         "eps": 9.95178,
         "dividend_yield_pct": 1.19,
         "rationale": "Lønnsomt selskap (EPS 9.95) med P/E 19.2 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
@@ -1444,7 +1444,7 @@
         "navn": "Storebrand",
         "sektor": "Finans",
         "label": "Hold",
-        "pe": 19.508041627246925,
+        "pe": 19.526963103122046,
         "eps": 10.7,
         "dividend_yield_pct": 2.62,
         "rationale": "Lønnsomt selskap (EPS 10.70) med P/E 19.5 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
@@ -1454,50 +1454,50 @@
         "navn": "Scatec",
         "sektor": "Fornybar energi",
         "label": "Hold",
-        "pe": -11.861325886800406,
+        "pe": -12.111592618448611,
         "eps": 1.68112,
         "dividend_yield_pct": 0,
-        "rationale": "Lønnsomt selskap (EPS 1.68) med P/E -11.9 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "rationale": "Lønnsomt selskap (EPS 1.68) med P/E -12.1 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "GJF.OL",
         "navn": "Gjensidige",
         "sektor": "Finans",
         "label": "Selg",
-        "pe": 19.835953520164047,
+        "pe": 20.1367053998633,
         "eps": 13.6,
-        "dividend_yield_pct": 5.0,
-        "rationale": "Lønnsomt (EPS 13.60), men høyt priset: P/E 19.8 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
-      },
-      {
-        "ticker": "SALM.OL",
-        "navn": "SalMar",
-        "sektor": "Sjømat",
-        "label": "Selg",
-        "pe": 23.812474184221394,
-        "eps": 17.27,
-        "dividend_yield_pct": 1.73,
-        "rationale": "Lønnsomt (EPS 17.27), men høyt priset: P/E 23.8 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "dividend_yield_pct": 4.92,
+        "rationale": "Lønnsomt (EPS 13.60), men høyt priset: P/E 20.1 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "TOM.OL",
         "navn": "Tomra Systems",
         "sektor": "Industri",
         "label": "Selg",
-        "pe": 23.86615146500778,
+        "pe": 23.424970160186625,
         "eps": 2.13248,
-        "dividend_yield_pct": 2.61,
-        "rationale": "Lønnsomt (EPS 2.13), men høyt priset: P/E 23.9 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "dividend_yield_pct": 2.65,
+        "rationale": "Lønnsomt (EPS 2.13), men høyt priset: P/E 23.4 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+      },
+      {
+        "ticker": "SALM.OL",
+        "navn": "SalMar",
+        "sektor": "Sjømat",
+        "label": "Selg",
+        "pe": 23.79182156133829,
+        "eps": 17.27,
+        "dividend_yield_pct": 1.74,
+        "rationale": "Lønnsomt (EPS 17.27), men høyt priset: P/E 23.8 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "KIT.OL",
         "navn": "Kitron",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": 24.29063629142857,
+        "pe": 23.94847110857143,
         "eps": 3.881,
-        "dividend_yield_pct": 0.77,
-        "rationale": "Lønnsomt (EPS 3.88), men høyt priset: P/E 24.3 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "dividend_yield_pct": 0.78,
+        "rationale": "Lønnsomt (EPS 3.88), men høyt priset: P/E 23.9 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "ELMRA.OL",
@@ -1510,71 +1510,71 @@
         "rationale": "Lønnsomt (EPS 1.90), men høyt priset: P/E 25.9 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
-        "ticker": "TGS.OL",
-        "navn": "TGS",
-        "sektor": "Oljeservice",
-        "label": "Selg",
-        "pe": 31.918752844788347,
-        "eps": 3.5732,
-        "dividend_yield_pct": 4.21,
-        "rationale": "Lønnsomt (EPS 3.57), men høyt priset: P/E 31.9 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
-      },
-      {
         "ticker": "AUTO.OL",
         "navn": "AutoStore",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": 32.82264940239045,
+        "pe": 32.255737051792835,
         "eps": 0.37524,
         "dividend_yield_pct": 0,
-        "rationale": "Lønnsomt (EPS 0.38), men høyt priset: P/E 32.8 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "rationale": "Lønnsomt (EPS 0.38), men høyt priset: P/E 32.3 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+      },
+      {
+        "ticker": "TGS.OL",
+        "navn": "TGS",
+        "sektor": "Oljeservice",
+        "label": "Selg",
+        "pe": 32.90275830678197,
+        "eps": 3.5732,
+        "dividend_yield_pct": 4.09,
+        "rationale": "Lønnsomt (EPS 3.57), men høyt priset: P/E 32.9 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "LSG.OL",
         "navn": "Lerøy Seafood",
         "sektor": "Sjømat",
         "label": "Selg",
-        "pe": 35.728,
+        "pe": 35.952,
         "eps": 1.9,
-        "dividend_yield_pct": 5.6,
-        "rationale": "Lønnsomt (EPS 1.90), men høyt priset: P/E 35.7 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "dividend_yield_pct": 5.56,
+        "rationale": "Lønnsomt (EPS 1.90), men høyt priset: P/E 36.0 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "KOG.OL",
         "navn": "Kongsberg Gruppen",
         "sektor": "Forsvar/industri",
         "label": "Selg",
-        "pe": 47.97530864197532,
+        "pe": 48.2962962962963,
         "eps": 7.13,
-        "dividend_yield_pct": 1.47,
-        "rationale": "Lønnsomt (EPS 7.13), men høyt priset: P/E 48.0 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "dividend_yield_pct": 1.46,
+        "rationale": "Lønnsomt (EPS 7.13), men høyt priset: P/E 48.3 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "BRG.OL",
         "navn": "Borregaard",
         "sektor": "Industri",
         "label": "Selg",
-        "pe": 56.44444444444445,
+        "pe": 57.33333333333334,
         "eps": 2.59649,
-        "dividend_yield_pct": 3.12,
-        "rationale": "Lønnsomt (EPS 2.60), men høyt priset: P/E 56.4 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "dividend_yield_pct": 3.07,
+        "rationale": "Lønnsomt (EPS 2.60), men høyt priset: P/E 57.3 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "NOD.OL",
         "navn": "Nordic Semiconductor",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": 64.65749202975557,
+        "pe": 65.26815444562523,
         "eps": 2.6664,
         "dividend_yield_pct": 0,
-        "rationale": "Lønnsomt (EPS 2.67), men høyt priset: P/E 64.7 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
+        "rationale": "Lønnsomt (EPS 2.67), men høyt priset: P/E 65.3 er blant de 11 høyeste av 36 lønnsomme aksjer i universet."
       },
       {
         "ticker": "HPUR.OL",
         "navn": "Hexagon Purus",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": -0.12788497919031402,
+        "pe": -0.09950813469542187,
         "eps": -6.095,
         "dividend_yield_pct": 0,
         "rationale": "Negativt resultat per aksje (EPS -6.09) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
@@ -1584,9 +1584,9 @@
         "navn": "Grieg Seafood",
         "sektor": "Sjømat",
         "label": "Selg",
-        "pe": -22.371134020618562,
+        "pe": -22.082474226804134,
         "eps": -1.91843,
-        "dividend_yield_pct": 164.23,
+        "dividend_yield_pct": 166.37,
         "rationale": "Negativt resultat per aksje (EPS -1.92) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
       },
       {
@@ -1594,7 +1594,7 @@
         "navn": "Nel",
         "sektor": "Fornybar energi",
         "label": "Selg",
-        "pe": -2.704567407202981,
+        "pe": -2.74872360976956,
         "eps": -0.72987,
         "dividend_yield_pct": 0,
         "rationale": "Negativt resultat per aksje (EPS -0.73) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
@@ -1604,7 +1604,7 @@
         "navn": "poLight",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": -25.660377358490564,
+        "pe": -26.679245283018865,
         "eps": -0.52784,
         "dividend_yield_pct": 0,
         "rationale": "Negativt resultat per aksje (EPS -0.53) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
@@ -1614,7 +1614,7 @@
         "navn": "Nordic Halibut",
         "sektor": "Sjømat",
         "label": "Selg",
-        "pe": -49.87070557813078,
+        "pe": -47.28481714074623,
         "eps": -1.0486,
         "dividend_yield_pct": 0,
         "rationale": "Negativt resultat per aksje (EPS -1.05) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
@@ -1623,13 +1623,13 @@
   },
   "risikofilter": {
     "methodology": "Strategi-Match med Risiko-filter: strategi-score summerer +25 poeng for hver av de 4 strategiene (momentum, kontrarian, teknisk+nyheter, fundamental) som gir Kjøp-signal (0-100). Risiko-score summerer +25 poeng per utløst risikofaktor (0-100): (a) teknisk strekk - kurs >15% over 20- eller 50-dagers glidende snitt (fanger momentum-/teknisk-overreaksjon); (b) syklisk/spekulativ risiko - P/E under 4 kombinert med >40% avkastning siste 3 måneder (fanger P/E-blindhet der ekstremt lav P/E skyldes forbigående marginer, ikke sunn verdsettelse); (c) likviditetsrisiko - likviditetsgrad (omløpsmidler/kortsiktig gjeld) under 1.2, ekskludert for bank/forsikring der målet ikke er meningsfullt; (d) juridisk/nyhetsflagg - nøkkelordsøk ('rettssak', 'disputt', 'krangel' m.fl.) i nyheter og hendelser (fanger positiv-sentiment-skjevheten i ren RSS-basert nyhetsscoring). En høy strategi-score kombinert med en høy risiko-score betyr at aksjen utløser kjøpssignaler i modellene, men har underliggende risikofaktorer som modellene isolert sett ikke fanger opp - IKKE personlig eller lisensiert investeringsrådgivning. To supplerende faktorer vises i tillegg for alle aksjer, men teller ikke i risiko-scoren over (den forblir 0-100 basert på de 4 faktorene over): (e) shortsalg - minst én aktiv, meldepliktig shortposisjon (≥0,5%) registrert i Finanstilsynets offentlige shortregister (SSR) akkurat nå; (f) volumavvik - siste handelsdags volum ≥2,5x 20-dagers snittvolum kombinert med kursfall samme dag.",
-    "generated_at": "2026-12-05T05:07:30Z",
+    "generated_at": "2026-12-08T05:05:01Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
         "navn": "Hunter Group",
         "sektor": "Shipping",
-        "siste_kurs": 21.65,
+        "siste_kurs": 21.95,
         "strategi_score": 100,
         "risiko_score": 50,
         "status": "STRATEGI_MATCH_MED_HOY_RISIKO",
@@ -1653,7 +1653,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": true,
             "forklaring": "Ekstremt lav P/E (1.3) kombinert med kraftig kursoppgang siste 3 måneder (+53.3%) - typisk mønster for syklisk/spekulativ overreaksjon der lav P/E kan skyldes forbigående høye marginer, ikke varig inntjeningsevne.",
-            "verdi_pe": 1.327792973498663,
+            "verdi_pe": 1.346859044493071,
             "verdi_avkastning_3m_pct": 53.33,
             "telles_i_score": true
           },
@@ -1689,9 +1689,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.35,
-            "kursendring_pct": -4.8
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.39,
+            "kursendring_pct": 1.4
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 4 av 4 modeller (strategi-score 100). Samtidig er risiko-scoren 50/100 pga.: Teknisk strekk (overopphetet), Syklisk/spekulativ lav P/E. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -1700,7 +1700,7 @@
         "ticker": "FRO.OL",
         "navn": "Frontline",
         "sektor": "Shipping",
-        "siste_kurs": 471.7,
+        "siste_kurs": 489.1,
         "strategi_score": 75,
         "risiko_score": 0,
         "status": "STRATEGI_MATCH_LAV_RISIKO",
@@ -1723,7 +1723,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 5.1568836712913555,
+            "verdi_pe": 5.382070437566703,
             "verdi_avkastning_3m_pct": 10.47,
             "telles_i_score": true
           },
@@ -1759,9 +1759,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.73,
-            "kursendring_pct": 1.0
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.95,
+            "kursendring_pct": 3.7
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 3 av 4 modeller (strategi-score 75) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -1770,7 +1770,7 @@
         "ticker": "KOG.OL",
         "navn": "Kongsberg Gruppen",
         "sektor": "Forsvar/industri",
-        "siste_kurs": 388.6,
+        "siste_kurs": 391.2,
         "strategi_score": 50,
         "risiko_score": 50,
         "status": "SVAKT_SIGNAL_HOY_RISIKO",
@@ -1792,7 +1792,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 47.97530864197532,
+            "verdi_pe": 48.2962962962963,
             "verdi_avkastning_3m_pct": 29.02,
             "telles_i_score": true
           },
@@ -1828,9 +1828,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.9,
-            "kursendring_pct": 1.0
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.76,
+            "kursendring_pct": 0.7
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 2 av 4 modeller (strategi-score 50). Samtidig er risiko-scoren 50/100 pga.: Teknisk strekk (overopphetet), Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -1839,7 +1839,7 @@
         "ticker": "SUBC.OL",
         "navn": "Subsea7",
         "sektor": "Oljeservice",
-        "siste_kurs": 376.6,
+        "siste_kurs": 377.6,
         "strategi_score": 50,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -1861,7 +1861,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 15.573336065573773,
+            "verdi_pe": 15.623973770491803,
             "verdi_avkastning_3m_pct": 16.09,
             "telles_i_score": true
           },
@@ -1897,9 +1897,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.79,
-            "kursendring_pct": -1.2
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,5x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.53,
+            "kursendring_pct": 0.3
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 2 av 4 modeller (strategi-score 50). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -1908,7 +1908,7 @@
         "ticker": "ORK.OL",
         "navn": "Orkla",
         "sektor": "Forbruksvarer",
-        "siste_kurs": 110.7,
+        "siste_kurs": 110.8,
         "strategi_score": 50,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -1930,7 +1930,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 16.279411764705884,
+            "verdi_pe": 16.294117647058822,
             "verdi_avkastning_3m_pct": 19.42,
             "telles_i_score": true
           },
@@ -1966,9 +1966,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.67,
-            "kursendring_pct": 1.0
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.58,
+            "kursendring_pct": 0.1
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 2 av 4 modeller (strategi-score 50). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -1977,7 +1977,7 @@
         "ticker": "ECO",
         "navn": "Okeanis Eco Tankers",
         "sektor": "Shipping",
-        "siste_kurs": 80.22,
+        "siste_kurs": 84.42,
         "strategi_score": 50,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -1999,7 +1999,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 4.49016439909297,
+            "verdi_pe": 4.629277777777777,
             "verdi_avkastning_3m_pct": 12.31,
             "telles_i_score": true
           },
@@ -2035,9 +2035,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
             "volum_multiplikator": 0.85,
-            "kursendring_pct": 0.3
+            "kursendring_pct": 5.2
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 2 av 4 modeller (strategi-score 50). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2046,7 +2046,7 @@
         "ticker": "MOWI.OL",
         "navn": "Mowi",
         "sektor": "Sjømat",
-        "siste_kurs": 231.2,
+        "siste_kurs": 231.0,
         "strategi_score": 50,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2068,7 +2068,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 15.71460324671533,
+            "verdi_pe": 15.671561014598542,
             "verdi_avkastning_3m_pct": 12.34,
             "telles_i_score": true
           },
@@ -2104,9 +2104,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.01,
-            "kursendring_pct": 1.4
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.69,
+            "kursendring_pct": -0.1
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 2 av 4 modeller (strategi-score 50). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2115,7 +2115,7 @@
         "ticker": "PROT.OL",
         "navn": "Protector Forsikring",
         "sektor": "Finans",
-        "siste_kurs": 514.5,
+        "siste_kurs": 526.5,
         "strategi_score": 50,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2137,7 +2137,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 17.440677966101696,
+            "verdi_pe": 17.847457627118644,
             "verdi_avkastning_3m_pct": 10.6,
             "telles_i_score": true
           },
@@ -2173,9 +2173,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,5x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.52,
-            "kursendring_pct": 2.6
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.32,
+            "kursendring_pct": 2.3
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 2 av 4 modeller (strategi-score 50) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -2184,7 +2184,7 @@
         "ticker": "WAWI.OL",
         "navn": "Wallenius Wilhelmsen",
         "sektor": "Shipping",
-        "siste_kurs": 173.9,
+        "siste_kurs": 173.6,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2205,7 +2205,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 11.776181208053691,
+            "verdi_pe": 11.762856375838924,
             "verdi_avkastning_3m_pct": 4.7,
             "telles_i_score": true
           },
@@ -2241,9 +2241,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.05,
-            "kursendring_pct": 1.3
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,1x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.06,
+            "kursendring_pct": -0.2
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2252,7 +2252,7 @@
         "ticker": "AKSO.OL",
         "navn": "Aker Solutions",
         "sektor": "Oljeservice",
-        "siste_kurs": 35.92,
+        "siste_kurs": 36.14,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2273,7 +2273,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 5.674565560821485,
+            "verdi_pe": 5.709320695102685,
             "verdi_avkastning_3m_pct": -14.15,
             "telles_i_score": true
           },
@@ -2309,9 +2309,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.87,
-            "kursendring_pct": -1.2
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.29,
+            "kursendring_pct": 0.6
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko, Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2320,7 +2320,7 @@
         "ticker": "TGS.OL",
         "navn": "TGS",
         "sektor": "Oljeservice",
-        "siste_kurs": 139.0,
+        "siste_kurs": 143.2,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2341,7 +2341,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 31.918752844788347,
+            "verdi_pe": 32.90275830678197,
             "verdi_avkastning_3m_pct": -0.64,
             "telles_i_score": true
           },
@@ -2377,9 +2377,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.58,
-            "kursendring_pct": -0.4
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.33,
+            "kursendring_pct": 3.0
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko, Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2388,7 +2388,7 @@
         "ticker": "SCATC.OL",
         "navn": "Scatec",
         "sektor": "Fornybar energi",
-        "siste_kurs": 90.05,
+        "siste_kurs": 91.95,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2409,7 +2409,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -11.861325886800406,
+            "verdi_pe": -12.111592618448611,
             "verdi_avkastning_3m_pct": -13.91,
             "telles_i_score": true
           },
@@ -2435,8 +2435,8 @@
             "faktor": "shortsalg",
             "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
             "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (5,41% akkumulert), meldt av: CAPITAL FUND MANAGEMENT (0,9%), JPMORGAN ASSET MANAGEMENT (UK) LIMITED (3%), PLATO INVESTMENT MANAGEMENT LIMITED (0,5%), Acadian Asset Management LLC (1,01%).",
-            "akkumulert_short_pct": 5.41,
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (5,58% akkumulert), meldt av: CAPITAL FUND MANAGEMENT (0,9%), JPMORGAN ASSET MANAGEMENT (UK) LIMITED (3,17%), PLATO INVESTMENT MANAGEMENT LIMITED (0,5%), Acadian Asset Management LLC (1,01%).",
+            "akkumulert_short_pct": 5.58,
             "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0010715139",
             "telles_i_score": false
           },
@@ -2445,9 +2445,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.85,
-            "kursendring_pct": 0.1
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.98,
+            "kursendring_pct": 2.1
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko, Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2456,7 +2456,7 @@
         "ticker": "TEL.OL",
         "navn": "Telenor",
         "sektor": "Telekom",
-        "siste_kurs": 133.7,
+        "siste_kurs": 134.7,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2477,7 +2477,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 9.201651754989676,
+            "verdi_pe": 9.270474879559531,
             "verdi_avkastning_3m_pct": -0.45,
             "telles_i_score": true
           },
@@ -2513,9 +2513,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.87,
-            "kursendring_pct": 0.5
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.59,
+            "kursendring_pct": 0.7
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Juridisk/nyhetsflagg. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2524,7 +2524,7 @@
         "ticker": "DNO.OL",
         "navn": "DNO",
         "sektor": "Energi",
-        "siste_kurs": 20.5,
+        "siste_kurs": 20.6,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2545,7 +2545,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 13.34483870967742,
+            "verdi_pe": 13.417909677419354,
             "verdi_avkastning_3m_pct": 10.81,
             "telles_i_score": true
           },
@@ -2581,9 +2581,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.68,
-            "kursendring_pct": -0.4
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.6,
+            "kursendring_pct": 0.5
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2592,7 +2592,7 @@
         "ticker": "EQNR.OL",
         "navn": "Equinor",
         "sektor": "Energi",
-        "siste_kurs": 390.7,
+        "siste_kurs": 394.7,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2613,7 +2613,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 8.195765072765072,
+            "verdi_pe": 8.283776507276505,
             "verdi_avkastning_3m_pct": -1.96,
             "telles_i_score": true
           },
@@ -2649,9 +2649,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.81,
-            "kursendring_pct": -1.0
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.72,
+            "kursendring_pct": 1.0
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2660,7 +2660,7 @@
         "ticker": "ODL.OL",
         "navn": "Odfjell Drilling",
         "sektor": "Oljeservice",
-        "siste_kurs": 106.0,
+        "siste_kurs": 107.0,
         "strategi_score": 25,
         "risiko_score": 25,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2681,7 +2681,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 11.141041666666668,
+            "verdi_pe": 11.252833333333333,
             "verdi_avkastning_3m_pct": 8.94,
             "telles_i_score": true
           },
@@ -2717,18 +2717,86 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.83,
-            "kursendring_pct": -1.1
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.92,
+            "kursendring_pct": 0.9
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko. Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
       },
       {
+        "ticker": "AKRBP.OL",
+        "navn": "Aker BP",
+        "sektor": "Energi",
+        "siste_kurs": 319.4,
+        "strategi_score": 25,
+        "risiko_score": 25,
+        "status": "SVAKT_SIGNAL_LAV_RISIKO",
+        "strategier_med_kjop": [
+          "fundamental"
+        ],
+        "risikofaktorer": [
+          {
+            "faktor": "teknisk_strekk",
+            "navn": "Teknisk strekk (overopphetet)",
+            "utlost": false,
+            "forklaring": "Kursen ligger innenfor normal avstand (≤15%) til både 20- og 50-dagers glidende snitt.",
+            "verdi_pct": null,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "syklisk_pe",
+            "navn": "Syklisk/spekulativ lav P/E",
+            "utlost": false,
+            "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
+            "verdi_pe": 9.624904477611938,
+            "verdi_avkastning_3m_pct": -12.18,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "likviditet",
+            "navn": "Likviditetsrisiko",
+            "utlost": true,
+            "forklaring": "Likviditetsgrad på 1.17 er under 1.2 - omløpsmidlene dekker ikke kortsiktig gjeld med god margin.",
+            "verdi_current_ratio": 1.165,
+            "ekskludert_sektor": false,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "juridisk_nyhet",
+            "navn": "Juridisk/nyhetsflagg",
+            "utlost": false,
+            "forklaring": "Ingen juridisk/tvist-relaterte nøkkelord funnet i nyheter eller hendelser.",
+            "kilde_tittel": null,
+            "kilde_url": null,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "shortsalg",
+            "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
+            "utlost": true,
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (1,01% akkumulert), meldt av: KGH LTD. (1,01%).",
+            "akkumulert_short_pct": 1.01,
+            "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0010345853",
+            "telles_i_score": false
+          },
+          {
+            "faktor": "volumavvik",
+            "navn": "Unormalt handelsvolum",
+            "telles_i_score": false,
+            "utlost": false,
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.44,
+            "kursendring_pct": 0.9
+          }
+        ],
+        "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 25/100 pga.: Likviditetsrisiko, Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
+      },
+      {
         "ticker": "NEL.OL",
         "navn": "Nel",
         "sektor": "Fornybar energi",
-        "siste_kurs": 1.96,
+        "siste_kurs": 1.992,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2749,7 +2817,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -2.704567407202981,
+            "verdi_pe": -2.74872360976956,
             "verdi_avkastning_3m_pct": -6.67,
             "telles_i_score": true
           },
@@ -2775,8 +2843,8 @@
             "faktor": "shortsalg",
             "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
             "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (2,28% akkumulert), meldt av: QUBE RESEARCH & TECHNOLOGIES LIMITED (1,69%), Tages Capital LLP (0,59%).",
-            "akkumulert_short_pct": 2.28,
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (2,29% akkumulert), meldt av: QUBE RESEARCH & TECHNOLOGIES LIMITED (1,7%), Tages Capital LLP (0,59%).",
+            "akkumulert_short_pct": 2.29,
             "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0010081235",
             "telles_i_score": false
           },
@@ -2785,9 +2853,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.93,
-            "kursendring_pct": 0.0
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.56,
+            "kursendring_pct": 1.5
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2796,7 +2864,7 @@
         "ticker": "AUTO.OL",
         "navn": "AutoStore",
         "sektor": "Teknologi",
-        "siste_kurs": 16.33,
+        "siste_kurs": 16.04,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2817,7 +2885,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 32.82264940239045,
+            "verdi_pe": 32.255737051792835,
             "verdi_avkastning_3m_pct": -2.27,
             "telles_i_score": true
           },
@@ -2853,9 +2921,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.82,
-            "kursendring_pct": -1.6
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.68,
+            "kursendring_pct": -1.8
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -2864,7 +2932,7 @@
         "ticker": "PLT.OL",
         "navn": "poLight",
         "sektor": "Teknologi",
-        "siste_kurs": 13.6,
+        "siste_kurs": 14.14,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2885,7 +2953,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -25.660377358490564,
+            "verdi_pe": -26.679245283018865,
             "verdi_avkastning_3m_pct": -6.08,
             "telles_i_score": true
           },
@@ -2921,9 +2989,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.38,
-            "kursendring_pct": -0.6
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.7,
+            "kursendring_pct": 4.0
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -2932,7 +3000,7 @@
         "ticker": "BWLPG.OL",
         "navn": "BW LPG",
         "sektor": "Shipping",
-        "siste_kurs": 219.0,
+        "siste_kurs": 223.2,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -2953,7 +3021,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 4.8141830065359486,
+            "verdi_pe": 4.908941176470588,
             "verdi_avkastning_3m_pct": -0.18,
             "telles_i_score": true
           },
@@ -2989,9 +3057,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.59,
-            "kursendring_pct": -0.4
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.8,
+            "kursendring_pct": 1.9
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -3000,7 +3068,7 @@
         "ticker": "ELO.OL",
         "navn": "Elopak",
         "sektor": "Industri",
-        "siste_kurs": 37.95,
+        "siste_kurs": 38.2,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3021,7 +3089,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 12.883151997812615,
+            "verdi_pe": 12.9415096390813,
             "verdi_avkastning_3m_pct": 3.27,
             "telles_i_score": true
           },
@@ -3057,9 +3125,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.79,
-            "kursendring_pct": 1.1
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.88,
+            "kursendring_pct": 0.7
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -3068,7 +3136,7 @@
         "ticker": "SALM.OL",
         "navn": "SalMar",
         "sektor": "Sjømat",
-        "siste_kurs": 576.5,
+        "siste_kurs": 576.0,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3089,7 +3157,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 23.812474184221394,
+            "verdi_pe": 23.79182156133829,
             "verdi_avkastning_3m_pct": 2.58,
             "telles_i_score": true
           },
@@ -3115,8 +3183,8 @@
             "faktor": "shortsalg",
             "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
             "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (0,61% akkumulert), meldt av: JPMORGAN ASSET MANAGEMENT (UK) LIMITED (0,61%).",
-            "akkumulert_short_pct": 0.61,
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (0,76% akkumulert), meldt av: JPMORGAN ASSET MANAGEMENT (UK) LIMITED (0,76%).",
+            "akkumulert_short_pct": 0.76,
             "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0010310956",
             "telles_i_score": false
           },
@@ -3125,9 +3193,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,5x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.46,
-            "kursendring_pct": 0.8
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.98,
+            "kursendring_pct": -0.1
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -3136,7 +3204,7 @@
         "ticker": "LSG.OL",
         "navn": "Lerøy Seafood",
         "sektor": "Sjømat",
-        "siste_kurs": 44.66,
+        "siste_kurs": 44.94,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3157,7 +3225,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 35.728,
+            "verdi_pe": 35.952,
             "verdi_avkastning_3m_pct": 1.32,
             "telles_i_score": true
           },
@@ -3193,9 +3261,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.76,
-            "kursendring_pct": 0.9
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.9,
+            "kursendring_pct": 0.6
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -3204,7 +3272,7 @@
         "ticker": "VAR.OL",
         "navn": "Vår Energi",
         "sektor": "Energi",
-        "siste_kurs": 44.31,
+        "siste_kurs": 45.01,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3225,7 +3293,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 7.666116255144033,
+            "verdi_pe": 7.79108281893004,
             "verdi_avkastning_3m_pct": -13.96,
             "telles_i_score": true
           },
@@ -3261,9 +3329,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.61,
-            "kursendring_pct": -1.3
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.75,
+            "kursendring_pct": 1.6
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
@@ -3272,7 +3340,7 @@
         "ticker": "YAR.OL",
         "navn": "Yara International",
         "sektor": "Industri",
-        "siste_kurs": 391.4,
+        "siste_kurs": 390.6,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3293,7 +3361,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 7.128566787003608,
+            "verdi_pe": 7.116816606498194,
             "verdi_avkastning_3m_pct": -16.53,
             "telles_i_score": true
           },
@@ -3319,7 +3387,7 @@
             "faktor": "shortsalg",
             "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
             "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (1,31% akkumulert), meldt av: BLACKROCK ADVISORS, LLC (0,8%), BLACKROCK FINANCIAL MANAGEMENT INC. (0,51%).",
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (1,31% akkumulert), meldt av: BLACKROCK FINANCIAL MANAGEMENT INC. (0,51%), BLACKROCK ADVISORS, LLC (0,8%).",
             "akkumulert_short_pct": 1.31,
             "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0010208051",
             "telles_i_score": false
@@ -3329,86 +3397,18 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.58,
-            "kursendring_pct": -0.3
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.8,
+            "kursendring_pct": -0.2
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25). Samtidig er risiko-scoren 0/100 pga.: Meldepliktig shortposisjon (Finanstilsynet). Bør vurderes med forsiktighet og eventuelt kun som en kortsiktig trading-case."
       },
       {
-        "ticker": "FLNG",
-        "navn": "Flex LNG",
-        "sektor": "Shipping",
-        "siste_kurs": 22.67,
-        "strategi_score": 25,
-        "risiko_score": 0,
-        "status": "SVAKT_SIGNAL_LAV_RISIKO",
-        "strategier_med_kjop": [
-          "fundamental"
-        ],
-        "risikofaktorer": [
-          {
-            "faktor": "teknisk_strekk",
-            "navn": "Teknisk strekk (overopphetet)",
-            "utlost": false,
-            "forklaring": "Kursen ligger innenfor normal avstand (≤15%) til både 20- og 50-dagers glidende snitt.",
-            "verdi_pct": null,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "syklisk_pe",
-            "navn": "Syklisk/spekulativ lav P/E",
-            "utlost": false,
-            "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 9.525210084033615,
-            "verdi_avkastning_3m_pct": -28.05,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "likviditet",
-            "navn": "Likviditetsrisiko",
-            "utlost": false,
-            "forklaring": "Likviditetsgrad på 2.61 er over 1.2 - grei kortsiktig betalingsevne.",
-            "verdi_current_ratio": 2.611,
-            "ekskludert_sektor": false,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "juridisk_nyhet",
-            "navn": "Juridisk/nyhetsflagg",
-            "utlost": false,
-            "forklaring": "Ingen juridisk/tvist-relaterte nøkkelord funnet i nyheter eller hendelser.",
-            "kilde_tittel": null,
-            "kilde_url": null,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "shortsalg",
-            "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
-            "utlost": false,
-            "forklaring": "Ingen aktive, meldepliktige shortposisjoner (≥ 0,5%) registrert akkurat nå (siste registrerte hendelse i registeret: 2025-08-27).",
-            "akkumulert_short_pct": 0.0,
-            "kilde": "https://ssr.finanstilsynet.no/Home/Details/BMG359472021",
-            "telles_i_score": false
-          },
-          {
-            "faktor": "volumavvik",
-            "navn": "Unormalt handelsvolum",
-            "telles_i_score": false,
-            "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.71,
-            "kursendring_pct": -0.7
-          }
-        ],
-        "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
-      },
-      {
         "ticker": "GJF.OL",
         "navn": "Gjensidige",
         "sektor": "Finans",
-        "siste_kurs": 290.2,
+        "siste_kurs": 294.6,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3429,7 +3429,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 19.835953520164047,
+            "verdi_pe": 20.1367053998633,
             "verdi_avkastning_3m_pct": 4.46,
             "telles_i_score": true
           },
@@ -3465,9 +3465,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.79,
-            "kursendring_pct": 1.6
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.71,
+            "kursendring_pct": 1.5
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -3476,7 +3476,7 @@
         "ticker": "AKER.OL",
         "navn": "Aker ASA",
         "sektor": "Holding",
-        "siste_kurs": 1058.0,
+        "siste_kurs": 1056.0,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3497,7 +3497,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "Svært lav P/E (2.8), men uten den kraftige kursoppgangen (>40% siste 3 mnd) som ville indikert syklisk overreaksjon.",
-            "verdi_pe": 2.817051415182256,
+            "verdi_pe": 2.811726176212157,
             "verdi_avkastning_3m_pct": -34.85,
             "telles_i_score": true
           },
@@ -3533,9 +3533,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.71,
-            "kursendring_pct": -1.5
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.41,
+            "kursendring_pct": -0.2
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -3544,7 +3544,7 @@
         "ticker": "DNB.OL",
         "navn": "DNB",
         "sektor": "Finans",
-        "siste_kurs": 326.5,
+        "siste_kurs": 329.1,
         "strategi_score": 25,
         "risiko_score": 0,
         "status": "SVAKT_SIGNAL_LAV_RISIKO",
@@ -3565,7 +3565,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 11.994856722997795,
+            "verdi_pe": 12.090374724467305,
             "verdi_avkastning_3m_pct": 1.84,
             "telles_i_score": true
           },
@@ -3601,9 +3601,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.95,
-            "kursendring_pct": 0.3
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,6x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.65,
+            "kursendring_pct": 0.8
           }
         ],
         "automatisk_vurdering": "Aksjen utløser kjøpssignal i 1 av 4 modeller (strategi-score 25) uten at noen av de 4 risikofaktorene slår ut (risiko-score 0) - et relativt rent signal."
@@ -3612,7 +3612,7 @@
         "ticker": "CDLR",
         "navn": "Cadeler",
         "sektor": "Shipping/offshore vind",
-        "siste_kurs": 5.62,
+        "siste_kurs": 5.6,
         "strategi_score": 0,
         "risiko_score": 25,
         "status": "INGEN_MATCH",
@@ -3631,7 +3631,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 10.42927648,
+            "verdi_pe": 10.408825279999999,
             "verdi_avkastning_3m_pct": -77.46,
             "telles_i_score": true
           },
@@ -3667,9 +3667,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.99,
-            "kursendring_pct": -76.5
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.29,
+            "kursendring_pct": -0.4
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for CDLR nå. Risikobildet viser i tillegg: Likviditetsrisiko, Meldepliktig shortposisjon (Finanstilsynet)."
@@ -3678,7 +3678,7 @@
         "ticker": "NOHAL.OL",
         "navn": "Nordic Halibut",
         "sektor": "Sjømat",
-        "siste_kurs": 27.0,
+        "siste_kurs": 25.6,
         "strategi_score": 0,
         "risiko_score": 25,
         "status": "INGEN_MATCH",
@@ -3697,7 +3697,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -49.87070557813078,
+            "verdi_pe": -47.28481714074623,
             "verdi_avkastning_3m_pct": -5.59,
             "telles_i_score": true
           },
@@ -3733,9 +3733,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.02,
-            "kursendring_pct": 0.0
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.01,
+            "kursendring_pct": -5.2
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for NOHAL.OL nå. Risikobildet viser i tillegg: Likviditetsrisiko."
@@ -3744,7 +3744,7 @@
         "ticker": "NHY.OL",
         "navn": "Norsk Hydro",
         "sektor": "Industri",
-        "siste_kurs": 65.4,
+        "siste_kurs": 66.04,
         "strategi_score": 0,
         "risiko_score": 25,
         "status": "INGEN_MATCH",
@@ -3763,7 +3763,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 9.92412746585736,
+            "verdi_pe": 10.02124430955994,
             "verdi_avkastning_3m_pct": -30.43,
             "telles_i_score": true
           },
@@ -3799,9 +3799,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,9x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.92,
-            "kursendring_pct": -1.3
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.74,
+            "kursendring_pct": 1.0
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for NHY.OL nå. Risikobildet viser i tillegg: Juridisk/nyhetsflagg."
@@ -3873,76 +3873,10 @@
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for ELMRA.OL nå. Risikobildet viser i tillegg: Likviditetsrisiko."
       },
       {
-        "ticker": "AKRBP.OL",
-        "navn": "Aker BP",
-        "sektor": "Energi",
-        "siste_kurs": 316.6,
-        "strategi_score": 0,
-        "risiko_score": 25,
-        "status": "INGEN_MATCH",
-        "strategier_med_kjop": [],
-        "risikofaktorer": [
-          {
-            "faktor": "teknisk_strekk",
-            "navn": "Teknisk strekk (overopphetet)",
-            "utlost": false,
-            "forklaring": "Kursen ligger innenfor normal avstand (≤15%) til både 20- og 50-dagers glidende snitt.",
-            "verdi_pct": null,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "syklisk_pe",
-            "navn": "Syklisk/spekulativ lav P/E",
-            "utlost": false,
-            "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 9.535802985074627,
-            "verdi_avkastning_3m_pct": -12.18,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "likviditet",
-            "navn": "Likviditetsrisiko",
-            "utlost": true,
-            "forklaring": "Likviditetsgrad på 1.17 er under 1.2 - omløpsmidlene dekker ikke kortsiktig gjeld med god margin.",
-            "verdi_current_ratio": 1.165,
-            "ekskludert_sektor": false,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "juridisk_nyhet",
-            "navn": "Juridisk/nyhetsflagg",
-            "utlost": false,
-            "forklaring": "Ingen juridisk/tvist-relaterte nøkkelord funnet i nyheter eller hendelser.",
-            "kilde_tittel": null,
-            "kilde_url": null,
-            "telles_i_score": true
-          },
-          {
-            "faktor": "shortsalg",
-            "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
-            "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (1,01% akkumulert), meldt av: KGH LTD. (1,01%).",
-            "akkumulert_short_pct": 1.01,
-            "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0010345853",
-            "telles_i_score": false
-          },
-          {
-            "faktor": "volumavvik",
-            "navn": "Unormalt handelsvolum",
-            "telles_i_score": false,
-            "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.45,
-            "kursendring_pct": -1.5
-          }
-        ],
-        "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for AKRBP.OL nå. Risikobildet viser i tillegg: Likviditetsrisiko, Meldepliktig shortposisjon (Finanstilsynet)."
-      },
-      {
         "ticker": "HPUR.OL",
         "navn": "Hexagon Purus",
         "sektor": "Teknologi",
-        "siste_kurs": 3.38,
+        "siste_kurs": 2.63,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -3961,7 +3895,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -0.12788497919031402,
+            "verdi_pe": -0.09950813469542187,
             "verdi_avkastning_3m_pct": -44.22,
             "telles_i_score": true
           },
@@ -3996,19 +3930,19 @@
             "faktor": "volumavvik",
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
-            "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,2x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.22,
-            "kursendring_pct": 17.4
+            "utlost": true,
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 3,0x normalt volum (20-dagers snitt) kombinert med et kursfall på -22,2% samme dag - kan indikere at en stor aktør har solgt seg ut.",
+            "volum_multiplikator": 3.02,
+            "kursendring_pct": -22.2
           }
         ],
-        "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for HPUR.OL nå. Ingen forhøyede risikofaktorer registrert."
+        "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for HPUR.OL nå. Risikobildet viser i tillegg: Unormalt handelsvolum."
       },
       {
         "ticker": "GSF.OL",
         "navn": "Grieg Seafood",
         "sektor": "Sjømat",
-        "siste_kurs": 21.7,
+        "siste_kurs": 21.42,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4027,7 +3961,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -22.371134020618562,
+            "verdi_pe": -22.082474226804134,
             "verdi_avkastning_3m_pct": -19.63,
             "telles_i_score": true
           },
@@ -4063,9 +3997,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.83,
-            "kursendring_pct": 0.4
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 2,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 2.32,
+            "kursendring_pct": -1.3
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for GSF.OL nå. Risikobildet viser i tillegg: Meldepliktig shortposisjon (Finanstilsynet)."
@@ -4074,7 +4008,7 @@
         "ticker": "TOM.OL",
         "navn": "Tomra Systems",
         "sektor": "Industri",
-        "siste_kurs": 82.4,
+        "siste_kurs": 81.05,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4093,7 +4027,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 23.86615146500778,
+            "verdi_pe": 23.424970160186625,
             "verdi_avkastning_3m_pct": -16.35,
             "telles_i_score": true
           },
@@ -4129,9 +4063,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.67,
-            "kursendring_pct": 0.7
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.8,
+            "kursendring_pct": -1.6
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for TOM.OL nå. Risikobildet viser i tillegg: Meldepliktig shortposisjon (Finanstilsynet)."
@@ -4140,7 +4074,7 @@
         "ticker": "BAKKA.OL",
         "navn": "Bakkafrost",
         "sektor": "Sjømat",
-        "siste_kurs": 424.8,
+        "siste_kurs": 425.8,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4159,7 +4093,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 19.20438491547464,
+            "verdi_pe": 19.20806501950585,
             "verdi_avkastning_3m_pct": -5.6,
             "telles_i_score": true
           },
@@ -4185,8 +4119,8 @@
             "faktor": "shortsalg",
             "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
             "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (3,29% akkumulert), meldt av: JPMORGAN ASSET MANAGEMENT (UK) LIMITED (2%), ARROWSTREET CAPITAL, LIMITED PARTNERSHIP (0,6%), Acadian Asset Management LLC (0,69%).",
-            "akkumulert_short_pct": 3.29,
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (3,41% akkumulert), meldt av: JPMORGAN ASSET MANAGEMENT (UK) LIMITED (2,12%), ARROWSTREET CAPITAL, LIMITED PARTNERSHIP (0,6%), Acadian Asset Management LLC (0,69%).",
+            "akkumulert_short_pct": 3.41,
             "kilde": "https://ssr.finanstilsynet.no/Home/Details/FO0000000179",
             "telles_i_score": false
           },
@@ -4195,9 +4129,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,5x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.49,
-            "kursendring_pct": 2.1
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.44,
+            "kursendring_pct": 0.2
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for BAKKA.OL nå. Risikobildet viser i tillegg: Meldepliktig shortposisjon (Finanstilsynet)."
@@ -4206,7 +4140,7 @@
         "ticker": "NOD.OL",
         "navn": "Nordic Semiconductor",
         "sektor": "Teknologi",
-        "siste_kurs": 180.9,
+        "siste_kurs": 182.5,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4225,7 +4159,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 64.65749202975557,
+            "verdi_pe": 65.26815444562523,
             "verdi_avkastning_3m_pct": 5.6,
             "telles_i_score": true
           },
@@ -4251,8 +4185,8 @@
             "faktor": "shortsalg",
             "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
             "utlost": true,
-            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (3,50% akkumulert), meldt av: Columbia Management Investment Advisers, LLC (0,96%), JPMORGAN ASSET MANAGEMENT (UK) LIMITED (2,54%).",
-            "akkumulert_short_pct": 3.5,
+            "forklaring": "Finanstilsynet registrerer aktiv, meldepliktig shortposisjon i aksjen akkurat nå (3,56% akkumulert), meldt av: Columbia Management Investment Advisers, LLC (1,02%), JPMORGAN ASSET MANAGEMENT (UK) LIMITED (2,54%).",
+            "akkumulert_short_pct": 3.56,
             "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0003055501",
             "telles_i_score": false
           },
@@ -4261,9 +4195,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,0x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.97,
-            "kursendring_pct": 0.2
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.67,
+            "kursendring_pct": 0.9
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for NOD.OL nå. Risikobildet viser i tillegg: Meldepliktig shortposisjon (Finanstilsynet)."
@@ -4272,7 +4206,7 @@
         "ticker": "BRG.OL",
         "navn": "Borregaard",
         "sektor": "Industri",
-        "siste_kurs": 152.4,
+        "siste_kurs": 154.8,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4291,7 +4225,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 56.44444444444445,
+            "verdi_pe": 57.33333333333334,
             "verdi_avkastning_3m_pct": -0.39,
             "telles_i_score": true
           },
@@ -4327,9 +4261,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.75,
-            "kursendring_pct": 0.5
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,7x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.74,
+            "kursendring_pct": 1.6
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for BRG.OL nå. Ingen forhøyede risikofaktorer registrert."
@@ -4338,7 +4272,7 @@
         "ticker": "KIT.OL",
         "navn": "Kitron",
         "sektor": "Teknologi",
-        "siste_kurs": 91.3,
+        "siste_kurs": 90.2,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4357,7 +4291,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 24.29063629142857,
+            "verdi_pe": 23.94847110857143,
             "verdi_avkastning_3m_pct": -4.05,
             "telles_i_score": true
           },
@@ -4393,18 +4327,18 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 1,3x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 1.29,
-            "kursendring_pct": -2.7
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 1,4x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 1.36,
+            "kursendring_pct": -1.2
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for KIT.OL nå. Risikobildet viser i tillegg: Meldepliktig shortposisjon (Finanstilsynet)."
       },
       {
-        "ticker": "STB.OL",
-        "navn": "Storebrand",
-        "sektor": "Finans",
-        "siste_kurs": 206.2,
+        "ticker": "FLNG",
+        "navn": "Flex LNG",
+        "sektor": "Shipping",
+        "siste_kurs": 23.02,
         "strategi_score": 0,
         "risiko_score": 0,
         "status": "INGEN_MATCH",
@@ -4423,7 +4357,73 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 19.508041627246925,
+            "verdi_pe": 9.672268907563025,
+            "verdi_avkastning_3m_pct": -28.05,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "likviditet",
+            "navn": "Likviditetsrisiko",
+            "utlost": false,
+            "forklaring": "Likviditetsgrad på 2.61 er over 1.2 - grei kortsiktig betalingsevne.",
+            "verdi_current_ratio": 2.611,
+            "ekskludert_sektor": false,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "juridisk_nyhet",
+            "navn": "Juridisk/nyhetsflagg",
+            "utlost": false,
+            "forklaring": "Ingen juridisk/tvist-relaterte nøkkelord funnet i nyheter eller hendelser.",
+            "kilde_tittel": null,
+            "kilde_url": null,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "shortsalg",
+            "navn": "Meldepliktig shortposisjon (Finanstilsynet)",
+            "utlost": false,
+            "forklaring": "Ingen aktive, meldepliktige shortposisjoner (≥ 0,5%) registrert akkurat nå (siste registrerte hendelse i registeret: 2025-08-27).",
+            "akkumulert_short_pct": 0.0,
+            "kilde": "https://ssr.finanstilsynet.no/Home/Details/BMG359472021",
+            "telles_i_score": false
+          },
+          {
+            "faktor": "volumavvik",
+            "navn": "Unormalt handelsvolum",
+            "telles_i_score": false,
+            "utlost": false,
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.84,
+            "kursendring_pct": 1.5
+          }
+        ],
+        "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for FLNG nå. Ingen forhøyede risikofaktorer registrert."
+      },
+      {
+        "ticker": "STB.OL",
+        "navn": "Storebrand",
+        "sektor": "Finans",
+        "siste_kurs": 206.4,
+        "strategi_score": 0,
+        "risiko_score": 0,
+        "status": "INGEN_MATCH",
+        "strategier_med_kjop": [],
+        "risikofaktorer": [
+          {
+            "faktor": "teknisk_strekk",
+            "navn": "Teknisk strekk (overopphetet)",
+            "utlost": false,
+            "forklaring": "Kursen ligger innenfor normal avstand (≤15%) til både 20- og 50-dagers glidende snitt.",
+            "verdi_pct": null,
+            "telles_i_score": true
+          },
+          {
+            "faktor": "syklisk_pe",
+            "navn": "Syklisk/spekulativ lav P/E",
+            "utlost": false,
+            "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
+            "verdi_pe": 19.526963103122046,
             "verdi_avkastning_3m_pct": 2.38,
             "telles_i_score": true
           },
@@ -4459,9 +4459,9 @@
             "navn": "Unormalt handelsvolum",
             "telles_i_score": false,
             "utlost": false,
-            "forklaring": "Siste handelsdag (2026-12-04) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
-            "volum_multiplikator": 0.8,
-            "kursendring_pct": 1.6
+            "forklaring": "Siste handelsdag (2026-12-07) hadde 0,8x normalt volum (20-dagers snitt) - ingen unormal kombinasjon av volum og kursfall registrert.",
+            "volum_multiplikator": 0.81,
+            "kursendring_pct": 0.1
           }
         ],
         "automatisk_vurdering": "Ingen av de 4 strategiene gir kjøpssignal for STB.OL nå. Ingen forhøyede risikofaktorer registrert."

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:08:28Z",
+  "generated_at": "2026-12-08T05:05:02Z",
   "holdinger": [
     {
       "ticker": "HUNT.OL",
@@ -9,10 +9,10 @@
           "faktor": "kursvarsel",
           "navn": "Kurs under 12,50 NOK",
           "utlost": false,
-          "forklaring": "Siste sluttkurs 21,65 NOK (2026-12-04) er over varselgrensen på 12,50 NOK.",
-          "siste_kurs": 21.65,
-          "sist_sjekket_utc": "2026-12-05T05:08:24Z",
-          "kursdato": "2026-12-04",
+          "forklaring": "Siste sluttkurs 21,95 NOK (2026-12-07) er over varselgrensen på 12,50 NOK.",
+          "siste_kurs": 21.95,
+          "sist_sjekket_utc": "2026-12-08T05:04:51Z",
+          "kursdato": "2026-12-07",
           "kilde": "HUNT_OL.csv (siste sluttkurs)"
         },
         {
@@ -29,27 +29,27 @@
           "forklaring": "Ingen aktive, meldepliktige shortposisjoner (≥ 0,5%) registrert i Hunter Group akkurat nå (siste registrerte hendelse i registeret: 2026-11-24).",
           "akkumulert_short_pct": 0.0,
           "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0012953720",
-          "sist_sjekket_utc": "2026-12-05T05:08:26Z"
+          "sist_sjekket_utc": "2026-12-08T05:04:52Z"
         },
         {
           "faktor": "volumavvik",
           "navn": "Unormalt handelsvolum",
           "utlost": false,
-          "forklaring": "2026-12-04: volumet var 0,3x 20-dagers snitt (kursendring -4,8%) - ikke over terskelen for unormalt salgsvolum.",
-          "dato": "2026-12-04",
-          "volum_siste_dag": 1847366.0,
-          "snittvolum_20d": 5284960.0,
-          "multiplikator": 0.35,
-          "kursendring_pct": -4.84,
-          "sist_sjekket_utc": "2026-12-05T05:08:27Z"
+          "forklaring": "2026-12-07: volumet var 0,4x 20-dagers snitt (kursendring +1,4%) - ikke over terskelen for unormalt salgsvolum.",
+          "dato": "2026-12-07",
+          "volum_siste_dag": 2030175.0,
+          "snittvolum_20d": 5210319.0,
+          "multiplikator": 0.39,
+          "kursendring_pct": 1.39,
+          "sist_sjekket_utc": "2026-12-08T05:05:01Z"
         },
         {
           "faktor": "flaggemelding",
           "navn": "Flaggemelding (større eierandel - Oslo Børs Newsweb)",
-          "sist_sjekket_utc": "2026-12-05T05:08:27Z",
-          "utlost": true,
-          "forklaring": "The Goldman Sachs Group, Inc. sendte flaggemelding 01/12/2026: eierandelen gikk ned fra 5,51% til 3,58% av stemmene i Hunter Group.",
-          "kilde": "https://newsweb.oslobors.no/message/688043"
+          "sist_sjekket_utc": "2026-12-08T05:05:01Z",
+          "utlost": false,
+          "forklaring": "Ingen flaggemelding registrert for Hunter Group på Oslo Børs Newsweb de siste 3 dagene.",
+          "kilde": null
         }
       ]
     }
