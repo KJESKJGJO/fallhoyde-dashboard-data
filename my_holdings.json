@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:07:10Z",
+  "generated_at": "2026-12-09T05:10:19Z",
   "holdinger": [
     {
       "ticker": "HUNT.OL",
@@ -11,7 +11,7 @@
           "utlost": false,
           "forklaring": "Siste sluttkurs 23,75 NOK (2026-12-08) er over varselgrensen på 12,50 NOK.",
           "siste_kurs": 23.75,
-          "sist_sjekket_utc": "2026-12-09T05:07:07Z",
+          "sist_sjekket_utc": "2026-12-09T05:10:16Z",
           "kursdato": "2026-12-08",
           "kilde": "HUNT_OL.csv (siste sluttkurs)"
         },
@@ -29,7 +29,7 @@
           "forklaring": "Ingen aktive, meldepliktige shortposisjoner (≥ 0,5%) registrert i Hunter Group akkurat nå (siste registrerte hendelse i registeret: 2026-11-24).",
           "akkumulert_short_pct": 0.0,
           "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0012953720",
-          "sist_sjekket_utc": "2026-12-09T05:07:08Z"
+          "sist_sjekket_utc": "2026-12-09T05:10:18Z"
         },
         {
           "faktor": "volumavvik",
@@ -41,12 +41,12 @@
           "snittvolum_20d": 5056458.0,
           "multiplikator": 0.76,
           "kursendring_pct": 8.2,
-          "sist_sjekket_utc": "2026-12-09T05:07:09Z"
+          "sist_sjekket_utc": "2026-12-09T05:10:19Z"
         },
         {
           "faktor": "flaggemelding",
           "navn": "Flaggemelding (større eierandel - Oslo Børs Newsweb)",
-          "sist_sjekket_utc": "2026-12-09T05:07:09Z",
+          "sist_sjekket_utc": "2026-12-09T05:10:19Z",
           "utlost": false,
           "forklaring": "Ingen flaggemelding registrert for Hunter Group på Oslo Børs Newsweb de siste 3 dagene.",
           "kilde": null
