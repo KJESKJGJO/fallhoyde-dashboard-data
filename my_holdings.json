@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:10:19Z",
+  "generated_at": "2026-12-10T05:03:28Z",
   "holdinger": [
     {
       "ticker": "HUNT.OL",
@@ -9,18 +9,18 @@
           "faktor": "kursvarsel",
           "navn": "Kurs under 12,50 NOK",
           "utlost": false,
-          "forklaring": "Siste sluttkurs 23,75 NOK (2026-12-08) er over varselgrensen på 12,50 NOK.",
-          "siste_kurs": 23.75,
-          "sist_sjekket_utc": "2026-12-09T05:10:16Z",
-          "kursdato": "2026-12-08",
+          "forklaring": "Siste sluttkurs 23,70 NOK (2026-12-09) er over varselgrensen på 12,50 NOK.",
+          "siste_kurs": 23.7,
+          "sist_sjekket_utc": "2026-12-10T05:03:24Z",
+          "kursdato": "2026-12-09",
           "kilde": "HUNT_OL.csv (siste sluttkurs)"
         },
         {
           "faktor": "vlcc_ais",
           "navn": "VLCC AIS-avvik (DHT Puma / Eagle Victoria)",
           "utlost": true,
-          "forklaring": "DHT Puma: AIS-signal 192 t gammelt (over 48t-grense), underveis (ikke til anker). Eagle Victoria: AIS-signal 0 t gammelt, underveis (ikke til anker).",
-          "sist_sjekket_utc": "2026-11-24T05:08:16Z"
+          "forklaring": "DHT Puma: AIS-signal 7 t gammelt, underveis (ikke til anker). Eagle Victoria: AIS-signal 0 t gammelt, til anker i ~312 t (over 72t-grense).",
+          "sist_sjekket_utc": "2026-12-10T05:03:24Z"
         },
         {
           "faktor": "shortsalg",
@@ -29,24 +29,24 @@
           "forklaring": "Ingen aktive, meldepliktige shortposisjoner (≥ 0,5%) registrert i Hunter Group akkurat nå (siste registrerte hendelse i registeret: 2026-11-24).",
           "akkumulert_short_pct": 0.0,
           "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0012953720",
-          "sist_sjekket_utc": "2026-12-09T05:10:18Z"
+          "sist_sjekket_utc": "2026-12-10T05:03:25Z"
         },
         {
           "faktor": "volumavvik",
           "navn": "Unormalt handelsvolum",
           "utlost": false,
-          "forklaring": "2026-12-08: volumet var 0,8x 20-dagers snitt (kursendring +8,2%) - ikke over terskelen for unormalt salgsvolum.",
-          "dato": "2026-12-08",
-          "volum_siste_dag": 3855644.0,
-          "snittvolum_20d": 5056458.0,
-          "multiplikator": 0.76,
-          "kursendring_pct": 8.2,
-          "sist_sjekket_utc": "2026-12-09T05:10:19Z"
+          "forklaring": "2026-12-09: volumet var 0,7x 20-dagers snitt (kursendring -0,2%) - ikke over terskelen for unormalt salgsvolum.",
+          "dato": "2026-12-09",
+          "volum_siste_dag": 3457237.0,
+          "snittvolum_20d": 5026698.0,
+          "multiplikator": 0.69,
+          "kursendring_pct": -0.21,
+          "sist_sjekket_utc": "2026-12-10T05:03:28Z"
         },
         {
           "faktor": "flaggemelding",
           "navn": "Flaggemelding (større eierandel - Oslo Børs Newsweb)",
-          "sist_sjekket_utc": "2026-12-09T05:10:19Z",
+          "sist_sjekket_utc": "2026-12-10T05:03:28Z",
           "utlost": false,
           "forklaring": "Ingen flaggemelding registrert for Hunter Group på Oslo Børs Newsweb de siste 3 dagene.",
           "kilde": null

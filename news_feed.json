@@ -108,6 +108,12 @@
     "navn": "Nel",
     "nyheter": [
       {
+        "tittel": "Ser stor fallhøyde – advarer mot syv aksjer",
+        "kilde": "Finansavisen",
+        "dato": "2026-11-23",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVl9oWGJXV2g3RVdNQnUzTVlDZDZldUUzVkF3ZzZZNGlYR0VXS0UyUXJQLU1fMVAyRmVKdnVwRXpiRTNBNFNqUWI3VmpkRUJOQzhQT3g4c3BqaE9nM1RsX19HdzZDcDVmT2tSZG52SDNhYnVfRzJhM1h0QmU5NjdGZmw4Z3hNWmx5NWtuWFdxT0tJa0dGdXFUTWZ3MA?oc=5"
+      },
+      {
         "tittel": "Nel-hopp etter Rheinmetall-samarbeid",
         "kilde": "E24",
         "dato": "2026-10-13",
@@ -130,12 +136,6 @@
         "kilde": "E24",
         "dato": "2026-08-21",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94UHBRNVlBM18wcXRxT2ZORkVDX3ItNzRZZ0dKQmZ3RVBiSmxIT3Q1bU8weFZCbU1hSGlYS3VSVlp3U0szVkFuMEZwWldfdEswZzJ1OGFXTXRKUmtJXzZSR2lpY1VQZHgyOGlCeWphbGNLY3VVTkpvYw?oc=5"
-      },
-      {
-        "tittel": "Hydrogenaksjer til himmels: – En hype",
-        "kilde": "Finansavisen",
-        "dato": "2026-04-30",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQck9MZklYWUEzWFZ6a0JLcnFCeHY1UUF6RW5Ba3dEZWUtVk5QZzBQVURKQ0NIcUNnTHRsVXlPTVNBbHRlbWtIcjRHSmlXdzN4TWkxWXkyRFZkbldDN2REdU94RlVTcDVURlppeFJ4TkpGVGVjcXFHMS1vWU1lWDNERjduMnJKUVNvRWxpY3NpR0JkaEZG?oc=5"
       }
     ]
   },
@@ -283,10 +283,22 @@
     "navn": "Aker Solutions",
     "nyheter": [
       {
+        "tittel": "DNB Carnegie setter salgsstempel på Røkke-aksje",
+        "kilde": "Finansavisen",
+        "dato": "2026-11-23",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnJqMEVYc1RXYmZxSGxnOGZJOHBSUmRQRnV2M2Fpc3I5UWMybjBtbExiU01teXhEZWxVSDM2STB0RXptY2Q4TDZjblJtbkdEd1p6SHBESkI5MkpsQTlxNGdwVFpiLXBRYWI4SXZGS2I2bVRxRHRXNUM0Mkg0MlVvMF9jNU5OMld1d3NLeUNWcFhROTVEVEdmSDkxYTB2VGlwa1M4?oc=5"
+      },
+      {
         "tittel": "Skifter syn etter Aker-smell",
         "kilde": "Finansavisen",
         "dato": "2026-10-29",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSlZWcm5vNVAxSklicXhESGswZnh6RzQtOWV4czdWc0VyRHhqUHdEdnBpalVvdVRNX0Y3ZXVWWGNXcmFBQ096RTc5TGFXbEtGbnU1cTBCTHdDQXg5RmdiRHUxWXA1OFJtaGh6N0tkVDZIVjRQWnpPcU15LUJDcEZoN1ZROHJ6aGdpenc?oc=5"
+      },
+      {
+        "tittel": "Fall for Aker Solutions – varsler lavere inntekter i 2027",
+        "kilde": "Dagens Næringsliv",
+        "dato": "2026-10-28",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTmFTUGZBQ3NWSzZJYzgxX0V1YU9fQnIycVRWQnpmTGt6LW1jSnBmS1RGOGF4ZUJ5b0d6dFRwSVlWel9kb25kdVRhWTlBQUFiZlowQWxHRDV0cnlOekxyNnNoLXVPRmIzbzNzWkRlWjV5MmNseEk4aGM0UTh3SEp4VnFWcmxqWWxjb1N6TzNPMm9BdzlNN0Q1ZEtlc1lpbGZkc0w2M3p6Sl9XeUU?oc=5"
       },
       {
         "tittel": "Røkke-selskap venter lavere inntekter: Varsler bemanningsgrep",
@@ -299,18 +311,6 @@
         "kilde": "Finansavisen",
         "dato": "2026-10-28",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2NHOEVwVkxTTl9wVmJ3emhUN0ppSjFlQmxXTXJUanRLLU55cmJVZWJWYnJFRDYxTkxMNWFueFc3MzdrT214VkdzdTVSWkY1RmR3QlVnV1Z6ZVZsQjg0Vkw2TnpENjhLRHNteGV1UkhIUGhxNkxxYzJoRkdtSGtfLWxaclZ0dXJYVU90NnZlaVhzSzFSNGx2TndXWDlsR1hxRkdDVG9FcUY3VDFET3hFOHd4NXZXdlNWcGs2dlkxRnZ4dllSZVdv?oc=5"
-      },
-      {
-        "tittel": "Fall for Aker Solutions – varsler lavere inntekter i 2027",
-        "kilde": "Dagens Næringsliv",
-        "dato": "2026-10-27",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTmFTUGZBQ3NWSzZJYzgxX0V1YU9fQnIycVRWQnpmTGt6LW1jSnBmS1RGOGF4ZUJ5b0d6dFRwSVlWel9kb25kdVRhWTlBQUFiZlowQWxHRDV0cnlOekxyNnNoLXVPRmIzbzNzWkRlWjV5MmNseEk4aGM0UTh3SEp4VnFWcmxqWWxjb1N6TzNPMm9BdzlNN0Q1ZEtlc1lpbGZkc0w2M3p6Sl9XeUU?oc=5"
-      },
-      {
-        "tittel": "Øyner «massivt fall» i Røkke-selskap",
-        "kilde": "E24",
-        "dato": "2026-10-26",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY2N1T0t5eGVCTDM0RjFXQ1c3TTY0b2xVXzJyaUhXT2tDdFg3QmNxYzdvRVl3YjBUNWctaEFJanRfVHlkRXV5WlVwekZTeTJ1ZDlraWtSazZDd2xQSXlRaWdsaUw3WTZuSUY5U0RocFhQdS1GM295WTdMdkFiS2lKc05R?oc=5"
       }
     ]
   },
@@ -324,28 +324,28 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUNWVFJKRkRzbWZfdlVEZmFVa1pFWTZPcjE5ODRIVURMVUFUMTFVSndiU0lDV1pTdmtHYUZsTzBYaW5kTUJZNzB3N0RIVFhXaDR1RjFUMXcxdzlPSHlqWFk0MUg4SkZzaDluRmo5WHNMUXR5dnMteFpuck5NYlAtN2RkcGY1U0dHTGUzWTVfSDhFdw?oc=5"
       },
       {
+        "tittel": "Oppgang på Oslo Børs:",
+        "kilde": "Finansavisen",
+        "dato": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9peWc2Ul9zYTNUQVllVTNFUzRjczRPQWwtLVdzOV9zY2dDXzVwWjE4Q0UxLWpqem9xM3RHbmR5NENISlJkNXRHQnoydkRtN3JoR2dJN0xQQlBlSlRPVlFZOGtCTXJkbS1hRjFmNXdhcHRMeUZQRjhpMVRjdkp4c2c?oc=5"
+      },
+      {
         "tittel": "Rekordbookinger: Meglerhus løfter kursmålet på Frontline",
         "kilde": "Finansavisen",
         "dato": "2026-11-26",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFVoRnJid2tlaVlLRkpoRUtQLUFiT0tqeXIzZWFZR1l5by1rWGlTMUtzTVpLTzBYMjZGSGVpY2NyVTlkSG5hQ19zUkJLTl9EQlFwajRuRERkUEE1SWhUMWtDbUwzUkZ5eEt1QldGMk83dDZTLXZ5Q2YzQmtITHVNU1dUcTF4MlBfNUFpMHdJbkprakVyQVYxV0VjYnpMUl9va1JCc1JwcnJFRmVCeFFvWQ?oc=5"
       },
       {
+        "tittel": "Kursoppgang etter Fredriksens hamstring",
+        "kilde": "Finansavisen",
+        "dato": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdjE3eG5ta3lPWVk4WHBVMGN4VWEwTm9MdHZTTGYybTRYRHdTUG9NZ0dUcGtsN1U1VVBlRHNqRmZGNXpFb19DNVFtRTFHeDdmNVlEQWt3aEd4d0t4T1FqNkdjYnFQWDdHT3poRDZPTnM4Q0UtVXM3TlBfMk5PV3VHODQ2UG5uejNkQWpxRjA5VmprRGlSLThXRw?oc=5"
+      },
+      {
         "tittel": "Aksjen raste etter arrestasjon",
         "kilde": "Finansavisen",
         "dato": "2026-11-26",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzFFckxJb09CbVRoNFZkNHBGMDF1TXJLRUFIVEd0a21YQ0hUa3FqbUUzMDU0Xy0wR05JS2JZRFFld1F5MXRadkZyMEF6a1B3V1lDSnNUX2VRTmxMMTRDazVWRjM2Um5uaFRBSnVRTUVlMEdQUzIwbWYyS2NNSVVvMjdOX3h1RFJ6MVY3Wg?oc=5"
-      },
-      {
-        "tittel": "Denne aksjen ville Pareto-megleren eid neste fem år",
-        "kilde": "Finansavisen",
-        "dato": "2026-11-25",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDl3QnNpUE5UZGprTlhqUnYxZGlIVW5GR3ZWcmgyYlNHSkNUZ2ZsWTZ4clZUbHA5dUxMVzNxNlJKVzNUY2NIdlNjaFIwTGJtenJCTjBEQk50d2xYS1l5SGxuWmNvNFRqMi11Z1dDczlrcjdiN1hDcDR2Y2dsRGR6ZHpkMnd2QUNXQ1dQZTBpQ3AtNDlBeUZBNlVCY0lpa0Jud25PLU9RY1lHOXlJ?oc=5"
-      },
-      {
-        "tittel": "Iran-angrep gir tankopptur",
-        "kilde": "Finansavisen",
-        "dato": "2026-11-25",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMXZKOVJOcjJLTmx5SHlCNlNpVXZLcVJaeXVYUXd4cjVkWDNEb09ObFdJTWdaZGZHQVdGNUdtWUl2SGYxV1lZSllTSzdTYzY0aEZTRFdOQk42UTVoTDlicG51T0pzOFNOZXdwbHB4QUh6Qkw1VlZUdHQwTVdUS2t3QzRYTlRfTHNOTGc?oc=5"
       }
     ]
   },
@@ -388,6 +388,12 @@
     "navn": "BW LPG",
     "nyheter": [
       {
+        "tittel": "Arctic spår rekordutbytte i BW LPG – kutter aksjen",
+        "kilde": "Finansavisen",
+        "dato": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd1JnZkJvLTdzU2laeS1NNEo2bFFoaU1aMTZ6SjRfbnJDZjF5ZjEyb3JKcXo0TWFad096TF9Ybi1CajFoQ2swTmZpc2ZQQ2lyUXpmN2l4cXRDMTdGaEVkd3hjYm9iMlpoSlctdTVmeThuUWpBNEQ0V25sbXRBWE1WMXNSQXkxbzF6T2xUNXFNV3dyd284UzhhZDllR1dSVHlKU3N4NkE2WQ?oc=5"
+      },
+      {
         "tittel": "Eldre LPG-skip selges til nybyggpris",
         "kilde": "Finansavisen",
         "dato": "2026-11-24",
@@ -410,12 +416,6 @@
         "kilde": "E24",
         "dato": "2026-09-02",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mTG8teE9ZSHUwTjR2c2QzeUxxZmhOcUttTFhnMkxIc2lQYXNON2NxTWFIWDNBV3ZSMERmeVpXSGdfV2lnS2hFNHRYQ09EaUl0TzVST2dLRU44UW9GcWhYUkZ4SDZ1c1pDVndwdTYwOUc5cmtSSHp0SDVMUGp0dw?oc=5"
-      },
-      {
-        "tittel": "BW LPG tjente 140 mill. dollar på driften",
-        "kilde": "E24",
-        "dato": "2026-08-28",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFRfb0ZWOThNRXd2Y01qc1Q4MkN1YmViYVhsaUozMXN5aG5HNlE4UGRrNlpfNl8yYzRjTXhQLWFad2dEMVA1MDFMSkRJN2lpbEVWQzMxdEVmMnQ4MkN1cU1oUVk5TEZIZFhsdWIxaGlTbnFkY2kwZTBmNnRGSjNQclJvWmpIYjJOd19HUHN0ckZMOXZzUi1xRFN1aVY2M1R3Y0pNdg?oc=5"
       }
     ]
   },
@@ -458,6 +458,12 @@
     "navn": "Cadeler",
     "nyheter": [
       {
+        "tittel": "Aksjedesk | Cadeler kursmål 2026/2027: 25% oppside – anbefaling og aksjeanalyse",
+        "kilde": "TradeDesk.dk",
+        "dato": "2026-11-08",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHVmp6TS1lT3UzSTdWNDFqaVhwXzcycUFJZV9RMVBaN3ZJMHZIVW4yVzJ5R0dsRmFGdDllLWY1VGRtZmMzOWQ3dVZkdVU2akE?oc=5"
+      },
+      {
         "tittel": "Kjøper igjen etter spekulasjoner om oppkjøp",
         "kilde": "Finansavisen",
         "dato": "2026-10-06",
@@ -480,12 +486,6 @@
         "kilde": "TradeDesk.dk",
         "dato": "2026-03-20",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90d052aEhIZDNBU2RWSmF1V0VWak1yU3JHUEEyT2ZSWnpmV0xIcExha1daSmtHeURCVXB3emRINE5hcWtHSkFkRGNBUy1WVndw?oc=5"
-      },
-      {
-        "tittel": "DNB Carnegies anbefaling på Cadeler og Borr Drilling",
-        "kilde": "DNB",
-        "dato": "2025-12-19",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNjRFcDFIR1hYc3FfenV2TE45LThTbHdxRmdIZU5oZURQejBiVnVXSlZLZjZyY2QwSUIyYm4wYmtaSVN1akVtTUQwbXNpbFNoVnZINm5vYVBwNkNydVQ3Q0oxNWxpaG1pTlRjcWlwWDJxa3hNNFBha1dHYlVyRTRaejRUZERZUjdlUmhqaHVrYWk3aDJESGRheUMwbDgzYmMtcmc?oc=5"
       }
     ]
   },
@@ -512,7 +512,7 @@
       },
       {
         "tittel": "Øyner bibelsk oppgang: – Vi mener aksjen er billig",
-        "kilde": "Dagens Næringsliv | DN",
+        "kilde": "Dagens Næringsliv",
         "dato": "2026-05-19",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlVDblRoRHpaX2N2NVpma0V0N0xSS0lCMzNXeWRJVWVsbmhvS0p0VklxMGJ0eU5LYnNTNjB2LVEtTXFlNVktVFlnU19JbGFiMllsMXFyMm91aUw0SkQ4cG5iTUFsVldSaHBMLWU0OUJpeEhjWW9QMlVHbGpFS0hGeGdGYUtqQzFmbmRRWVFqZ2ZORHZZem8zZE1YYTQ?oc=5"
       },
@@ -527,6 +527,12 @@
   "KOG.OL": {
     "navn": "Kongsberg Gruppen",
     "nyheter": [
+      {
+        "tittel": "Tidligere sjef casher inn på Kongsberg-aksjer",
+        "kilde": "E24",
+        "dato": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5"
+      },
       {
         "tittel": "Forsvarsaksjer stuper – Kongsberg setter rekord",
         "kilde": "Finansavisen",
@@ -550,12 +556,6 @@
         "kilde": "Radio Haugaland",
         "dato": "2026-10-01",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMldDNWlKTWF0OWR6cDl5Uk0xQWtsZC1mZk1zeDN5WFprc04wV1FNcjE5NTU5eVNpdklBSU5lWEJDX1p6c2pxTG9zWjl2Rlc1M0gzV2otcUFnSDdwcUlQekhvTm54WWVnNEZFMjBia2JGSDB4VGZmNGJmNVdDOTFnUlpEbDREN3l6NUhQWHRGRWl2bl9XQnVGNTFxYVB2OS1t?oc=5"
-      },
-      {
-        "tittel": "Kongsberg Gruppen-aksjen (KOG) – kurs, selskap og risiko",
-        "kilde": "Dagbladet",
-        "dato": "2026-09-28",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFJ2TXp4cTlXbTV3UmxBNzFXd3dVTTYwdEJFLVpIdWZHWUhRWC1HQjctR1dGMDR2Q29YcXQwZzZhQ3o5R0MwTXZjQUozREl3RWlOQmM1SWFSWl9QcUhuTV9VZGFfR05EMW5QeEdfaGs1cW1ndm9qeGJyVFl2WkFJaFZUMA?oc=5"
       }
     ]
   },
@@ -604,6 +604,12 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkRzdG9Dc3RHOTRUS3dhU3o5UFN0QXZMckpRemlLamlsbldwMmYycmY3VlVnLTN4d29sckp1dDBodzN1WTdoVnd4YmxkLVNhZkVhLXhJTndBTHAxSkoybUw2R0RGdXhTY29QWnpKVGVYZHRrQkNTQVM1a1FST1E2bDFGdmNLcnJRcGZDcjVTQlNoM1ZhOTQ0TXdzQQ?oc=5"
       },
       {
+        "tittel": "NORDIC HALIBUT: VURDERER RETTET EMISJON PÅ 8M AKSJER, KURS 25",
+        "kilde": "Finansavisen",
+        "dato": "2026-11-19",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVTRWTHRtLUl1d0tnbUxMV1dpQzFwRUNLbG5qOTY4WHc5VjdzUjQ1RTBpYXRGLURwQkl0WDJBTlk2RFlqSUxSX2t3NE5mem9RQ0JnOE1LdUJ5WlFoMEtiUzVzNTV5bGtJVVAyaHJZRDJFS3NWaXQ1Vm9CT3pJSXBMSUU3d2NHWVduZ1dqcVdiQkNaUnlaMGhNWVotWG44ZzdwTzNBZmUybWNQQmxjeHNSZQ?oc=5"
+      },
+      {
         "tittel": "Kveiteoppdretter hentet 285 millioner kroner i emisjon",
         "kilde": "iLaks",
         "dato": "2025-01-23",
@@ -620,18 +626,18 @@
         "kilde": "Nettavisen",
         "dato": "2023-12-06",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFRFZm5Id3N2eERRank1dEtCOXpnMDBEM1FvR0lDdzBEUXN3bW15MWc3LURmaEJWTEh1QkNpLUlmSzNBTE5BSVVwRUluTWd0Vk9HNG5mdW9TMEpVNWRjUzFIUkw5QkFKS2t0Ti1KVEJSTm1CaFk0YXpHRjFpTEotX3VHdUFneEVDV0t3RUJHeHA2WTdGdW9aMmVyeVI?oc=5"
-      },
-      {
-        "tittel": "Ser kjempemuligheter i landbasert oppdrett",
-        "kilde": "Finansavisen",
-        "dato": "2023-07-04",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2FUVzZwbHo1YjBOVlNidG0tdE9uMnM0TTRvT3ZfcW1KSDZSMFJJWFNZQ0ZobkRVc3B0eGFVSlZUS3ZIMTFxZjAxYnZpdDRhWGUwMVlCUkJVREtTNUx6MGlDRXAzWnRJSmhsdC1YXzBCQXc0cGVSMmNoZ2REUFdFZHE0eXBSdzB2VTJkZi1CSlZCNHcwU2JtWnRvcXM?oc=5"
       }
     ]
   },
   "NOD.OL": {
     "navn": "Nordic Semiconductor",
     "nyheter": [
+      {
+        "tittel": "Oppgang på Oslo Børs – Nordic Semiconductor falt etter nedgradering",
+        "kilde": "Dagens Næringsliv",
+        "dato": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFMyZlVKTGdIUDRzT1VOWTQwOG9fbm9hb1V1MjZRQk52YnZCWVlOWlY3Y3dCVWFjWEllS2djVHJRMkY4S3FyMlZVVDA1UTlQdWtfeDBjRFdZdnhMbmxpNGMxemMxUXdlWHVwODhlY0YyUUp3aTkwdE1KTFN5eUE4NXhMWVNGX1draExZeWE4M2RXUVlzZFI1dlFGLWZmVXRZNkoyMXV6c2phSDRycS00?oc=5"
+      },
       {
         "tittel": "Tveitereid hamstrer i Nordic Semiconductor: Kjøpte for 60 millioner i AI-raset",
         "kilde": "Finansavisen",
@@ -655,12 +661,6 @@
         "kilde": "Finansavisen",
         "dato": "2026-07-19",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaXRlM1VPN21jaU96aWV2TS16clVfdDJ1eUNfeDNxUFRuU0FhLS1QcW50cF93RmtGNXRSRUdxbEc5Uno1T2FFampyR3UyLVpqUWZtaFVnb0FLZEcydUYxZlhjVG1HY25pT3RrWi1Fb1hkTVZoa3QtZUc5Yk82Q1hQVUtYVFotd0Zja1lQTFFpRFFPbm5ZMFdiU0FTcm5ZazVBZUNhQ0xhQ3dfR214RF9EWkViT1NncE96YU5WUXlsaEUtN0JjalpDUHZDZzFMVC1yQ1lnS0QzZFNSdDJE?oc=5"
-      },
-      {
-        "tittel": "Tveitereid dumper tek-aksjer og bygger seg opp i Sats (+)",
-        "kilde": "Dagens Næringsliv",
-        "dato": "2026-05-07",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcVVBdWtOZW14WXdEbS1nNGI1LTMyNHVibDlLUkxrM1lPQ2Q4Nk1JNmdYOGMtelotVzRSaEtHWURnNTJFcmRDSWJsc3VTSTdveDZJdklsSlVYR1hNWGE1QkZqTFU3aDlQUm9VdWk2bGJ6djlBeF9yQmNvZ1FyM2RDemEzdUxhTHZIN3BUdk56anJpZHJBcHg3ZzgzaXJmbzJMa0xqNlN3SEV1TUdEN3Jtd1lqU0dZLUs5Rmh2SDgxMTBXdm5VYWoteVVlN3ZRZnc?oc=5"
       }
     ]
   },
@@ -738,16 +738,16 @@
     "navn": "SalMar",
     "nyheter": [
       {
-        "tittel": "Pareto-analytiker anbefaler fôrprodusent",
-        "kilde": "Finansavisen",
-        "dato": "2026-09-30",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUx0OFkxZmNqa3lXX0ctQ293dXlGcFo0T012akF1cUdLaThYanlNc2ZHd014VzRSaXZyUjc1QzNWd3czVmtxSjlWak1WYWlTNzUyeWlmYkxHTTZEbDI3Q0NJYWs1MzZHTzFFVDJJUGxGcjIyOUZmaVlMaVpiNEhZbVlfdDhBZ0dyZDhfZDJ1UUlSbDFIYWp0QTVR?oc=5"
-      },
-      {
         "tittel": "Analytiker Theodor Aleksander Rosenberg trekker i bremsen etter kurshopp",
         "kilde": "Finansavisen",
         "dato": "2026-09-30",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaEJ1OGJSN18yV2VyVlJPdTNtN0hWekJIcHhyb0lKc2puem1McXF5V2pGQVotRUZmbk5iaFlOU2g1MDY1a2EwSFFZLWdxZXJ0d0pZaDRMbnpuQkpZQWpfUmxPVWZvVkpUX1NnNktMY2hJNWpLQ0xWYlpSdDZlSW5rQm5uWlZGZy10bXRnVS1zN2RVM21rS2VDTDh0UVJ6ODBkcDZFWGFqTkNPdGMyTmJCaWtWUldraGs5T3BmYWNIX0t5TUFq?oc=5"
+      },
+      {
+        "tittel": "Pareto-analytiker anbefaler fôrprodusent",
+        "kilde": "Finansavisen",
+        "dato": "2026-09-30",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUx0OFkxZmNqa3lXX0ctQ293dXlGcFo0T012akF1cUdLaThYanlNc2ZHd014VzRSaXZyUjc1QzNWd3czVmtxSjlWak1WYWlTNzUyeWlmYkxHTTZEbDI3Q0NJYWs1MzZHTzFFVDJJUGxGcjIyOUZmaVlMaVpiNEhZbVlfdDhBZ0dyZDhfZDJ1UUlSbDFIYWp0QTVR?oc=5"
       },
       {
         "tittel": "Næringsliv, Lov og rett | NTS-aksjonærene krevde mer penger fra Salmar – fikk ikke medhold i retten",
@@ -762,10 +762,10 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1NUdkNxUzBmeFczNnN6MlFPYzVmTjg3MnFwWVRZSnJRejJqWldmVGhsaVlJM01SbUxrUjFRbUttSVBDX3QycWlLQVR6RzZPYnVrZ21xYUZWTkpnZ01Xd1dyT0xnU0RKcXNzU1ozMXVSb3ZNZXZ1WlZjNlp0SDZfRjRGS0FjclRvWnZCaE16ZENIb2RQd1E?oc=5"
       },
       {
-        "tittel": "DNB Carnegie jekker opp SalMars slaktekvantum",
-        "kilde": "iLaks",
-        "dato": "2026-09-17",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMaGlNNV9xd3Q3WkFqT3F1dEdmYmZBdkRaMFBza1VZTy1LUmhiR0VsOTFKUTN3ZWNoWUlQR1FHb09PRm8xbTF3cmRSUnV6MmdBclB0b3p6NkdCaXdERndLMGY2ZzRnNVpPeE9Zc1g2QWQ?oc=5"
+        "tittel": "Flatt på Oslo Børs: Tech-aksje løftes av nytt samarbeid – tungvekter får juling etter analytikergrep",
+        "kilde": "Finansavisen",
+        "dato": "2026-09-11",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRG9MOHBDT29HRFFMYXB5LTZkWVNvcHZmYXg4TFJwTHJ4RURLRV9pUXNkSk1YeTBfd29ydmlUOXB5dk0zRjF6VnJXUkJDMTZOa2JLc2lNNF9PSHphMEctSjVPVi1KUTU1SG02TEEyTm1xZ1ZZWm9IeWFQSVVnVHF3OTZ3cU9sRU9NckhlZVMzaDlkR1pNSW5NQzRNR0JyNGpFUkR5X19LZ24xUHNNSWoySGl0SDZyWkVjcE1IZkhPWWJDbFVVSWR3dmc0akJXcDVjTTM5Y0NYR1hhTjdtWVd4M1QzYmJ0Zw?oc=5"
       }
     ]
   },
@@ -773,16 +773,22 @@
     "navn": "Lerøy Seafood",
     "nyheter": [
       {
-        "tittel": "Kommentar: Shipping- og sjømataksjer stiger på positiv Oslo Børs",
+        "tittel": "AUSTEVOLL: PARETO KUTTER ESTIMAT FOR AUSTRAL, OPPJUSTERER KURSMÅL",
         "kilde": "Finansavisen",
-        "dato": "2026-11-16",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbE9pa2JPTUxfRkhsYjhXVGNUS19YNXctdkdELVhUQnU4Mm1IZm5BQ0JZQndYYmttUUJvdTFrWFFSbm9Nd0VfdTZCMmJwSFlZMHBZTktzY0VFVGpTckk0ZGN3TEt3LXdJTG5NOE9URUx5YndCWWpDdHVCODhlaDdzb3FDdUM3dU1SSnZaZTJXMWdlclBFMUxjdXg5V09HeGVHYk1NUFVhU3lMeFJMT1FvODM4ZEY?oc=5"
+        "dato": "2026-10-27",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTG55cjV6QjdvNFNjNVQyd2dNY0NlbmRNZG5zbnUzRUt1T0JfY0g1V25QTzUxY3BRMURLSjJaeW55SVY4NlpicUVDWU1rLVU4SUlUb0VhLXJTZXQzT0NkTHIzaS04eEtCbTlxcDd4R2VDNXFkVXZac2pKVEtRb3lWQktzejZPaXJsc3NVcHgyTFNaRFlBbWZoclJUaGtOalpFbTdHVS1oYUNrVndIdExXck9IRmNvdw?oc=5"
       },
       {
         "tittel": "Analytikerkræsjet: Lerøy Seafood opp eller ned?",
         "kilde": "Finansavisen",
         "dato": "2026-01-22",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeEswMlFVSnNPMFQ2aEhlWm1JSllfMjJSamllNGhicF9Rc3J3UDJkeW5tQVRoeV9CdVB0eExtcldmMTlBNHVXa3JvcmRKUXVrblU3MFltcWh2UGJfQWtPRG1Wd0lhSDdPX1N6M2E0OGg1WVpzOElhVE5WY3oxbUNGYWNYaWp5ZlJTc2lBOXI3X3BfQjZUbzFwNUszRXM3b1RLMkE?oc=5"
+      },
+      {
+        "tittel": "Lerøy Seafood-aksjen faller",
+        "kilde": "E24",
+        "dato": "2025-11-12",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJRWVkaHdySzN3Y0UzZnFrX0dTZ2R2NGJPeUNhS21GdlZWcTNpREJvQUg2OFZlbm0zTkRLSW0wd2dQaUtoclV6THp5Ync?oc=5"
       },
       {
         "tittel": "DNB Carnegie spår tap for Lerøy i tredje kvartal: – Første gang siden 2008",
@@ -795,12 +801,6 @@
         "kilde": "Dagens Næringsliv",
         "dato": "2024-11-10",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVZhU0F6ZWJoYzJ2ODZCdkFFQXM5WWVfdW51WWNJeWNBU19XNUwxUzFJZDFPanZ6TV9lQ2VRZTRmbVdHSnJnQkRZNFJlVnk0Z2NMM1phTEswMzlvSzd6SkdNUVN4UHA1RTVubGxDQlk3eENYVUxBNUdfTkVPTmk5VUhtWjU?oc=5"
-      },
-      {
-        "tittel": "Analytikerne klinker til i Fredriksen-aksje",
-        "kilde": "Finansavisen",
-        "dato": "2023-05-26",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGRqNU92VWoyMm5zUTlabWFSdE9tLVFvUndPc3lwUGQ3cW1HS0s0Ni1hX193ZUVLNnJscmNDaDRmWVpQOFBYXzgwRzlRMkg5Q0dwS1Raa19hNE9ZNGdxaF9NUVBaaEhZSkVvd3V1YTZULUhZeGdsa3hmVlVfVURTQ2Jsd1V4Sl80QzRUdHpxRlZhbzZ2R3ZQVzRHSS1mUQ?oc=5"
       }
     ]
   },
@@ -890,6 +890,12 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52S0NydFJSa3pYOE96TDFNdXJIMkdpdF9RUXF1X2lKR3YwVGcwX1FlcDNPdFhaaTROZDgyejdhOUJBYjl1MFY4Mm9WTDRXdlU1ZlJqZGNDM2U1d3JUQUlqTGtrY1NhQQ?oc=5"
       },
       {
+        "tittel": "Kursoppgang etter Fredriksens hamstring",
+        "kilde": "Finansavisen",
+        "dato": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdjE3eG5ta3lPWVk4WHBVMGN4VWEwTm9MdHZTTGYybTRYRHdTUG9NZ0dUcGtsN1U1VVBlRHNqRmZGNXpFb19DNVFtRTFHeDdmNVlEQWt3aEd4d0t4T1FqNkdjYnFQWDdHT3poRDZPTnM4Q0UtVXM3TlBfMk5PV3VHODQ2UG5uejNkQWpxRjA5VmprRGlSLThXRw?oc=5"
+      },
+      {
         "tittel": "Aksjen raste etter arrestasjon",
         "kilde": "Finansavisen",
         "dato": "2026-11-26",
@@ -900,12 +906,6 @@
         "kilde": "E24",
         "dato": "2026-11-23",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEM4ZmJCc3oxYVhkMHQ5eE84Q2dLSjlWaWhDTzFBcENfd0R5NHI2dUU1aGRKZXZBdmxkSGZQRFh2dGZtUzhIVm9sWE1SQ3NJblhMalJINTBlQkM1cFdkazNhQnNrWjV3ZThaZ1dndm9OZ0FpVWxiamdCd0lRSWNvOUFJWlVfSW5MZVN0RXhmdXM3VHRKRThF?oc=5"
-      },
-      {
-        "tittel": "Meglerhus splittet om emisjon i Vår Energi",
-        "kilde": "Energiwatch.no",
-        "dato": "2026-11-23",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnaTBES2xKcXBDVTE0a2dndE52NG1BcFVzb1BYRXhJQzVITmJEYVlxTi1TT1U0YVJHVy0zU25GbnBITjJscGNxd21fdmxSZ2doZVFPSHNzZ29kc2tCNGpEMmVoUklOUkVDMnZPUg?oc=5"
       }
     ]
   },
@@ -1042,16 +1042,22 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnlDUEJ6R3JNd25aN05iWXM0QmtIZkw1R3RxSGFtN19EOGJueEpBQkFWWGw4R0tmWGRRb3NrSG9uYUVET0xwUzJONmEtZWJxdV9FNUFMQk1RVmRMejRpOEU4bVhPcE9FM2RvYzhQWVZDLVAxUGxkaTVsMTEyelpya1VRT0E1M3dEbzdTeFlCeHNCa041QVlOUVBxbjhDQQ?oc=5"
       },
       {
-        "tittel": "KITRON: ARCTIC OG DNB CARNEGIE OPPGRADERER TIL KJØP, NEDJUSTERER KURSMÅL",
-        "kilde": "Finansavisen",
-        "dato": "2026-10-23",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnRVY2NqWDIyN3gtczY1NVZMbjdKb0lrNW1wa0dQd0NMSHM1OE9RbWw0VVd4U0sxZTZ6a3hoZ3pJUnBfRC0xVnlxNEVNSlF4UTQtOWFoVjY0VTNPZGNqWlM0dWZFd3VrbFVWTi1zUFJMWXAzakRSTHpVc3VMSGg4MmoyLWpEblI1a1Z1QkhRbkg3aGd3LTFrRnJHbER6dU1FYmNmVXpsNzFXTE1jR2EwWEE3WHczVWpJSXR1SVE2SQ?oc=5"
+        "tittel": "Oppgang på Oslo Børs – shippingaksjer klatret",
+        "kilde": "Dagens Næringsliv",
+        "dato": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUm9qMVhZX1cxeTViamVQeVhROWFPTFYxQjZINTRMOTZkT0VxSm1POU1YSzFoT3JKRlVFcDRVSk1jWFQtajZZczVEN0ZFLUJKWmF6Y2h5Qlk4dG5xS2R1WDRsbXRqeTNtMHpVR1h0NUkteGgtS1F3Ujl6ZUd5aUZZbWxZenRnQjdqVHI0V1hoYW9Tdw?oc=5"
       }
     ]
   },
   "TEL.OL": {
     "navn": "Telenor",
     "nyheter": [
+      {
+        "tittel": "Storbank kutter igjen: – Stormskyer over Norge",
+        "kilde": "Finansavisen",
+        "dato": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdlg2SGpJQ3I2cGJITUVGdFFySnpqNVdrNHAzcUpnQ0ZIWmdJemNhSVVkTkU3SUN5SHBwUjhLYm9HZUN0TUpmSlBqM3RUVlBjQmZnMnVGY1FsUFQ3S0RMc3VpeUdyUGVPaTFJanpFNTNicEpWdmNPVjVBWDZodGlKRnB0MVdNVkVXWFAyUGxQVFRSZFpsblNDWFIyZw?oc=5"
+      },
       {
         "tittel": "Telenor slo forventningene: Tror ikke på kursfest",
         "kilde": "Finansavisen",
@@ -1075,12 +1081,6 @@
         "kilde": "Nettavisen",
         "dato": "2026-09-15",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjhqWXZkdHFhdzUtUUlVdHZvdWI4XzRubEhXbEtDWDdFZXYybzlrQVp2ZWEzZzBKU1pmUUF4VEoyd29XUklCbDJVVGphbTFGWXJQYWpDcGVXSk9XX1FweExBRjB2T296a0twREM0SzFoQ29UM2xaUk0zdDZmWW1LdHEyeVlhdDhFSVJhdEFOOWlSQQ?oc=5"
-      },
-      {
-        "tittel": "Tankaksjer steg på Oslo Børs",
-        "kilde": "E24",
-        "dato": "2026-09-15",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JbTJ5V0k3MGhSdE5WWEpuWFlvVkw4R2ZGdDRETFRFOEY5M1hxMERReDNfMXBNWEpQbVlkM2VpRDk4M2h6TlpRdzBQdURGUUxEZWViTWh1T1dBY2V4SDV5eU16Z0JxcHphSENvdVRDUQ?oc=5"
       }
     ]
   },
@@ -1176,16 +1176,16 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamdKVFlJRnBNZ1FiN3B2V0N3c1B0ejJVMk5Pc1FtMnQxbzhrQ0N3V2FidDRIN0haUFBaZnBSd1ZJZHo0NkUzOXB3LTlIY0tqUnNQS1lmWUlrWU1TOGxTSTdJaEVDZGgxNUk5V0E0RklQSVRsMV85RXI4Y1ZLQWRYNEgya1NLVTd5?oc=5"
       },
       {
+        "tittel": "Aksjedesk | Odfjell Drilling kursmål 2026/2027: 20% oppside – anbefaling og aks...",
+        "kilde": "TradeDesk.dk",
+        "dato": "2026-08-23",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tcHdMcXNFWkNaVDVGekx1NnNnLTNMaEw5TWhXdzEwSHFyTkt1dFdBQXJRUUJjMWdCVDlqaGFneHlZRFlCMHNMZ3F0T3c1Zw?oc=5"
+      },
+      {
         "tittel": "Fall på Oslo Børs etter resultatrush: Nordic Mining fortsatte ned",
         "kilde": "E24",
         "dato": "2026-08-18",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlMyNUlTOHF6cVRtUVlGWWpPaDIzZFRnTGg3WFpWSTBLZjY4QTFkY2hKaTVoRkg0ckN1UnluMy1uZTdWM1p3d1dIazgzNF9yVi0wTlNTYV85eG9uQkdzOEd5Mk0xeTdkOEt1Z1lQeTdPM2FYcUdWQ1VnOFBCTjNzcEJnRExEN0F2M0hGUmhQc3BEUFNuWnlSZWRpMXVRc1lNWVRkQVBkREl2M0JQZEJyZ0J3?oc=5"
-      },
-      {
-        "tittel": "Varsler underskudd: Aksjen slaktet",
-        "kilde": "Finansavisen",
-        "dato": "2026-08-18",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjdPSi1hb084MS14ako2WDA4ZVRuVHludzZ6MkxjMUoxOFZKV2tkMDA1LU10T2FPT3NNNXhLallKdmlXMHkxa0tmVnd0RVZESDJmdFNZczJwOWFfU2V1ZHBiTElnSnZKOVM3YVpjZ1Y0UnVRdmtYQ1lIV1RlVWRGSEYtVkR2ZDQ2LUJQOGxmang?oc=5"
       }
     ]
   },
@@ -1333,22 +1333,16 @@
     "navn": "Aker BP",
     "nyheter": [
       {
+        "tittel": "Sitter på Aker BP-aksjer for 22 milliarder – snart kan de selge",
+        "kilde": "Finansavisen",
+        "dato": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWg1bC1fVjJFNjZFV3RYYW5FMEVkQWp5MTZfTzk1UDhRZEZtaU4wQlRTNFFVb28xQzVOeHZnUEJjekd4ZUFyQlR2ZWxJTDVXU05rYzFhczh5T3VuMnFra3h4NTBOUm1Bb184bHo1dVVSeWlkZlMyTDdtYktobGNDdmhZa0kyX3dGcjU2OEhJZGFaQmJSblRQbXIzWjdNS0FQcWxTeFpwMXV2VE94T05NYjZfRXd0dw?oc=5"
+      },
+      {
         "tittel": "Oppgraderer aksje etter verste uke siden 2020",
         "kilde": "Finansavisen",
         "dato": "2026-11-10",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUkN1MlVCaFpBelF3SUQ3Ui1Wb1RjQlFZX3dRcE93N3FZUklUMzVpQjFWczFXMlBBbUZfZUQzQ0YxTHN6RTNzX2U1R1Jfbkk0R1JoNldwZENhcEcwWUhpLWoxM1JpSHQ0QUcxOVhvM3NGb3BRR0U2WG9kTWNzQjZSQzFnVTVGeWNSb1pBa0puS1NfY2VyMHVIMFNmVnBsRTNw?oc=5"
-      },
-      {
-        "tittel": "AKER BP: ABG SUNDAL COLLIER OPPGRADERER TIL HOLD, KURSMÅL 325",
-        "kilde": "Finansavisen",
-        "dato": "2026-11-06",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDlTem5manNlS0EtM1NMMjRZbzFsNXNNczBoYmVfU3dIQ1ZUcEZLZ1E0RmRDaU5nWGNrUlZnWUNFY1pCNzJtR0RwWVQ5UlpCTGNRT1VWUThncVJVVVF4cmpEcHBmRGVqVm5fUXRBd0NWWHZvTzY1bWl6TGM3MGhEdWhSLV9TZDBMcVZ1ZlhSSVBOeDRpX01GRlFXQUU3ZUVxdEdmYVpqa1dIam1ETkJFSQ?oc=5"
-      },
-      {
-        "tittel": "Hvorfor kjøper ikke Røkke Aker BP-aksjer på supersalg? (+)",
-        "kilde": "Dagens Næringsliv",
-        "dato": "2026-11-05",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM09ucUs1eV95QnR5OUNyeHZaMGZfa1cxN2p2V2Z3WlotTGpEcEl3eDVTUjl0WERsUGphYm5TOFk1b3JNTEU1S0lEQTlId1c2cjBZNDdGWlNxaC01TGJTQW0yX2w0RjdkdUhHYkNHWXpqRUhicHVlS0RWWmpONFhXNm5OTzF6QThhelpJcnJ0SXFKNkJJbHEyN2JwN2tnZw?oc=5"
       },
       {
         "tittel": "Analytiker mener «dumping» av aksjer gir hardt salgspress i Aker BP",
@@ -1361,6 +1355,12 @@
         "kilde": "E24",
         "dato": "2026-11-05",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nbk90RnFYal9TYVVVRHVWUXk3NlhkWnJubmxTaHM0N0JQblI1Y2xWWkJmQTBfMTdIZ2RsQ05GeUhTM0w5SDZDRWpvMmN1dzJKNEJISy15UTYwZElUMjhQUFFWZlRWT2NDWVZHd0NLNA?oc=5"
+      },
+      {
+        "tittel": "Solgte med tosifret rabatt i Aker BP",
+        "kilde": "Dagens Næringsliv",
+        "dato": "2026-11-04",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xRFh0YkZxNTR1bWNIYzM5NXhZbEJINXpJWkNFWEpxajhHcDBKMlJod2Jkc3lId2pZSkVmMXJ3X1RVSnh5ZGJNcUlrWDRFcWdvZTBRdlgwSGtWZnJKTlJHeHZ2Q3FxcWlVa2xQOEhzMEkwWDVNYW9GS2UwWQ?oc=5"
       }
     ]
   },
@@ -1391,22 +1391,16 @@
     "navn": "DNB",
     "nyheter": [
       {
+        "tittel": "DNB legger listen som Nordea – kan finne flere kutt",
+        "kilde": "Dagens Næringsliv",
+        "dato": "2026-11-10",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelhwZzRXUjZvUXY2WG9fSTdhOXNYN0U2d0tMeUhHY29kbkpDOHpEUlFDTzR3c1U5b3RVNHBPMzc1N05UTFU0NXZReUQ0Wm8xTjNCQ3lnYzA5THdTN1dxSW9DdzVNN3N1WGJmU0todEp3RjB1NV8xMGR5ZGpoUjFpZFFXcHRJaVBMR2djVFJsTVdDT0VEMFd5dzFVWWN6NkRHSzE2T3lCaW5MM2VOSXVWcDdKODI2dw?oc=5"
+      },
+      {
         "tittel": "Oslo Børs trosset oljeprisfall",
         "kilde": "Dagens Næringsliv",
         "dato": "2026-11-10",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFNUTjNCbkFfLWEwVTNjMDhlNWkzb1k4NWswVTQ5ZFVRelBzUDJRd1RsRU1BVXJ1NEJjQko1Z1Vhck93VjFpM0VHUjRvQW5ZMGNPUjlLd3JMYXEtY1JBRW4tdEFOb2ZhM25JZWtfR0dkMGtRS0pQRHJONkZBYk1WU2xjZmZETmlBd2JGdg?oc=5"
-      },
-      {
-        "tittel": "KOMMENTAR: DNB FALLER NOE TILBAKE, LERØY OG AUSTEVOLL STIGER",
-        "kilde": "Finansavisen",
-        "dato": "2026-11-10",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUJVZm5rZUJPNThsdmFCOTNPWjBlVG9xMzNJeGdESWtXNzVIVERCSEFrcElROWhNVEhCNUFYTEktM1h0NXJneW5IM2o5V1Z1ZHZwQWUzMUhnM0tUT25qNHJDZFU3X081bS1JZGxyaklzYUJrVklVeU40LTdXdXVrV2N1WjlBTGh4bHFjVVA2N0FCd0ZmWlhTVzJIV0VTNXpmdXd4c1hEM0U1T0NvdG5V?oc=5"
-      },
-      {
-        "tittel": "DNB legger listen som Nordea – kan finne flere kutt",
-        "kilde": "Dagens Næringsliv",
-        "dato": "2026-11-09",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelhwZzRXUjZvUXY2WG9fSTdhOXNYN0U2d0tMeUhHY29kbkpDOHpEUlFDTzR3c1U5b3RVNHBPMzc1N05UTFU0NXZReUQ0Wm8xTjNCQ3lnYzA5THdTN1dxSW9DdzVNN3N1WGJmU0todEp3RjB1NV8xMGR5ZGpoUjFpZFFXcHRJaVBMR2djVFJsTVdDT0VEMFd5dzFVWWN6NkRHSzE2T3lCaW5MM2VOSXVWcDdKODI2dw?oc=5"
       },
       {
         "tittel": "Analytikere: Dette bør du vite før DNBs kapitalmarkedsdag",
@@ -1419,6 +1413,12 @@
         "kilde": "Finansavisen",
         "dato": "2026-10-26",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXh3cUlXSjlJY1lzM1g4S2VtUkZZOTNhT2NjZks5MmNEUkZWZ2Fyd0dtMXdxYTVYOW11Qzl2ZDNOaXE4RTk5TGc3OHA5NVgycE4tcDRPX3AtQk5aVlRRZmNNUmo4bG5OdHp2aWJldGRORGlxbUNsTEFrQUFZT2ltWHJweThCbi1YTVE?oc=5"
+      },
+      {
+        "tittel": "DNB håver inn 12,5 milliarder - aksjen stiger",
+        "kilde": "Nettavisen",
+        "dato": "2026-10-21",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeG1vQWlrRFd6MGI3X1FTWVREVHBjZi1LNVlkSkwzamt1QS1KTWJOODNSOUtFbXFPLXNCQ21JVnIwOE1ORE1mendTZHBkaTlhZ0hVaE9adUtfdTNaZ1JncjY1RERUNHNzU3VJZ2pTVVJCanJUQlpNdUhrS1VFSm9OY2VsNlNiU19QMlEwWFhMeDFoOEowU0pn?oc=5"
       }
     ]
   },
@@ -1433,7 +1433,7 @@
       },
       {
         "tittel": "Storebrand-sjefen vil ta opp kampen på forsikring: – Viser at vi kan være en utfordrer",
-        "kilde": "Dagens Næringsliv | DN",
+        "kilde": "Dagens Næringsliv",
         "dato": "2026-07-14",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3Y4ckdkQmZoU2pjckFzdVN4T3hpVER1NHFIMVpMODh6ZG9VZ2M3Q2x4bWF6RGxkWXUwYk9Wa1V0Uzl6ZEhqSU0yXzdFRDJoMTVhc2VOWERPby1pUGxCQjhsV2RlZ0lNbUxxa1p1UklJOTkwRzBPVGFoVXFEakYwNFh2aHFxdlItNjYtXzQtOVo4c085aFdUSE4tRVFtSWd6SUd3U2NtMElFT2xpTFF2NWtRVHBJTTMzNkhQRDNkeWE3SzV1Nk43SnRvNA?oc=5"
       },
