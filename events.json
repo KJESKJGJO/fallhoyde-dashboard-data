@@ -55,6 +55,12 @@
         "tittel": "Aker-eksponeringen mot Nscale møtte usikkerhet om amerikansk lisens",
         "forklaring": "Bloomberg rapporterte at Nscale, der Aker er en av de største eierne, kan trenge amerikansk lisens for å fortsette å levere AI-kapasitet til ByteDance med avanserte Nvidia-brikker. Dette kan påvirke verdsettelsen av Akers porteføljeeksponering og var en relevant nyhet samme dag som den nye bunnen; kilden fastslår ikke at den alene forklarer aksjefallet.",
         "kilde_url": "https://www.marketscreener.com/news/nscale-may-need-u-s-license-to-provide-ai-capacity-to-tiktok-owner-bn-ce785ed2d18eff2d"
+      },
+      {
+        "dato": "2026-12-10",
+        "tittel": "Aker-aksjen falt etter at Nscale satte datasenterbygging på pause",
+        "forklaring": "Nscale varslet en midlertidig pause i byggingen av Monarch Compute Campus i West Virginia mens selskapet arbeider med å sikre finansiering. Aker er en betydelig aksjonær i Nscale, og samtidige markedsomtaler knyttet dette til fallet i Aker-aksjen; dette er relevant kontekst, ikke bevis på at nyheten var eneste årsak.",
+        "kilde_url": "https://www.investing.com/news/stock-market-news/aker-stock-drops-as-nscale-halts-data-center-construction-93CH-5078354"
       }
     ]
   },
@@ -240,6 +246,12 @@
         "tittel": "Q3-rapport: sterk omsetningsvekst, men lønnsomhet og driftskostnader tynget",
         "forklaring": "Cadeler rapporterte 23. november sterk omsetningsvekst i Q3, men lavere nettoresultat og press fra prosjektkostnader, fartøystans og integrasjonskostnader etter Menck-oppkjøpet. Investing.com knyttet markedets negative reaksjon til disse lønnsomhets- og driftsbekymringene.",
         "kilde_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-cadeler-posts-strong-q3-revenue-growth-in-2026-93CH-5045766"
+      },
+      {
+        "dato": "2026-12-10",
+        "tittel": "Cadeler A/S vedtar å søke om avnotering fra Oslo Børs",
+        "forklaring": "På ekstraordinær generalforsamling vedtok Cadeler å søke om avnotering av Cadeler A/S-aksjene fra Euronext Oslo Børs, samtidig som prosessen med tvangsinnløsning av minoritetsaksjene ble fulgt opp. Meldingen kom på den nye bunndatoen og gir relevant selskapskontekst, men dokumenterer ikke alene årsaken til kursfallet.",
+        "kilde_url": "https://newsweb.oslobors.no/message/688566"
       }
     ]
   },
