@@ -108,6 +108,12 @@
         "tittel": "Fallende oljepris legger press på europeiske energiselskaper",
         "forklaring": "En markedsartikkel 23. november beskrev at oljepris under 90 dollar presset europeiske olje- og gassaksjer, og trakk fram Aker BP blant de norske produsentene som hadde falt betydelig i november. Dette er sektor- og råvarekontekst, ikke en ny selskapsspesifikk melding.",
         "kilde_url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14029924/11/26/el-petroleo-pierde-los-90-dolares-y-presiona-en-bolsa-a-las-energeticas-europeas.html"
+      },
+      {
+        "dato": "2026-12-11",
+        "tittel": "Brent falt etter signaler om lavere geopolitisk risikopremie",
+        "forklaring": "Reuters meldte 11. desember at Brent- og WTI-terminer falt rundt 2 prosent tidlig på dagen etter signaler om mindre geopolitisk risikopremie knyttet til Iran, og at begge lå over 3 prosent ned for uken. Aker BP falt 5,52 prosent samme handelsdag; dette gir olje- og sektorkontekst, men kilden alene beviser ikke at oljeprisfallet var hele årsaken.",
+        "kilde_url": "https://reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
       }
     ]
   },
@@ -918,6 +924,12 @@
         "tittel": "Goldman nedgraderer Norsk Hydro og kutter kursmålet",
         "forklaring": "Goldman Sachs nedgraderte Norsk Hydro fra «kjøp» til «nøytral» og senket kursmålet fra 100 til 79 kroner. Begrunnelsen var blant annet lavere aluminiumspremier og høyere kostnader, og Goldman reduserte EBITDA-prognosene for 2026 og 2027 med 6 prosent; artikkelen dokumenterer ikke en umiddelbar kursreaksjon, så dette er relevant negativ analytikerkontekst etter Q3-resultatene, ikke en bekreftet direkte årsak til bunnen 2. november.",
         "kilde_url": "https://uk.investing.com/news/stock-market-news/goldman-cuts-norsk-hydro-as-falling-premiums-rising-costs-weigh-4931335"
+      },
+      {
+        "dato": "2026-12-11",
+        "tittel": "UBS senket kursmålet til 70 kroner og gjentok nøytral",
+        "forklaring": "Finwire meldte 11. desember at UBS reduserte kursmålet fra NOK 85 til NOK 70 og gjentok nøytral anbefaling. Hydro satte samtidig ny bunn i kursserien; analytikerkuttet er nærliggende negativ kontekst, men kilden dokumenterer ikke at dette alene forårsaket fallet.",
+        "kilde_url": "https://www.marketscreener.com/news/ubs-cuts-price-target-for-norsk-hydro-to-nok-70-85-reiterates-neutral-ce7850d8dc8df521"
       }
     ]
   },
