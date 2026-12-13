@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:05:21Z",
+  "generated_at": "2026-12-13T04:58:23Z",
   "holdinger": [
     {
       "ticker": "HUNT.OL",
@@ -11,7 +11,7 @@
           "utlost": false,
           "forklaring": "Siste sluttkurs 23,50 NOK (2026-12-11) er over varselgrensen på 12,50 NOK.",
           "siste_kurs": 23.5,
-          "sist_sjekket_utc": "2026-12-12T05:05:18Z",
+          "sist_sjekket_utc": "2026-12-13T04:58:19Z",
           "kursdato": "2026-12-11",
           "kilde": "HUNT_OL.csv (siste sluttkurs)"
         },
@@ -29,7 +29,7 @@
           "forklaring": "Ingen aktive, meldepliktige shortposisjoner (≥ 0,5%) registrert i Hunter Group akkurat nå (siste registrerte hendelse i registeret: 2026-11-24).",
           "akkumulert_short_pct": 0.0,
           "kilde": "https://ssr.finanstilsynet.no/Home/Details/NO0012953720",
-          "sist_sjekket_utc": "2026-12-12T05:05:19Z"
+          "sist_sjekket_utc": "2026-12-13T04:58:21Z"
         },
         {
           "faktor": "volumavvik",
@@ -41,12 +41,12 @@
           "snittvolum_20d": 5285201.0,
           "multiplikator": 0.65,
           "kursendring_pct": -3.89,
-          "sist_sjekket_utc": "2026-12-12T05:05:20Z"
+          "sist_sjekket_utc": "2026-12-13T04:58:22Z"
         },
         {
           "faktor": "flaggemelding",
           "navn": "Flaggemelding (større eierandel - Oslo Børs Newsweb)",
-          "sist_sjekket_utc": "2026-12-12T05:05:20Z",
+          "sist_sjekket_utc": "2026-12-13T04:58:22Z",
           "utlost": true,
           "forklaring": "The Goldman Sachs Group, Inc. sendte flaggemelding 10/12/2026: eierandelen økte fra 3,58% til 5,18% av stemmene i Hunter Group.",
           "kilde": "https://newsweb.oslobors.no/message/688806"
