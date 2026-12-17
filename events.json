@@ -584,6 +584,12 @@
         "tittel": "Fearnley nedgraderte Grieg Seafood til hold",
         "forklaring": "MarketScreener/Finwire meldte at Fearnley senket anbefalingen fra kjøp til hold og kursmålet til NOK 24. Ny bunn kom to handelsdager senere; nedgraderingen er en nærliggende sentimenthendelse, men kilden fastslår ikke at den alene forårsaket kursfallet.",
         "kilde_url": "https://www.marketscreener.com/news/fearnley-downgrades-grieg-seafood-to-hold-buy-target-price-nok-24-bn-ce785edcde80f72c"
+      },
+      {
+        "dato": "2026-11-13",
+        "tittel": "Q3-tap etter algehendelse og vedvarende kostnadspress",
+        "forklaring": "Q3-oppdateringen meldte at en algehendelse i Rogaland bidro til et operasjonelt EBIT-tap på NOK 91 millioner, og at oppdretts- og hovedkontorkostnadene fortsatt var for høye. Dette gir dokumentert bakgrunn for den videre svake kursutviklingen fram mot ny bunn 16. desember, men beviser ikke alene årsaken til dagsfallet.",
+        "kilde_url": "https://www.seafoodsource.com/news/grieg-seafood-reports-q3-loss-following-algal-event-stresses-continued-need-to-drive-down-costs"
       }
     ]
   },
@@ -667,6 +673,12 @@
         "tittel": "Ny bunn etter forslag om gjeldskonvertering",
         "forklaring": "Aksjen satte ny bunndato 9. desember etter ytterligere fall i dagene etter selskapets 4. desember-melding om et første trinn i finansiell restrukturering: om lag halvparten av utestående konvertible lån foreslås konvertert til egenkapital til NOK 1,42 per aksje. Forslaget innebærer mulig betydelig utvanning; meldingen er relevant risikokontekst, men dokumenterer ikke alene årsaken til fallet på selve bunndagen.",
         "kilde_url": "https://hexagonpurus.com/news/hexagon-purus-provides-update-on-financial-restructuring-and-calls-for-an-extraordinary-general-meeting-to-propose-a-debt-to-equity-conversion"
+      },
+      {
+        "dato": "2026-12-10",
+        "tittel": "Hovedaksjonær støtter foreslått gjeldskonvertering",
+        "forklaring": "Hexagon Composites opplyste at selskapet vil støtte forslaget om å konvertere rundt halvparten av Hexagon Purus' to utestående konvertible lån til aksjer til NOK 1,42 per aksje. Dette innebærer mulig utvanning og er relevant risikokontekst før den nye bunnen 16. desember, men kilden fastslår ikke at meldingen alene forårsaket fallet.",
+        "kilde_url": "https://hexagonpurus.com/news/hexagon-purus-asa-support-for-proposal-for-debt-to-equity-conversion"
       }
     ]
   },
