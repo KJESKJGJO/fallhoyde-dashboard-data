@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-12-18T21:41:44Z",
+  "kandidater": [
+    {
+      "ticker": "KOG.OL",
+      "navn": "Kongsberg Gruppen",
+      "sektor": "Forsvar/industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 18 %",
+        "avkastning på egenkapital 33 %",
+        "gjeld/egenkapital 24 %",
+        "utbytte 0.6 %"
+      ],
+      "markedsverdi_mrd_nok": 336.5,
+      "pe": 58.264835,
+      "utbytte": 0.005774278
+    },
+    {
+      "ticker": "AKRBP.OL",
+      "navn": "Aker BP",
+      "sektor": "Energi",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 16 %",
+        "avkastning på egenkapital 18 %",
+        "gjeld/egenkapital 79 %",
+        "utbytte 0.9 %"
+      ],
+      "markedsverdi_mrd_nok": 190.8,
+      "pe": 9.266646,
+      "utbytte": 0.00880175
+    },
+    {
+      "ticker": "GJF.OL",
+      "navn": "Gjensidige",
+      "sektor": "Finans",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 15 %",
+        "avkastning på egenkapital 27 %",
+        "gjeld/egenkapital 26 %",
+        "utbytte 3.5 %"
+      ],
+      "markedsverdi_mrd_nok": 144.6,
+      "pe": 20.911064,
+      "utbytte": 0.03508772
+    },
+    {
+      "ticker": "MOWI.OL",
+      "navn": "Mowi",
+      "sektor": "Sjømat",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 11 %",
+        "avkastning på egenkapital 17 %",
+        "gjeld/egenkapital 82 %",
+        "utbytte 0.3 %"
+      ],
+      "markedsverdi_mrd_nok": 115.8,
+      "pe": 14.366014,
+      "utbytte": 0.0034489052
+    },
+    {
+      "ticker": "FRO.OL",
+      "navn": "Frontline",
+      "sektor": "Shipping",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 65 %",
+        "avkastning på egenkapital 78 %",
+        "gjeld/egenkapital 87 %",
+        "utbytte 1.7 %"
+      ],
+      "markedsverdi_mrd_nok": 102.5,
+      "pe": 5.0665784,
+      "utbytte": 0.016844682
+    },
+    {
+      "ticker": "WAWI.OL",
+      "navn": "Wallenius Wilhelmsen",
+      "sektor": "Shipping",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 12 %",
+        "avkastning på egenkapital 21 %",
+        "gjeld/egenkapital 75 %",
+        "utbytte 0.6 %"
+      ],
+      "markedsverdi_mrd_nok": 73.9,
+      "pe": 11.626298,
+      "utbytte": 0.0055151517
+    },
+    {
+      "ticker": "AKER.OL",
+      "navn": "Aker ASA",
+      "sektor": "Holding",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 69 %",
+        "avkastning på egenkapital 45 %",
+        "gjeld/egenkapital 64 %",
+        "utbytte 2.9 %"
+      ],
+      "markedsverdi_mrd_nok": 73.7,
+      "pe": 2.6391492,
+      "utbytte": 0.029204432
+    },
+    {
+      "ticker": "HAFNI.OL",
+      "navn": "HAFNIA LIMITED",
+      "sektor": "Industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 27 %",
+        "avkastning på egenkapital 27 %",
+        "gjeld/egenkapital 32 %",
+        "utbytte 0.2 %"
+      ],
+      "markedsverdi_mrd_nok": 44.4,
+      "pe": 5.9032717,
+      "utbytte": 0.002147651
+    },
+    {
+      "ticker": "PROT.OL",
+      "navn": "Protector Forsikring",
+      "sektor": "Finans",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 16 %",
+        "avkastning på egenkapital 33 %",
+        "gjeld/egenkapital 28 %",
+        "utbytte 4.4 %"
+      ],
+      "markedsverdi_mrd_nok": 42.4,
+      "pe": 17.440678,
+      "utbytte": 0.043737575
+    },
+    {
+      "ticker": "WWI.OL",
+      "navn": "WILH. WILHELMSEN HOLDING SER. A",
+      "sektor": "Industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 43 %",
+        "avkastning på egenkapital 15 %",
+        "gjeld/egenkapital 11 %",
+        "utbytte 0.3 %"
+      ],
+      "markedsverdi_mrd_nok": 39.7,
+      "pe": 7.647388,
+      "utbytte": 0.0030202991
+    },
+    {
+      "ticker": "DOFG.OL",
+      "navn": "DOF GROUP ASA",
+      "sektor": "Industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 21 %",
+        "avkastning på egenkapital 23 %",
+        "gjeld/egenkapital 77 %",
+        "utbytte 1.1 %"
+      ],
+      "markedsverdi_mrd_nok": 35.8,
+      "pe": 7.7564106,
+      "utbytte": 0.010638298
+    },
+    {
+      "ticker": "BWLPG.OL",
+      "navn": "BW LPG",
+      "sektor": "Shipping",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 19 %",
+        "avkastning på egenkapital 38 %",
+        "gjeld/egenkapital 39 %",
+        "utbytte 1.6 %"
+      ],
+      "markedsverdi_mrd_nok": 34.9,
+      "pe": 5.1733456,
+      "utbytte": 0.015734896
+    },
+    {
+      "ticker": "HAUTO.OL",
+      "navn": "HOEGH AUTOLINERS ASA",
+      "sektor": "Industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 25 %",
+        "avkastning på egenkapital 27 %",
+        "gjeld/egenkapital 62 %",
+        "utbytte 1.0 %"
+      ],
+      "markedsverdi_mrd_nok": 32.6,
+      "pe": 8.794402,
+      "utbytte": 0.010024798
+    },
+    {
+      "ticker": "OET.OL",
+      "navn": "OKEANIS ECO TANKERS",
+      "sektor": "Industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 61 %",
+        "avkastning på egenkapital 97 %",
+        "gjeld/egenkapital 78 %",
+        "utbytte 2.0 %"
+      ],
+      "markedsverdi_mrd_nok": 31.1,
+      "pe": 4.6299524,
+      "utbytte": 0.019824341
+    },
+    {
+      "ticker": "ODL.OL",
+      "navn": "Odfjell Drilling",
+      "sektor": "Oljeservice",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 20 %",
+        "avkastning på egenkapital 15 %",
+        "gjeld/egenkapital 66 %",
+        "utbytte 0.9 %"
+      ],
+      "markedsverdi_mrd_nok": 25.8,
+      "pe": 11.798245,
+      "utbytte": 0.009469697
+    },
+    {
+      "ticker": "NORBT.OL",
+      "navn": "NORBIT",
+      "sektor": "Teknologi",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 16 %",
+        "avkastning på egenkapital 38 %",
+        "gjeld/egenkapital 88 %",
+        "utbytte 2.7 %"
+      ],
+      "markedsverdi_mrd_nok": 11.9,
+      "pe": 25.25815,
+      "utbytte": 0.026939655
+    },
+    {
+      "ticker": "MPCC.OL",
+      "navn": "MPC CONTAINER SHIPS",
+      "sektor": "Industri",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 42 %",
+        "avkastning på egenkapital 20 %",
+        "gjeld/egenkapital 39 %",
+        "utbytte 0.8 %"
+      ],
+      "markedsverdi_mrd_nok": 10.8,
+      "pe": 5.201405,
+      "utbytte": 0.007706256
+    },
+    {
+      "ticker": "PEXIP.OL",
+      "navn": "PEXIP HOLDING",
+      "sektor": "Teknologi",
+      "kvalitetsscore": 5.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 22 %",
+        "avkastning på egenkapital 24 %",
+        "gjeld/egenkapital 3 %",
+        "utbytte 0.4 %"
+      ],
+      "markedsverdi_mrd_nok": 8.5,
+      "pe": 25.63291,
+      "utbytte": 0.0037847643
+    },
+    {
+      "ticker": "EQNR.OL",
+      "navn": "Equinor",
+      "sektor": "Energi",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "avkastning på egenkapital 28 %",
+        "gjeld/egenkapital 66 %",
+        "utbytte 0.4 %"
+      ],
+      "markedsverdi_mrd_nok": 889.4,
+      "pe": 8.053476,
+      "utbytte": 0.0042391303
+    },
+    {
+      "ticker": "DNB.OL",
+      "navn": "DNB",
+      "sektor": "Finans",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 47 %",
+        "avkastning på egenkapital 14 %",
+        "utbytte 5.8 %"
+      ],
+      "markedsverdi_mrd_nok": 447.1,
+      "pe": 11.655604,
+      "utbytte": 0.057971016
+    },
+    {
+      "ticker": "TEL.OL",
+      "navn": "Telenor",
+      "sektor": "Telekom",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 25 %",
+        "avkastning på egenkapital 33 %",
+        "utbytte 7.1 %"
+      ],
+      "markedsverdi_mrd_nok": 186.4,
+      "pe": 8.1371975,
+      "utbytte": 0.07142857
+    },
+    {
+      "ticker": "NHY.OL",
+      "navn": "Norsk Hydro",
+      "sektor": "Industri",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "avkastning på egenkapital 12 %",
+        "gjeld/egenkapital 31 %",
+        "utbytte 4.6 %"
+      ],
+      "markedsverdi_mrd_nok": 128.6,
+      "pe": 9.933231,
+      "utbytte": 0.046040513
+    },
+    {
+      "ticker": "VAR.OL",
+      "navn": "Vår Energi",
+      "sektor": "Energi",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "netto margin 13 %",
+        "avkastning på egenkapital 112 %",
+        "utbytte 0.3 %"
+      ],
+      "markedsverdi_mrd_nok": 118.7,
+      "pe": 7.431271,
+      "utbytte": 0.0027497062
+    },
+    {
+      "ticker": "SUBC.OL",
+      "navn": "Subsea7",
+      "sektor": "Oljeservice",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "avkastning på egenkapital 16 %",
+        "gjeld/egenkapital 17 %",
+        "utbytte 0.3 %"
+      ],
+      "markedsverdi_mrd_nok": 114.2,
+      "pe": 16.308867,
+      "utbytte": 0.003369906
+    },
+    {
+      "ticker": "ORK.OL",
+      "navn": "Orkla",
+      "sektor": "Forbruksvarer",
+      "kvalitetsscore": 4.0,
+      "begrunnelse": [
+        "lønnsom siste 12 mnd",
+        "avkastning på egenkapital 15 %",
+        "gjeld/egenkapital 54 %",
+        "utbytte 3.7 %"
+      ],
+      "markedsverdi_mrd_nok": 102.9,
+      "pe": 16.850998,
+      "utbytte": 0.036563072
+    }
+  ]
+}

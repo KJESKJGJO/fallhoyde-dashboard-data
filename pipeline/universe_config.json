@@ -1,0 +1,731 @@
+{
+  "valgt": "2026-12-18T21:41:44Z",
+  "regler": {
+    "min_markedsverdi_nok": 2000000000.0,
+    "min_median_omsetning_nok": 10000000.0,
+    "omsetning_dager": 60,
+    "hysterese": 0.75
+  },
+  "tickers": [
+    {
+      "ticker": "ATEA.OL",
+      "navn": "ATEA",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/ATEA_OL.csv",
+      "markedsverdi_mrd_nok": 20.9,
+      "median_omsetning_mill_nok": 13.4
+    },
+    {
+      "ticker": "AKER.OL",
+      "navn": "Aker ASA",
+      "sektor": "Holding",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/AKER_OL.csv",
+      "markedsverdi_mrd_nok": 73.7,
+      "median_omsetning_mill_nok": 126.6
+    },
+    {
+      "ticker": "AKRBP.OL",
+      "navn": "Aker BP",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/AKRBP_OL.csv",
+      "markedsverdi_mrd_nok": 190.8,
+      "median_omsetning_mill_nok": 375.8
+    },
+    {
+      "ticker": "AKSO.OL",
+      "navn": "Aker Solutions",
+      "sektor": "Oljeservice",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/AKSO_OL.csv",
+      "markedsverdi_mrd_nok": 17.9,
+      "median_omsetning_mill_nok": 15.4
+    },
+    {
+      "ticker": "AUTO.OL",
+      "navn": "AutoStore",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/AUTO_OL.csv",
+      "markedsverdi_mrd_nok": 57.8,
+      "median_omsetning_mill_nok": 61.7
+    },
+    {
+      "ticker": "B2I.OL",
+      "navn": "B2 Impact ASA",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/B2I_OL.csv",
+      "markedsverdi_mrd_nok": 8.8,
+      "median_omsetning_mill_nok": 12.8
+    },
+    {
+      "ticker": "BNOR.OL",
+      "navn": "BLUENORD ASA",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/BNOR_OL.csv",
+      "markedsverdi_mrd_nok": 12.7,
+      "median_omsetning_mill_nok": 42.3
+    },
+    {
+      "ticker": "BORR.OL",
+      "navn": "BORR DRILLING LIMITED",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/BORR_OL.csv",
+      "markedsverdi_mrd_nok": 14.5,
+      "median_omsetning_mill_nok": 14.4
+    },
+    {
+      "ticker": "BWLPG.OL",
+      "navn": "BW LPG",
+      "sektor": "Shipping",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/BWLPG_OL.csv",
+      "markedsverdi_mrd_nok": 34.9,
+      "median_omsetning_mill_nok": 67.5
+    },
+    {
+      "ticker": "BAKKA.OL",
+      "navn": "Bakkafrost",
+      "sektor": "Sjømat",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/BAKKA_OL.csv",
+      "markedsverdi_mrd_nok": 23.7,
+      "median_omsetning_mill_nok": 45.1
+    },
+    {
+      "ticker": "BRG.OL",
+      "navn": "Borregaard",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/BRG_OL.csv",
+      "markedsverdi_mrd_nok": 16.0,
+      "median_omsetning_mill_nok": 12.1
+    },
+    {
+      "ticker": "CAPT.OL",
+      "navn": "CAPITAL TANKERS CORP.",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/CAPT_OL.csv",
+      "markedsverdi_mrd_nok": 24.5,
+      "median_omsetning_mill_nok": 55.1
+    },
+    {
+      "ticker": "CRNA.OL",
+      "navn": "CIRCIO HOLDING ASA",
+      "sektor": "Helse",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/CRNA_OL.csv",
+      "markedsverdi_mrd_nok": 2.6,
+      "median_omsetning_mill_nok": 28.4
+    },
+    {
+      "ticker": "CMBTO.OL",
+      "navn": "CMB.TECH NV",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/CMBTO_OL.csv",
+      "markedsverdi_mrd_nok": 55.6,
+      "median_omsetning_mill_nok": 52.6
+    },
+    {
+      "ticker": "COSH.OL",
+      "navn": "CONSTELLATION OIL SERVICES HOLD",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/COSH_OL.csv",
+      "markedsverdi_mrd_nok": 9.7,
+      "median_omsetning_mill_nok": 16.0
+    },
+    {
+      "ticker": "DNB.OL",
+      "navn": "DNB",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/DNB_OL.csv",
+      "markedsverdi_mrd_nok": 447.1,
+      "median_omsetning_mill_nok": 494.9
+    },
+    {
+      "ticker": "DNO.OL",
+      "navn": "DNO",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/DNO_OL.csv",
+      "markedsverdi_mrd_nok": 20.1,
+      "median_omsetning_mill_nok": 48.3
+    },
+    {
+      "ticker": "DOFG.OL",
+      "navn": "DOF GROUP ASA",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/DOFG_OL.csv",
+      "markedsverdi_mrd_nok": 35.8,
+      "median_omsetning_mill_nok": 43.3
+    },
+    {
+      "ticker": "ELK.OL",
+      "navn": "ELKEM",
+      "sektor": "Råvarer",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/ELK_OL.csv",
+      "markedsverdi_mrd_nok": 12.5,
+      "median_omsetning_mill_nok": 28.0
+    },
+    {
+      "ticker": "ENDUR.OL",
+      "navn": "ENDÚR",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/ENDUR_OL.csv",
+      "markedsverdi_mrd_nok": 8.3,
+      "median_omsetning_mill_nok": 15.6
+    },
+    {
+      "ticker": "ENVIP.OL",
+      "navn": "ENVIPCO HOLDING N.V.",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/ENVIP_OL.csv",
+      "markedsverdi_mrd_nok": 2.2,
+      "median_omsetning_mill_nok": 11.0
+    },
+    {
+      "ticker": "EPR.OL",
+      "navn": "EUROPRIS",
+      "sektor": "Forbruksvarer",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/EPR_OL.csv",
+      "markedsverdi_mrd_nok": 13.7,
+      "median_omsetning_mill_nok": 19.2
+    },
+    {
+      "ticker": "EQNR.OL",
+      "navn": "Equinor",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/EQNR_OL.csv",
+      "markedsverdi_mrd_nok": 889.4,
+      "median_omsetning_mill_nok": 1123.2
+    },
+    {
+      "ticker": "FRO.OL",
+      "navn": "Frontline",
+      "sektor": "Shipping",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/FRO_OL.csv",
+      "markedsverdi_mrd_nok": 102.5,
+      "median_omsetning_mill_nok": 418.3
+    },
+    {
+      "ticker": "GJF.OL",
+      "navn": "Gjensidige",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/GJF_OL.csv",
+      "markedsverdi_mrd_nok": 144.6,
+      "median_omsetning_mill_nok": 81.6
+    },
+    {
+      "ticker": "HAFNI.OL",
+      "navn": "HAFNIA LIMITED",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/HAFNI_OL.csv",
+      "markedsverdi_mrd_nok": 44.4,
+      "median_omsetning_mill_nok": 72.6
+    },
+    {
+      "ticker": "HEX.OL",
+      "navn": "HEXAGON COMPOSITES",
+      "sektor": "Forbruksvarer",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/HEX_OL.csv",
+      "markedsverdi_mrd_nok": 4.3,
+      "median_omsetning_mill_nok": 13.3
+    },
+    {
+      "ticker": "HSHP.OL",
+      "navn": "HIMALAYA SHIPPING LTD",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/HSHP_OL.csv",
+      "markedsverdi_mrd_nok": 7.6,
+      "median_omsetning_mill_nok": 18.3
+    },
+    {
+      "ticker": "HAUTO.OL",
+      "navn": "HOEGH AUTOLINERS ASA",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/HAUTO_OL.csv",
+      "markedsverdi_mrd_nok": 32.6,
+      "median_omsetning_mill_nok": 56.3
+    },
+    {
+      "ticker": "HUNT.OL",
+      "navn": "Hunter Group",
+      "sektor": "Shipping",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_momentum/HUNT_OL.csv",
+      "markedsverdi_mrd_nok": 3.8,
+      "median_omsetning_mill_nok": 81.3
+    },
+    {
+      "ticker": "KIT.OL",
+      "navn": "Kitron",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/KIT_OL.csv",
+      "markedsverdi_mrd_nok": 20.5,
+      "median_omsetning_mill_nok": 67.1
+    },
+    {
+      "ticker": "KOG.OL",
+      "navn": "Kongsberg Gruppen",
+      "sektor": "Forsvar/industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/KOG_OL.csv",
+      "markedsverdi_mrd_nok": 336.5,
+      "median_omsetning_mill_nok": 375.2
+    },
+    {
+      "ticker": "LINK.OL",
+      "navn": "LINK MOBILITY GROUP HOLDING",
+      "sektor": "Telekom",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/LINK_OL.csv",
+      "markedsverdi_mrd_nok": 6.5,
+      "median_omsetning_mill_nok": 17.0
+    },
+    {
+      "ticker": "LSG.OL",
+      "navn": "Lerøy Seafood",
+      "sektor": "Sjømat",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/LSG_OL.csv",
+      "markedsverdi_mrd_nok": 26.3,
+      "median_omsetning_mill_nok": 19.3
+    },
+    {
+      "ticker": "MPCC.OL",
+      "navn": "MPC CONTAINER SHIPS",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/MPCC_OL.csv",
+      "markedsverdi_mrd_nok": 10.8,
+      "median_omsetning_mill_nok": 36.7
+    },
+    {
+      "ticker": "MOWI.OL",
+      "navn": "Mowi",
+      "sektor": "Sjømat",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/MOWI_OL.csv",
+      "markedsverdi_mrd_nok": 115.8,
+      "median_omsetning_mill_nok": 233.2
+    },
+    {
+      "ticker": "NAPA.OL",
+      "navn": "NAPATECH",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/NAPA_OL.csv",
+      "markedsverdi_mrd_nok": 4.4,
+      "median_omsetning_mill_nok": 10.3
+    },
+    {
+      "ticker": "NORBT.OL",
+      "navn": "NORBIT",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/NORBT_OL.csv",
+      "markedsverdi_mrd_nok": 11.9,
+      "median_omsetning_mill_nok": 21.6
+    },
+    {
+      "ticker": "NORCO.OL",
+      "navn": "NORCONSULT ASA",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/NORCO_OL.csv",
+      "markedsverdi_mrd_nok": 11.9,
+      "median_omsetning_mill_nok": 10.3
+    },
+    {
+      "ticker": "NAS.OL",
+      "navn": "NORWEGIAN AIR SHUTTLE",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/NAS_OL.csv",
+      "markedsverdi_mrd_nok": 14.8,
+      "median_omsetning_mill_nok": 69.1
+    },
+    {
+      "ticker": "NOD.OL",
+      "navn": "Nordic Semiconductor",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/NOD_OL.csv",
+      "markedsverdi_mrd_nok": 37.4,
+      "median_omsetning_mill_nok": 150.9
+    },
+    {
+      "ticker": "NHY.OL",
+      "navn": "Norsk Hydro",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/NHY_OL.csv",
+      "markedsverdi_mrd_nok": 128.6,
+      "median_omsetning_mill_nok": 282.8
+    },
+    {
+      "ticker": "OKEA.OL",
+      "navn": "OKEA",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/OKEA_OL.csv",
+      "markedsverdi_mrd_nok": 5.0,
+      "median_omsetning_mill_nok": 12.7
+    },
+    {
+      "ticker": "OET.OL",
+      "navn": "OKEANIS ECO TANKERS",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/OET_OL.csv",
+      "markedsverdi_mrd_nok": 31.1,
+      "median_omsetning_mill_nok": 88.0
+    },
+    {
+      "ticker": "ODL.OL",
+      "navn": "Odfjell Drilling",
+      "sektor": "Oljeservice",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/ODL_OL.csv",
+      "markedsverdi_mrd_nok": 25.8,
+      "median_omsetning_mill_nok": 27.5
+    },
+    {
+      "ticker": "ORK.OL",
+      "navn": "Orkla",
+      "sektor": "Forbruksvarer",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/ORK_OL.csv",
+      "markedsverdi_mrd_nok": 102.9,
+      "median_omsetning_mill_nok": 156.7
+    },
+    {
+      "ticker": "PEN.OL",
+      "navn": "PANORO ENERGY",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/PEN_OL.csv",
+      "markedsverdi_mrd_nok": 3.9,
+      "median_omsetning_mill_nok": 14.3
+    },
+    {
+      "ticker": "PEXIP.OL",
+      "navn": "PEXIP HOLDING",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/PEXIP_OL.csv",
+      "markedsverdi_mrd_nok": 8.5,
+      "median_omsetning_mill_nok": 11.2
+    },
+    {
+      "ticker": "PROT.OL",
+      "navn": "Protector Forsikring",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/PROT_OL.csv",
+      "markedsverdi_mrd_nok": 42.4,
+      "median_omsetning_mill_nok": 37.3
+    },
+    {
+      "ticker": "SATS.OL",
+      "navn": "SATS",
+      "sektor": "Forbruksvarer",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/SATS_OL.csv",
+      "markedsverdi_mrd_nok": 9.2,
+      "median_omsetning_mill_nok": 18.3
+    },
+    {
+      "ticker": "ENH.OL",
+      "navn": "SED ENERGY HOLDINGS PLC",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/ENH_OL.csv",
+      "markedsverdi_mrd_nok": 4.8,
+      "median_omsetning_mill_nok": 10.9
+    },
+    {
+      "ticker": "SMOP.OL",
+      "navn": "SMARTOPTICS GROUP ASA",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/SMOP_OL.csv",
+      "markedsverdi_mrd_nok": 6.5,
+      "median_omsetning_mill_nok": 13.8
+    },
+    {
+      "ticker": "NONG.OL",
+      "navn": "SPAREBANK 1 NORD-NORGE",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/NONG_OL.csv",
+      "markedsverdi_mrd_nok": 18.4,
+      "median_omsetning_mill_nok": 11.7
+    },
+    {
+      "ticker": "MING.OL",
+      "navn": "SPAREBANK 1 SMN",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/MING_OL.csv",
+      "markedsverdi_mrd_nok": 31.4,
+      "median_omsetning_mill_nok": 18.5
+    },
+    {
+      "ticker": "SBNOR.OL",
+      "navn": "SPAREBANKEN NORGE",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/SBNOR_OL.csv",
+      "markedsverdi_mrd_nok": 35.1,
+      "median_omsetning_mill_nok": 17.7
+    },
+    {
+      "ticker": "SALM.OL",
+      "navn": "SalMar",
+      "sektor": "Sjømat",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/SALM_OL.csv",
+      "markedsverdi_mrd_nok": 73.5,
+      "median_omsetning_mill_nok": 107.9
+    },
+    {
+      "ticker": "SCATC.OL",
+      "navn": "Scatec",
+      "sektor": "Fornybar energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/SCATC_OL.csv",
+      "markedsverdi_mrd_nok": 14.7,
+      "median_omsetning_mill_nok": 53.2
+    },
+    {
+      "ticker": "SB1NO.OL",
+      "navn": "SpareBank 1 Sør-Norge ASA",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/SB1NO_OL.csv",
+      "markedsverdi_mrd_nok": 82.2,
+      "median_omsetning_mill_nok": 57.4
+    },
+    {
+      "ticker": "STB.OL",
+      "navn": "Storebrand",
+      "sektor": "Finans",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/STB_OL.csv",
+      "markedsverdi_mrd_nok": 83.7,
+      "median_omsetning_mill_nok": 112.4
+    },
+    {
+      "ticker": "SUBC.OL",
+      "navn": "Subsea7",
+      "sektor": "Oljeservice",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/SUBC_OL.csv",
+      "markedsverdi_mrd_nok": 114.2,
+      "median_omsetning_mill_nok": 96.6
+    },
+    {
+      "ticker": "TGS.OL",
+      "navn": "TGS",
+      "sektor": "Oljeservice",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/TGS_OL.csv",
+      "markedsverdi_mrd_nok": 28.6,
+      "median_omsetning_mill_nok": 49.4
+    },
+    {
+      "ticker": "TEL.OL",
+      "navn": "Telenor",
+      "sektor": "Telekom",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/TEL_OL.csv",
+      "markedsverdi_mrd_nok": 186.4,
+      "median_omsetning_mill_nok": 223.8
+    },
+    {
+      "ticker": "TOM.OL",
+      "navn": "Tomra Systems",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/TOM_OL.csv",
+      "markedsverdi_mrd_nok": 24.4,
+      "median_omsetning_mill_nok": 62.5
+    },
+    {
+      "ticker": "VEI.OL",
+      "navn": "VEIDEKKE",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/VEI_OL.csv",
+      "markedsverdi_mrd_nok": 32.7,
+      "median_omsetning_mill_nok": 17.7
+    },
+    {
+      "ticker": "VEND.OL",
+      "navn": "VEND MARKETPLACES ASA",
+      "sektor": "Telekom",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/VEND_OL.csv",
+      "markedsverdi_mrd_nok": 44.1,
+      "median_omsetning_mill_nok": 130.9
+    },
+    {
+      "ticker": "VLCC.OL",
+      "navn": "VOLARE SHIPPING LTD.",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/VLCC_OL.csv",
+      "markedsverdi_mrd_nok": 11.1,
+      "median_omsetning_mill_nok": 22.0
+    },
+    {
+      "ticker": "VAR.OL",
+      "navn": "Vår Energi",
+      "sektor": "Energi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/VAR_OL.csv",
+      "markedsverdi_mrd_nok": 118.7,
+      "median_omsetning_mill_nok": 254.4
+    },
+    {
+      "ticker": "WWI.OL",
+      "navn": "WILH. WILHELMSEN HOLDING SER. A",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/WWI_OL.csv",
+      "markedsverdi_mrd_nok": 39.7,
+      "median_omsetning_mill_nok": 15.8
+    },
+    {
+      "ticker": "WAWI.OL",
+      "navn": "Wallenius Wilhelmsen",
+      "sektor": "Shipping",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_momentum/WAWI_OL.csv",
+      "markedsverdi_mrd_nok": 73.9,
+      "median_omsetning_mill_nok": 45.1
+    },
+    {
+      "ticker": "YAR.OL",
+      "navn": "Yara International",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_broad/YAR_OL.csv",
+      "markedsverdi_mrd_nok": 100.5,
+      "median_omsetning_mill_nok": 181.2
+    },
+    {
+      "ticker": "ZAP.OL",
+      "navn": "ZAPTEC ASA",
+      "sektor": "Industri",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "oslo/ZAP_OL.csv",
+      "markedsverdi_mrd_nok": 6.5,
+      "median_omsetning_mill_nok": 23.5
+    },
+    {
+      "ticker": "PLT.OL",
+      "navn": "poLight",
+      "sektor": "Teknologi",
+      "univers": "utvalg",
+      "currency": "NOK",
+      "csv": "norge_momentum/PLT_OL.csv",
+      "markedsverdi_mrd_nok": 3.1,
+      "median_omsetning_mill_nok": 10.4
+    }
+  ]
+}

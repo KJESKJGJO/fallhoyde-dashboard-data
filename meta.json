@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-18T05:05:11Z",
-  "source": "Perplexity Computer - Fallhøyde dashboard",
+  "last_updated_utc": "2026-12-18T21:45:06Z",
+  "source": "GitHub Actions – KJESKJGJO/fallhoyde-dashboard (daily-update)",
   "note": "Offentlig datafeed. Kun aksjekurser og offentlige nyhetsreferanser. Ingen personopplysninger.",
   "files": [
     "drawdown_stats.json",
