@@ -1,9 +1,9 @@
 {
   "disclaimer": "Alle signaler under er regelbaserte, systematiske tekniske/kvantitative beregninger basert på historiske kursdata og offentlige nøkkeltall. Dette er IKKE personlig eller lisensiert investeringsrådgivning, og skal ikke tolkes som en anbefaling om å kjøpe eller selge konkrete verdipapirer. Historisk avkastning er ingen garanti for fremtidig avkastning.",
-  "generated_at": "2026-12-18T21:45:06Z",
+  "generated_at": "2026-12-19T10:51:17Z",
   "momentum": {
     "methodology": "Tidsserie- og tverrsnittsmomentum: rangerer alle aksjer i universet etter kursutvikling de siste 63 handelsdagene (~3 måneder). Topp kvartil med positiv avkastning = Kjøp, bunn kvartil = Selg, resten = Hold. Samme lookback-periode og rangeringslogikk som ble brukt i de tidligere backtestede momentum-demoene for norske vekst- og bredt-univers-aksjer.",
-    "generated_at": "2026-12-18T21:45:06Z",
+    "generated_at": "2026-12-19T10:51:17Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -648,7 +648,7 @@
   },
   "kontrarian": {
     "methodology": "Kontrarian/bunnfangst: måler fallet fra høyeste sluttkurs til siste sluttkurs (fallet nå, ikke største historiske fall). Aksjer minst 40% under toppen som handles over 20-dagers glidende snitt og ikke har satt ny bunn de siste 10 handelsdagene, flagges som Kjøp-kandidater. Aksjer som fortsatt setter nye bunner eller handles under glidende snitt får Vent. Aksjer nærmere toppen får ingen signal fra denne strategien. Merk: i backtesten for sep. 2024 til des. 2026 (backtest_kit/signal_backtest.py) gjorde kjøpssignalene det dårligere enn universet (-4% meravkastning over 3 måneder), så signalet bør leses som en kandidatliste for egen analyse, ikke som et kjøpsråd.",
-    "generated_at": "2026-12-18T21:45:06Z",
+    "generated_at": "2026-12-19T10:51:17Z",
     "signals": [
       {
         "ticker": "HEX.OL",
@@ -1374,7 +1374,7 @@
   },
   "teknisk_nyheter": {
     "methodology": "Kombinerer et enkelt teknisk trendsignal (20-dagers glidende snitt vs. 50-dagers - samme SMA-krysningslogikk som i strategies.py) med nyhetsdata fra hendelseslisten (bare hendelser fra de siste 90 dagene). Selskapsspesifikke negative nyheter demper et positivt teknisk signal til Hold; sektordrevne negative bevegelser demper et negativt signal fra Selg til Hold, siden slike fall ofte normaliserer med resten av sektoren.",
-    "generated_at": "2026-12-18T21:45:06Z",
+    "generated_at": "2026-12-19T10:51:17Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -2172,7 +2172,7 @@
   },
   "fundamental": {
     "methodology": "Enkel verdi- og lønnsomhetsscreen basert på nøkkeltall (P/E, resultat per aksje og dividendeavkastning) hentet direkte fra markedsdata. Selskaper med negativt resultat (EPS ≤ 0) flagges Selg uavhengig av kurs. Blant lønnsomme selskaper rangeres de laveste 30% på P/E som Kjøp (billigst), de høyeste 30% som Selg (dyrest), resten Hold. NB: fulle lønnsomhets- og gjeldsnøkkeltall (margin, ROE, D/E) har begrenset historikk-dekning for enkelte Oslo Børs-noterte selskaper i datakilden, så denne strategien bruker kun P/E, EPS-tegn og dividendeavkastning - en forenklet fundamental-screen, ikke en full kvalitetsanalyse.",
-    "generated_at": "2026-12-18T21:45:06Z",
+    "generated_at": "2026-12-19T10:51:17Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -2190,11 +2190,11 @@
         "navn": "Aker ASA",
         "sektor": "Holding",
         "label": "Kjøp",
-        "pe": 2.6391492,
-        "eps": 378.91,
+        "pe": 2.5998335,
+        "eps": 384.64,
         "dividend_yield_pct": 2.92,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 378.91) med lav prising: P/E 2.6 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 2.9% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 384.64) med lav prising: P/E 2.6 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 2.9% dividendeavkastning."
       },
       {
         "ticker": "OET.OL",
@@ -2212,11 +2212,11 @@
         "navn": "CMB.TECH NV",
         "sektor": "Energi",
         "label": "Kjøp",
-        "pe": 4.7261963,
-        "eps": 40.54,
+        "pe": 4.8068237,
+        "eps": 39.86,
         "dividend_yield_pct": 0.41,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 40.54) med lav prising: P/E 4.7 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.4% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 39.86) med lav prising: P/E 4.8 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.4% dividendeavkastning."
       },
       {
         "ticker": "FRO.OL",
@@ -2267,11 +2267,11 @@
         "navn": "HAFNIA LIMITED",
         "sektor": "Industri",
         "label": "Kjøp",
-        "pe": 5.9032717,
-        "eps": 14.06,
+        "pe": 5.7719054,
+        "eps": 14.38,
         "dividend_yield_pct": 0.21,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 14.06) med lav prising: P/E 5.9 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.2% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 14.38) med lav prising: P/E 5.8 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.2% dividendeavkastning."
       },
       {
         "ticker": "ENH.OL",
@@ -2300,22 +2300,22 @@
         "navn": "Vår Energi",
         "sektor": "Energi",
         "label": "Kjøp",
-        "pe": 7.431271,
-        "eps": 5.82,
+        "pe": 7.6957297,
+        "eps": 5.62,
         "dividend_yield_pct": 0.27,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 5.82) med lav prising: P/E 7.4 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.3% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 5.62) med lav prising: P/E 7.7 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.3% dividendeavkastning."
       },
       {
         "ticker": "WWI.OL",
         "navn": "WILH. WILHELMSEN HOLDING SER. A",
         "sektor": "Industri",
         "label": "Kjøp",
-        "pe": 7.647388,
-        "eps": 125.01,
+        "pe": 7.7365055,
+        "eps": 123.57,
         "dividend_yield_pct": 0.3,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 125.01) med lav prising: P/E 7.6 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.3% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 123.57) med lav prising: P/E 7.7 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 0.3% dividendeavkastning."
       },
       {
         "ticker": "DOFG.OL",
@@ -2366,33 +2366,33 @@
         "navn": "HOEGH AUTOLINERS ASA",
         "sektor": "Industri",
         "label": "Kjøp",
-        "pe": 8.794402,
-        "eps": 18.58,
+        "pe": 8.822894,
+        "eps": 18.52,
         "dividend_yield_pct": 1.0,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 18.58) med lav prising: P/E 8.8 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 1.0% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 18.52) med lav prising: P/E 8.8 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 1.0% dividendeavkastning."
       },
       {
         "ticker": "AKRBP.OL",
         "navn": "Aker BP",
         "sektor": "Energi",
         "label": "Hold",
-        "pe": 9.266646,
-        "eps": 32.59,
+        "pe": 9.129383,
+        "eps": 33.08,
         "dividend_yield_pct": 0.88,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 32.59) med P/E 9.3 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "rationale": "Lønnsomt selskap (EPS 33.08) med P/E 9.1 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "SBNOR.OL",
         "navn": "SPAREBANKEN NORGE",
         "sektor": "Finans",
         "label": "Hold",
-        "pe": 9.590435,
-        "eps": 21.12,
+        "pe": 9.558754,
+        "eps": 21.19,
         "dividend_yield_pct": 5.94,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 21.12) med P/E 9.6 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "rationale": "Lønnsomt selskap (EPS 21.19) med P/E 9.6 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "NHY.OL",
@@ -2608,11 +2608,11 @@
         "navn": "VEIDEKKE",
         "sektor": "Industri",
         "label": "Hold",
-        "pe": 17.754951,
-        "eps": 13.63,
+        "pe": 17.794117,
+        "eps": 13.6,
         "dividend_yield_pct": 4.69,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 13.63) med P/E 17.8 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "rationale": "Lønnsomt selskap (EPS 13.60) med P/E 17.8 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "STB.OL",
@@ -2641,11 +2641,11 @@
         "navn": "Gjensidige",
         "sektor": "Finans",
         "label": "Hold",
-        "pe": 20.911064,
-        "eps": 13.83,
+        "pe": 20.880867,
+        "eps": 13.85,
         "dividend_yield_pct": 3.51,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 13.83) med P/E 20.9 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "rationale": "Lønnsomt selskap (EPS 13.85) med P/E 20.9 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "VLCC.OL",
@@ -2670,6 +2670,17 @@
         "rationale": "Lønnsomt (EPS 24.20), men høyt priset: P/E 22.4 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
+        "ticker": "KIT.OL",
+        "navn": "Kitron",
+        "sektor": "Teknologi",
+        "label": "Selg",
+        "pe": 23.807108,
+        "eps": 3.94,
+        "dividend_yield_pct": 0.06,
+        "vurderbar": true,
+        "rationale": "Lønnsomt (EPS 3.94), men høyt priset: P/E 23.8 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
+      },
+      {
         "ticker": "TOM.OL",
         "navn": "Tomra Systems",
         "sektor": "Industri",
@@ -2681,26 +2692,15 @@
         "rationale": "Lønnsomt (EPS 3.46), men høyt priset: P/E 23.9 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
-        "ticker": "KIT.OL",
-        "navn": "Kitron",
-        "sektor": "Teknologi",
-        "label": "Selg",
-        "pe": 24.684212,
-        "eps": 3.8,
-        "dividend_yield_pct": 0.06,
-        "vurderbar": true,
-        "rationale": "Lønnsomt (EPS 3.80), men høyt priset: P/E 24.7 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
-      },
-      {
         "ticker": "NORBT.OL",
         "navn": "NORBIT",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": 25.25815,
-        "eps": 7.36,
+        "pe": 25.087719,
+        "eps": 7.41,
         "dividend_yield_pct": 2.69,
         "vurderbar": true,
-        "rationale": "Lønnsomt (EPS 7.36), men høyt priset: P/E 25.3 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
+        "rationale": "Lønnsomt (EPS 7.41), men høyt priset: P/E 25.1 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
         "ticker": "PEXIP.OL",
@@ -2758,17 +2758,6 @@
         "rationale": "Lønnsomt (EPS 1.26), men høyt priset: P/E 34.1 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
-        "ticker": "ENDUR.OL",
-        "navn": "ENDÚR",
-        "sektor": "Industri",
-        "label": "Selg",
-        "pe": 36.22222,
-        "eps": 4.5,
-        "dividend_yield_pct": 0.5,
-        "vurderbar": true,
-        "rationale": "Lønnsomt (EPS 4.50), men høyt priset: P/E 36.2 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
-      },
-      {
         "ticker": "AUTO.OL",
         "navn": "AutoStore",
         "sektor": "Teknologi",
@@ -2778,6 +2767,17 @@
         "dividend_yield_pct": 0,
         "vurderbar": true,
         "rationale": "Lønnsomt (EPS 0.48), men høyt priset: P/E 36.2 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
+      },
+      {
+        "ticker": "ENDUR.OL",
+        "navn": "ENDÚR",
+        "sektor": "Industri",
+        "label": "Selg",
+        "pe": 36.961452,
+        "eps": 4.41,
+        "dividend_yield_pct": 0.5,
+        "vurderbar": true,
+        "rationale": "Lønnsomt (EPS 4.41), men høyt priset: P/E 37.0 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
         "ticker": "TGS.OL",
@@ -2806,11 +2806,11 @@
         "navn": "Kongsberg Gruppen",
         "sektor": "Forsvar/industri",
         "label": "Selg",
-        "pe": 58.264835,
-        "eps": 6.57,
+        "pe": 58.53211,
+        "eps": 6.54,
         "dividend_yield_pct": 0.58,
         "vurderbar": true,
-        "rationale": "Lønnsomt (EPS 6.57), men høyt priset: P/E 58.3 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
+        "rationale": "Lønnsomt (EPS 6.54), men høyt priset: P/E 58.5 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
         "ticker": "BRG.OL",
@@ -2828,11 +2828,11 @@
         "navn": "SMARTOPTICS GROUP ASA",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": 62.45283,
-        "eps": 1.06,
+        "pe": 63.04762,
+        "eps": 1.05,
         "dividend_yield_pct": 0.09,
         "vurderbar": true,
-        "rationale": "Lønnsomt (EPS 1.06), men høyt priset: P/E 62.5 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
+        "rationale": "Lønnsomt (EPS 1.05), men høyt priset: P/E 63.0 er blant de 18 høyeste av 61 lønnsomme aksjer i universet."
       },
       {
         "ticker": "NOD.OL",
@@ -2938,11 +2938,11 @@
         "navn": "NAPATECH",
         "sektor": "Teknologi",
         "label": "Selg",
-        "pe": -75.28301886792453,
-        "eps": -0.53,
+        "pe": -76.73076923076923,
+        "eps": -0.52,
         "dividend_yield_pct": 0,
         "vurderbar": true,
-        "rationale": "Negativt resultat per aksje (EPS -0.53) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
+        "rationale": "Negativt resultat per aksje (EPS -0.52) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
       },
       {
         "ticker": "PEN.OL",
@@ -2960,17 +2960,17 @@
         "navn": "VEND MARKETPLACES ASA",
         "sektor": "Telekom",
         "label": "Selg",
-        "pe": -14.460567823343847,
-        "eps": -15.85,
+        "pe": -14.433249370277077,
+        "eps": -15.88,
         "dividend_yield_pct": 1.1,
         "vurderbar": true,
-        "rationale": "Negativt resultat per aksje (EPS -15.85) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
+        "rationale": "Negativt resultat per aksje (EPS -15.88) - selskapet er ikke lønnsomt på nåværende tall, uavhengig av kurs."
       }
     ]
   },
   "risikofilter": {
     "methodology": "Strategi-Match med Risiko-filter: strategi-score teller kjøpsstemmer fra tre uavhengige kilder - trend (Momentum ELLER Teknisk + nyheter, som begge måler kursutviklingen og derfor teller én gang), kontrarian og fundamental - og skaleres til 0-100 (0, 33, 67 eller 100). Risiko-score summerer +25 poeng per utløst risikofaktor (0-100): (a) teknisk strekk - kurs >15% over 20- eller 50-dagers glidende snitt (fanger momentum-/teknisk-overreaksjon); (b) syklisk/spekulativ risiko - P/E under 4 kombinert med >40% avkastning siste 3 måneder (fanger P/E-blindhet der ekstremt lav P/E skyldes forbigående marginer, ikke sunn verdsettelse); (c) likviditetsrisiko - likviditetsgrad (omløpsmidler/kortsiktig gjeld) under 1.2, ekskludert for bank/forsikring der målet ikke er meningsfullt; (d) juridisk/nyhetsflagg - søk etter juridiske ord ('rettssak', 'dom', 'voldgift', 'forlik', 'søksmål' m.fl.) i nyheter og hendelser fra siste 365 dager; uten noen nyheter siste 180 dager står faktoren som 'kan ikke vurderes'. En høy strategi-score kombinert med en høy risiko-score betyr at aksjen utløser kjøpssignaler i modellene, men har underliggende risikofaktorer som modellene isolert sett ikke fanger opp - IKKE personlig eller lisensiert investeringsrådgivning. To supplerende faktorer vises i tillegg for alle aksjer, men teller ikke i risiko-scoren over (den forblir 0-100 basert på de 4 faktorene over): (e) shortsalg - minst én aktiv, meldepliktig shortposisjon (≥0,5%) registrert i Finanstilsynets offentlige shortregister (SSR) akkurat nå; (f) volumavvik - siste handelsdags volum ≥2,5x 20-dagers snittvolum kombinert med kursfall samme dag.",
-    "generated_at": "2026-12-18T21:45:06Z",
+    "generated_at": "2026-12-19T10:51:17Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -3077,7 +3077,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 4.7261963,
+            "verdi_pe": 4.8068237,
             "verdi_avkastning_3m_pct": 3.79,
             "telles_i_score": true
           },
@@ -3375,7 +3375,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 7.647388,
+            "verdi_pe": 7.7365055,
             "verdi_avkastning_3m_pct": 7.9,
             "telles_i_score": true
           },
@@ -3448,7 +3448,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 36.22222,
+            "verdi_pe": 36.961452,
             "verdi_avkastning_3m_pct": 49.27,
             "telles_i_score": true
           },
@@ -3955,7 +3955,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 58.264835,
+            "verdi_pe": 58.53211,
             "verdi_avkastning_3m_pct": 19.1,
             "telles_i_score": true
           },
@@ -4247,7 +4247,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 62.45283,
+            "verdi_pe": 63.04762,
             "verdi_avkastning_3m_pct": 27.8,
             "telles_i_score": true
           },
@@ -4537,7 +4537,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 17.754951,
+            "verdi_pe": 17.794117,
             "verdi_avkastning_3m_pct": 12.04,
             "telles_i_score": true
           },
@@ -4682,7 +4682,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "Svært lav P/E (2.6), men uten den kraftige kursoppgangen (>40% siste 3 mnd) som ville indikert syklisk overreaksjon.",
-            "verdi_pe": 2.6391492,
+            "verdi_pe": 2.5998335,
             "verdi_avkastning_3m_pct": -33.24,
             "telles_i_score": true
           },
@@ -5258,7 +5258,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 20.911064,
+            "verdi_pe": 20.880867,
             "verdi_avkastning_3m_pct": 6.79,
             "telles_i_score": true
           },
@@ -5330,7 +5330,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 5.9032717,
+            "verdi_pe": 5.7719054,
             "verdi_avkastning_3m_pct": -6.32,
             "telles_i_score": true
           },
@@ -5474,7 +5474,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 8.794402,
+            "verdi_pe": 8.822894,
             "verdi_avkastning_3m_pct": -12.24,
             "telles_i_score": true
           },
@@ -5764,7 +5764,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 25.25815,
+            "verdi_pe": 25.087719,
             "verdi_avkastning_3m_pct": 13.91,
             "telles_i_score": true
           },
@@ -6413,7 +6413,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -14.460567823343847,
+            "verdi_pe": -14.433249370277077,
             "verdi_avkastning_3m_pct": -1.12,
             "telles_i_score": true
           },
@@ -6485,7 +6485,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 7.431271,
+            "verdi_pe": 7.6957297,
             "verdi_avkastning_3m_pct": -16.08,
             "telles_i_score": true
           },
@@ -6625,7 +6625,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 9.266646,
+            "verdi_pe": 9.129383,
             "verdi_avkastning_3m_pct": -13.14,
             "telles_i_score": true
           },
@@ -7373,7 +7373,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 24.684212,
+            "verdi_pe": 23.807108,
             "verdi_avkastning_3m_pct": -4.67,
             "telles_i_score": true
           },
@@ -7509,7 +7509,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": -75.28301886792453,
+            "verdi_pe": -76.73076923076923,
             "verdi_avkastning_3m_pct": -5.45,
             "telles_i_score": true
           },
@@ -7662,10 +7662,10 @@
             "faktor": "juridisk_nyhet",
             "navn": "Juridisk/nyhetsflagg",
             "utlost": false,
-            "forklaring": "Kan ikke vurderes: ingen nyheter eller hendelser registrert siste 180 dager, så et manglende treff sier ingenting.",
+            "forklaring": "Ingen juridisk/tvist-relaterte ord funnet i nyheter eller hendelser siste 365 dager. Søket ser bare det nyhetsfeeden har fanget opp.",
             "kilde_tittel": null,
             "kilde_url": null,
-            "vurderbar": false,
+            "vurderbar": true,
             "telles_i_score": true
           },
           {
@@ -7713,7 +7713,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 9.590435,
+            "verdi_pe": 9.558754,
             "verdi_avkastning_3m_pct": -3.78,
             "telles_i_score": true
           },

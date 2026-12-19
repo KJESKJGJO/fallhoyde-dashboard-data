@@ -81,9 +81,9 @@
   },
   "KOG.OL": {
     "price": 382.8,
-    "pe": 58.264835,
+    "pe": 58.53211,
     "marketCap": 336487055360.0,
-    "eps": 6.57,
+    "eps": 6.54,
     "dividendYieldTTM": 0.005774278,
     "currentRatio": 0.873
   },
@@ -145,9 +145,9 @@
   },
   "VAR.OL": {
     "price": 43.25,
-    "pe": 7.431271,
+    "pe": 7.6957297,
     "marketCap": 118732054528.0,
-    "eps": 5.82,
+    "eps": 5.62,
     "dividendYieldTTM": 0.0027497062,
     "currentRatio": 1.314
   },
@@ -169,9 +169,9 @@
   },
   "KIT.OL": {
     "price": 93.8,
-    "pe": 24.684212,
+    "pe": 23.807108,
     "marketCap": 20539060224.0,
-    "eps": 3.8,
+    "eps": 3.94,
     "dividendYieldTTM": 0.0006430868,
     "currentRatio": 1.526
   },
@@ -225,25 +225,25 @@
   },
   "GJF.OL": {
     "price": 289.2,
-    "pe": 20.911064,
+    "pe": 20.880867,
     "marketCap": 144589635584.0,
-    "eps": 13.83,
+    "eps": 13.85,
     "dividendYieldTTM": 0.03508772,
     "currentRatio": 30.56
   },
   "AKRBP.OL": {
     "price": 302.0,
-    "pe": 9.266646,
+    "pe": 9.129383,
     "marketCap": 190836326400.0,
-    "eps": 32.59,
+    "eps": 33.08,
     "dividendYieldTTM": 0.00880175,
     "currentRatio": 1.165
   },
   "AKER.OL": {
     "price": 1000.0,
-    "pe": 2.6391492,
+    "pe": 2.5998335,
     "marketCap": 73724280832.0,
-    "eps": 378.91,
+    "eps": 384.64,
     "dividendYieldTTM": 0.029204432,
     "currentRatio": 1.725
   },
@@ -312,9 +312,9 @@
   },
   "CMBTO.OL": {
     "price": 191.6,
-    "pe": 4.7261963,
+    "pe": 4.8068237,
     "marketCap": 55596527616.0,
-    "eps": 40.54,
+    "eps": 39.86,
     "dividendYieldTTM": 0.0041401275,
     "currentRatio": 1.161
   },
@@ -344,9 +344,9 @@
   },
   "ENDUR.OL": {
     "price": 163.0,
-    "pe": 36.22222,
+    "pe": 36.961452,
     "marketCap": 8304851968.0,
-    "eps": 4.5,
+    "eps": 4.41,
     "dividendYieldTTM": 0.0050125313,
     "currentRatio": 0.956
   },
@@ -368,9 +368,9 @@
   },
   "HAFNI.OL": {
     "price": 83.0,
-    "pe": 5.9032717,
+    "pe": 5.7719054,
     "marketCap": 44432486400.0,
-    "eps": 14.06,
+    "eps": 14.38,
     "dividendYieldTTM": 0.002147651,
     "currentRatio": 1.606
   },
@@ -392,9 +392,9 @@
   },
   "HAUTO.OL": {
     "price": 163.4,
-    "pe": 8.794402,
+    "pe": 8.822894,
     "marketCap": 32560599040.0,
-    "eps": 18.58,
+    "eps": 18.52,
     "dividendYieldTTM": 0.010024798,
     "currentRatio": 2.492
   },
@@ -416,17 +416,17 @@
   },
   "NAPA.OL": {
     "price": 39.9,
-    "pe": -75.28301886792453,
+    "pe": -76.73076923076923,
     "marketCap": 4447666688.0,
-    "eps": -0.53,
+    "eps": -0.52,
     "dividendYieldTTM": 0.0,
     "currentRatio": 4.472
   },
   "NORBT.OL": {
     "price": 185.9,
-    "pe": 25.25815,
+    "pe": 25.087719,
     "marketCap": 11894095872.0,
-    "eps": 7.36,
+    "eps": 7.41,
     "dividendYieldTTM": 0.026939655,
     "currentRatio": 1.459
   },
@@ -496,9 +496,9 @@
   },
   "SMOP.OL": {
     "price": 66.2,
-    "pe": 62.45283,
+    "pe": 63.04762,
     "marketCap": 6490613248.0,
-    "eps": 1.06,
+    "eps": 1.05,
     "dividendYieldTTM": 0.00091463415,
     "currentRatio": 2.035
   },
@@ -518,9 +518,9 @@
   },
   "SBNOR.OL": {
     "price": 202.55,
-    "pe": 9.590435,
+    "pe": 9.558754,
     "marketCap": 35071713280.0,
-    "eps": 21.12,
+    "eps": 21.19,
     "dividendYieldTTM": 0.05940594
   },
   "SB1NO.OL": {
@@ -532,17 +532,17 @@
   },
   "VEI.OL": {
     "price": 242.0,
-    "pe": 17.754951,
+    "pe": 17.794117,
     "marketCap": 32659417088.0,
-    "eps": 13.63,
+    "eps": 13.6,
     "dividendYieldTTM": 0.046875,
     "currentRatio": 0.835
   },
   "VEND.OL": {
     "price": 229.2,
-    "pe": -14.460567823343847,
+    "pe": -14.433249370277077,
     "marketCap": 44112510976.0,
-    "eps": -15.85,
+    "eps": -15.88,
     "dividendYieldTTM": 0.011042403,
     "currentRatio": 1.463
   },
@@ -553,9 +553,9 @@
   },
   "WWI.OL": {
     "price": 956.0,
-    "pe": 7.647388,
+    "pe": 7.7365055,
     "marketCap": 39671033856.0,
-    "eps": 125.01,
+    "eps": 123.57,
     "dividendYieldTTM": 0.0030202991,
     "currentRatio": 1.905
   },
