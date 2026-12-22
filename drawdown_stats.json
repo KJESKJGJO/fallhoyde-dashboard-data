@@ -11,7 +11,7 @@
     "trough_date": "2026-03-27",
     "trough_price": 136.4,
     "recovery_date": "2026-05-06",
-    "total_return_pct": 30.6
+    "total_return_pct": 31.0
   },
   {
     "ticker": "AKER.OL",
@@ -25,7 +25,7 @@
     "trough_date": "2026-12-11",
     "trough_price": 939.0,
     "recovery_date": null,
-    "total_return_pct": 69.8
+    "total_return_pct": 72.2
   },
   {
     "ticker": "AKRBP.OL",
@@ -39,7 +39,7 @@
     "trough_date": "2026-12-16",
     "trough_price": 288.0,
     "recovery_date": null,
-    "total_return_pct": 20.8
+    "total_return_pct": 25.2
   },
   {
     "ticker": "AKSO.OL",
@@ -53,7 +53,7 @@
     "trough_date": "2025-10-17",
     "trough_price": 25.98,
     "recovery_date": null,
-    "total_return_pct": -15.3
+    "total_return_pct": -13.6
   },
   {
     "ticker": "AUTO.OL",
@@ -67,7 +67,7 @@
     "trough_date": "2025-04-30",
     "trough_price": 4.65,
     "recovery_date": "2026-01-15",
-    "total_return_pct": 61.0
+    "total_return_pct": 65.2
   },
   {
     "ticker": "B2I.OL",
@@ -81,7 +81,7 @@
     "trough_date": "2026-10-23",
     "trough_price": 22.4,
     "recovery_date": null,
-    "total_return_pct": 181.1
+    "total_return_pct": 181.7
   },
   {
     "ticker": "BNOR.OL",
@@ -95,7 +95,7 @@
     "trough_date": "2025-12-16",
     "trough_price": 400.0,
     "recovery_date": null,
-    "total_return_pct": 4.0
+    "total_return_pct": 7.2
   },
   {
     "ticker": "BORR.OL",
@@ -109,7 +109,7 @@
     "trough_date": "2026-11-10",
     "trough_price": 30.14,
     "recovery_date": null,
-    "total_return_pct": -26.3
+    "total_return_pct": -19.5
   },
   {
     "ticker": "BWLPG.OL",
@@ -123,7 +123,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 91.65,
     "recovery_date": "2026-02-27",
-    "total_return_pct": 41.8
+    "total_return_pct": 40.8
   },
   {
     "ticker": "BAKKA.OL",
@@ -137,7 +137,7 @@
     "trough_date": "2025-07-18",
     "trough_price": 393.0,
     "recovery_date": null,
-    "total_return_pct": -30.4
+    "total_return_pct": -27.9
   },
   {
     "ticker": "BRG.OL",
@@ -151,7 +151,7 @@
     "trough_date": "2026-06-11",
     "trough_price": 138.4,
     "recovery_date": null,
-    "total_return_pct": -19.7
+    "total_return_pct": -18.4
   },
   {
     "ticker": "CAPT.OL",
@@ -165,7 +165,7 @@
     "trough_date": "2026-11-20",
     "trough_price": 164.28,
     "recovery_date": null,
-    "total_return_pct": 38.6
+    "total_return_pct": 41.5
   },
   {
     "ticker": "CRNA.OL",
@@ -179,7 +179,7 @@
     "trough_date": "2025-03-27",
     "trough_price": 0.52,
     "recovery_date": "2026-02-26",
-    "total_return_pct": 607.0
+    "total_return_pct": 621.1
   },
   {
     "ticker": "CMBTO.OL",
@@ -193,7 +193,7 @@
     "trough_date": "2026-11-06",
     "trough_price": 156.8,
     "recovery_date": null,
-    "total_return_pct": 116.3
+    "total_return_pct": 124.4
   },
   {
     "ticker": "COSH.OL",
@@ -207,7 +207,7 @@
     "trough_date": "2026-12-15",
     "trough_price": 108.0,
     "recovery_date": null,
-    "total_return_pct": 16.4
+    "total_return_pct": 18.5
   },
   {
     "ticker": "DNB.OL",
@@ -235,7 +235,7 @@
     "trough_date": "2026-07-06",
     "trough_price": 16.08,
     "recovery_date": "2026-10-16",
-    "total_return_pct": 74.3
+    "total_return_pct": 82.7
   },
   {
     "ticker": "DOFG.OL",
@@ -249,7 +249,7 @@
     "trough_date": "2025-04-09",
     "trough_price": 76.05,
     "recovery_date": "2025-08-22",
-    "total_return_pct": 46.6
+    "total_return_pct": 51.2
   },
   {
     "ticker": "ELK.OL",
@@ -263,7 +263,7 @@
     "trough_date": "2025-04-10",
     "trough_price": 17.92,
     "recovery_date": "2025-06-25",
-    "total_return_pct": 78.1
+    "total_return_pct": 76.9
   },
   {
     "ticker": "ENDUR.OL",
@@ -277,7 +277,7 @@
     "trough_date": "2026-09-14",
     "trough_price": 100.6,
     "recovery_date": "2026-11-02",
-    "total_return_pct": 173.9
+    "total_return_pct": 170.6
   },
   {
     "ticker": "ENVIP.OL",
@@ -291,7 +291,7 @@
     "trough_date": "2026-11-27",
     "trough_price": 25.2,
     "recovery_date": null,
-    "total_return_pct": -56.3
+    "total_return_pct": -55.8
   },
   {
     "ticker": "EPR.OL",
@@ -305,7 +305,7 @@
     "trough_date": "2026-10-30",
     "trough_price": 79.6,
     "recovery_date": null,
-    "total_return_pct": 25.4
+    "total_return_pct": 25.5
   },
   {
     "ticker": "EQNR.OL",
@@ -319,7 +319,7 @@
     "trough_date": "2026-06-25",
     "trough_price": 308.8,
     "recovery_date": "2026-09-14",
-    "total_return_pct": 33.7
+    "total_return_pct": 37.0
   },
   {
     "ticker": "FRO.OL",
@@ -333,7 +333,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 134.9,
     "recovery_date": "2026-01-14",
-    "total_return_pct": 84.6
+    "total_return_pct": 95.8
   },
   {
     "ticker": "GJF.OL",
@@ -347,7 +347,7 @@
     "trough_date": "2026-03-27",
     "trough_price": 241.8,
     "recovery_date": null,
-    "total_return_pct": 54.3
+    "total_return_pct": 54.2
   },
   {
     "ticker": "HAFNI.OL",
@@ -361,7 +361,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 38.78,
     "recovery_date": "2026-04-29",
-    "total_return_pct": 4.4
+    "total_return_pct": 7.5
   },
   {
     "ticker": "HEX.OL",
@@ -375,7 +375,7 @@
     "trough_date": "2025-11-25",
     "trough_price": 6.36,
     "recovery_date": null,
-    "total_return_pct": -68.2
+    "total_return_pct": -68.5
   },
   {
     "ticker": "HSHP.OL",
@@ -389,7 +389,7 @@
     "trough_date": "2025-04-22",
     "trough_price": 46.8,
     "recovery_date": "2025-11-27",
-    "total_return_pct": 106.9
+    "total_return_pct": 112.5
   },
   {
     "ticker": "HAUTO.OL",
@@ -403,7 +403,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 67.25,
     "recovery_date": "2026-05-15",
-    "total_return_pct": 41.6
+    "total_return_pct": 43.8
   },
   {
     "ticker": "HUNT.OL",
@@ -417,7 +417,7 @@
     "trough_date": "2024-12-16",
     "trough_price": 0.44,
     "recovery_date": "2025-11-27",
-    "total_return_pct": 1290.5
+    "total_return_pct": 1305.5
   },
   {
     "ticker": "KIT.OL",
@@ -431,7 +431,7 @@
     "trough_date": "2026-11-25",
     "trough_price": 81.85,
     "recovery_date": null,
-    "total_return_pct": 175.9
+    "total_return_pct": 173.4
   },
   {
     "ticker": "KOG.OL",
@@ -445,7 +445,7 @@
     "trough_date": "2025-11-24",
     "trough_price": 229.15,
     "recovery_date": "2026-02-18",
-    "total_return_pct": 76.2
+    "total_return_pct": 81.9
   },
   {
     "ticker": "LINK.OL",
@@ -459,7 +459,7 @@
     "trough_date": "2026-02-17",
     "trough_price": 20.2,
     "recovery_date": null,
-    "total_return_pct": 1.5
+    "total_return_pct": 1.4
   },
   {
     "ticker": "LSG.OL",
@@ -473,7 +473,7 @@
     "trough_date": "2026-07-01",
     "trough_price": 38.0,
     "recovery_date": null,
-    "total_return_pct": -12.2
+    "total_return_pct": -10.6
   },
   {
     "ticker": "MPCC.OL",
@@ -487,7 +487,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 13.55,
     "recovery_date": "2026-06-10",
-    "total_return_pct": 1.9
+    "total_return_pct": 4.4
   },
   {
     "ticker": "MOWI.OL",
@@ -501,7 +501,7 @@
     "trough_date": "2026-07-01",
     "trough_price": 180.8,
     "recovery_date": null,
-    "total_return_pct": 19.3
+    "total_return_pct": 21.7
   },
   {
     "ticker": "NAPA.OL",
@@ -515,7 +515,7 @@
     "trough_date": "2025-04-11",
     "trough_price": 17.8,
     "recovery_date": "2025-11-03",
-    "total_return_pct": 17.0
+    "total_return_pct": 15.2
   },
   {
     "ticker": "NORBT.OL",
@@ -529,7 +529,7 @@
     "trough_date": "2026-11-25",
     "trough_price": 153.8,
     "recovery_date": null,
-    "total_return_pct": 105.6
+    "total_return_pct": 106.7
   },
   {
     "ticker": "NORCO.OL",
@@ -543,7 +543,7 @@
     "trough_date": "2026-06-11",
     "trough_price": 33.8,
     "recovery_date": null,
-    "total_return_pct": 8.9
+    "total_return_pct": 8.4
   },
   {
     "ticker": "NAS.OL",
@@ -557,7 +557,7 @@
     "trough_date": "2026-10-23",
     "trough_price": 10.79,
     "recovery_date": null,
-    "total_return_pct": 29.7
+    "total_return_pct": 29.9
   },
   {
     "ticker": "NOD.OL",
@@ -571,7 +571,7 @@
     "trough_date": "2024-11-21",
     "trough_price": 92.66,
     "recovery_date": "2025-02-06",
-    "total_return_pct": 35.4
+    "total_return_pct": 36.4
   },
   {
     "ticker": "NHY.OL",
@@ -585,7 +585,7 @@
     "trough_date": "2026-12-11",
     "trough_price": 63.04,
     "recovery_date": null,
-    "total_return_pct": 10.1
+    "total_return_pct": 11.6
   },
   {
     "ticker": "OKEA.OL",
@@ -599,7 +599,7 @@
     "trough_date": "2025-04-09",
     "trough_price": 15.26,
     "recovery_date": "2026-02-04",
-    "total_return_pct": 122.7
+    "total_return_pct": 130.7
   },
   {
     "ticker": "OET.OL",
@@ -613,7 +613,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 196.0,
     "recovery_date": "2025-11-13",
-    "total_return_pct": 149.8
+    "total_return_pct": 163.3
   },
   {
     "ticker": "ODL.OL",
@@ -626,8 +626,8 @@
     "peak_price": 111.4,
     "trough_date": "2026-07-01",
     "trough_price": 82.2,
-    "recovery_date": null,
-    "total_return_pct": 93.9
+    "recovery_date": "2026-12-22",
+    "total_return_pct": 100.7
   },
   {
     "ticker": "ORK.OL",
@@ -641,7 +641,7 @@
     "trough_date": "2026-09-18",
     "trough_price": 90.55,
     "recovery_date": null,
-    "total_return_pct": 15.0
+    "total_return_pct": 15.7
   },
   {
     "ticker": "PEN.OL",
@@ -655,7 +655,7 @@
     "trough_date": "2026-01-08",
     "trough_price": 19.02,
     "recovery_date": "2026-03-17",
-    "total_return_pct": -2.4
+    "total_return_pct": 3.7
   },
   {
     "ticker": "PEXIP.OL",
@@ -669,7 +669,7 @@
     "trough_date": "2026-03-30",
     "trough_price": 59.8,
     "recovery_date": "2026-05-05",
-    "total_return_pct": 124.7
+    "total_return_pct": 129.4
   },
   {
     "ticker": "PROT.OL",
@@ -683,7 +683,7 @@
     "trough_date": "2026-10-08",
     "trough_price": 400.0,
     "recovery_date": null,
-    "total_return_pct": 127.7
+    "total_return_pct": 129.6
   },
   {
     "ticker": "SATS.OL",
@@ -697,7 +697,7 @@
     "trough_date": "2026-10-05",
     "trough_price": 39.5,
     "recovery_date": "2026-12-03",
-    "total_return_pct": 127.6
+    "total_return_pct": 127.4
   },
   {
     "ticker": "ENH.OL",
@@ -711,7 +711,7 @@
     "trough_date": "2026-09-28",
     "trough_price": 6.18,
     "recovery_date": null,
-    "total_return_pct": 24.5
+    "total_return_pct": 25.5
   },
   {
     "ticker": "SMOP.OL",
@@ -725,7 +725,7 @@
     "trough_date": "2025-07-03",
     "trough_price": 14.6,
     "recovery_date": "2025-09-17",
-    "total_return_pct": 267.8
+    "total_return_pct": 274.4
   },
   {
     "ticker": "NONG.OL",
@@ -739,7 +739,7 @@
     "trough_date": "2025-04-09",
     "trough_price": 120.32,
     "recovery_date": "2025-05-14",
-    "total_return_pct": 70.9
+    "total_return_pct": 72.1
   },
   {
     "ticker": "MING.OL",
@@ -753,7 +753,7 @@
     "trough_date": "2026-05-15",
     "trough_price": 186.94,
     "recovery_date": "2026-09-03",
-    "total_return_pct": 39.2
+    "total_return_pct": 39.7
   },
   {
     "ticker": "SBNOR.OL",
@@ -767,7 +767,7 @@
     "trough_date": "2025-04-07",
     "trough_price": 125.24,
     "recovery_date": "2025-05-15",
-    "total_return_pct": 53.4
+    "total_return_pct": 54.6
   },
   {
     "ticker": "SALM.OL",
@@ -781,7 +781,7 @@
     "trough_date": "2025-07-11",
     "trough_price": 411.6,
     "recovery_date": "2025-10-16",
-    "total_return_pct": 0.5
+    "total_return_pct": 4.3
   },
   {
     "ticker": "SCATC.OL",
@@ -795,7 +795,7 @@
     "trough_date": "2026-10-22",
     "trough_price": 76.85,
     "recovery_date": null,
-    "total_return_pct": 17.6
+    "total_return_pct": 17.0
   },
   {
     "ticker": "SB1NO.OL",
@@ -809,7 +809,7 @@
     "trough_date": "2026-06-03",
     "trough_price": 185.0,
     "recovery_date": "2026-08-17",
-    "total_return_pct": 66.3
+    "total_return_pct": 66.7
   },
   {
     "ticker": "STB.OL",
@@ -823,7 +823,7 @@
     "trough_date": "2025-04-11",
     "trough_price": 117.8,
     "recovery_date": "2025-06-20",
-    "total_return_pct": 74.5
+    "total_return_pct": 77.1
   },
   {
     "ticker": "SUBC.OL",
@@ -837,7 +837,7 @@
     "trough_date": "2025-04-09",
     "trough_price": 137.4,
     "recovery_date": "2025-07-21",
-    "total_return_pct": 104.6
+    "total_return_pct": 110.1
   },
   {
     "ticker": "TGS.OL",
@@ -851,7 +851,7 @@
     "trough_date": "2025-09-22",
     "trough_price": 70.05,
     "recovery_date": "2026-03-25",
-    "total_return_pct": 23.1
+    "total_return_pct": 25.5
   },
   {
     "ticker": "TEL.OL",
@@ -865,7 +865,7 @@
     "trough_date": "2026-10-12",
     "trough_price": 124.2,
     "recovery_date": null,
-    "total_return_pct": 3.1
+    "total_return_pct": 3.7
   },
   {
     "ticker": "TOM.OL",
@@ -879,7 +879,7 @@
     "trough_date": "2026-11-25",
     "trough_price": 78.0,
     "recovery_date": null,
-    "total_return_pct": -48.7
+    "total_return_pct": -49.3
   },
   {
     "ticker": "VEI.OL",
@@ -893,7 +893,7 @@
     "trough_date": "2026-05-12",
     "trough_price": 172.6,
     "recovery_date": "2026-08-14",
-    "total_return_pct": 97.4
+    "total_return_pct": 99.4
   },
   {
     "ticker": "VEND.OL",
@@ -907,7 +907,7 @@
     "trough_date": "2026-10-06",
     "trough_price": 187.9,
     "recovery_date": null,
-    "total_return_pct": -25.3
+    "total_return_pct": -22.9
   },
   {
     "ticker": "VLCC.OL",
@@ -921,7 +921,7 @@
     "trough_date": "2026-12-15",
     "trough_price": 141.0,
     "recovery_date": null,
-    "total_return_pct": -4.2
+    "total_return_pct": -0.8
   },
   {
     "ticker": "VAR.OL",
@@ -935,7 +935,7 @@
     "trough_date": "2025-04-09",
     "trough_price": 27.28,
     "recovery_date": "2026-03-09",
-    "total_return_pct": 23.4
+    "total_return_pct": 27.7
   },
   {
     "ticker": "WWI.OL",
@@ -949,7 +949,7 @@
     "trough_date": "2025-04-09",
     "trough_price": 349.0,
     "recovery_date": "2025-07-17",
-    "total_return_pct": 133.5
+    "total_return_pct": 136.1
   },
   {
     "ticker": "WAWI.OL",
@@ -963,7 +963,7 @@
     "trough_date": "2025-04-04",
     "trough_price": 64.05,
     "recovery_date": "2026-06-11",
-    "total_return_pct": 55.6
+    "total_return_pct": 57.2
   },
   {
     "ticker": "YAR.OL",
@@ -977,7 +977,7 @@
     "trough_date": "2026-11-24",
     "trough_price": 372.4,
     "recovery_date": null,
-    "total_return_pct": 28.5
+    "total_return_pct": 30.2
   },
   {
     "ticker": "ZAP.OL",
@@ -991,7 +991,7 @@
     "trough_date": "2024-11-14",
     "trough_price": 8.77,
     "recovery_date": "2025-01-22",
-    "total_return_pct": 454.8
+    "total_return_pct": 457.0
   },
   {
     "ticker": "PLT.OL",
@@ -1005,6 +1005,6 @@
     "trough_date": "2025-04-09",
     "trough_price": 2.62,
     "recovery_date": "2025-10-21",
-    "total_return_pct": 257.5
+    "total_return_pct": 249.5
   }
 ]
