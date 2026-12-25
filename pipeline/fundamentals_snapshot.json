@@ -193,9 +193,9 @@
   },
   "EQNR.OL": {
     "price": 384.1,
-    "pe": 8.137712,
+    "pe": 8.2178,
     "marketCap": 907305811968.0,
-    "eps": 47.2,
+    "eps": 46.74,
     "dividendYieldTTM": 0.004022692,
     "currentRatio": 1.176
   },
@@ -242,7 +242,7 @@
   "AKER.OL": {
     "price": 1016.0,
     "pe": 2.6414309,
-    "marketCap": 74903871488.0,
+    "marketCap": 75474124800.0,
     "eps": 384.64,
     "dividendYieldTTM": 0.028599605,
     "currentRatio": 1.725
@@ -368,9 +368,9 @@
   },
   "HAFNI.OL": {
     "price": 85.8,
-    "pe": 5.9666204,
+    "pe": 6.1024184,
     "marketCap": 45931417600.0,
-    "eps": 14.38,
+    "eps": 14.06,
     "dividendYieldTTM": 0.0020441348,
     "currentRatio": 1.606
   },
@@ -518,9 +518,9 @@
   },
   "SBNOR.OL": {
     "price": 205.3,
-    "pe": 9.688532,
+    "pe": 9.500231,
     "marketCap": 35547877376.0,
-    "eps": 21.19,
+    "eps": 21.61,
     "dividendYieldTTM": 0.058953572
   },
   "SB1NO.OL": {
