@@ -225,9 +225,9 @@
   },
   "GJF.OL": {
     "price": 294.8,
-    "pe": 21.581259,
+    "pe": 21.315979,
     "marketCap": 144589635584.0,
-    "eps": 13.66,
+    "eps": 13.83,
     "dividendYieldTTM": 0.034340657,
     "currentRatio": 30.56
   },
@@ -241,9 +241,9 @@
   },
   "AKER.OL": {
     "price": 1016.0,
-    "pe": 2.6414309,
+    "pe": 2.6813755,
     "marketCap": 75474124800.0,
-    "eps": 384.64,
+    "eps": 378.91,
     "dividendYieldTTM": 0.028599605,
     "currentRatio": 1.725
   },

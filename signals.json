@@ -1,9 +1,9 @@
 {
   "disclaimer": "Alle signaler under er regelbaserte, systematiske tekniske/kvantitative beregninger basert på historiske kursdata og offentlige nøkkeltall. Dette er IKKE personlig eller lisensiert investeringsrådgivning, og skal ikke tolkes som en anbefaling om å kjøpe eller selge konkrete verdipapirer. Historisk avkastning er ingen garanti for fremtidig avkastning.",
-  "generated_at": "2026-12-25T12:18:47Z",
+  "generated_at": "2026-12-26T11:45:42Z",
   "momentum": {
     "methodology": "Tidsserie- og tverrsnittsmomentum: rangerer alle aksjer i universet etter kursutvikling de siste 63 handelsdagene (~3 måneder). Topp kvartil med positiv avkastning = Kjøp, bunn kvartil = Selg, resten = Hold. Samme lookback-periode og rangeringslogikk som ble brukt i de tidligere backtestede momentum-demoene for norske vekst- og bredt-univers-aksjer.",
-    "generated_at": "2026-12-25T12:18:47Z",
+    "generated_at": "2026-12-26T11:45:42Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -648,7 +648,7 @@
   },
   "kontrarian": {
     "methodology": "Kontrarian/bunnfangst: måler fallet fra høyeste sluttkurs til siste sluttkurs (fallet nå, ikke største historiske fall). Aksjer minst 40% under toppen som handles over 20-dagers glidende snitt og ikke har satt ny bunn de siste 10 handelsdagene, flagges som Kjøp-kandidater. Aksjer som fortsatt setter nye bunner eller handles under glidende snitt får Vent. Aksjer nærmere toppen får ingen signal fra denne strategien. Merk: i backtesten for sep. 2024 til des. 2026 (backtest_kit/signal_backtest.py) gjorde kjøpssignalene det dårligere enn universet (-4% meravkastning over 3 måneder), så signalet bør leses som en kandidatliste for egen analyse, ikke som et kjøpsråd.",
-    "generated_at": "2026-12-25T12:18:47Z",
+    "generated_at": "2026-12-26T11:45:42Z",
     "signals": [
       {
         "ticker": "HEX.OL",
@@ -1374,7 +1374,7 @@
   },
   "teknisk_nyheter": {
     "methodology": "Kombinerer et enkelt teknisk trendsignal (20-dagers glidende snitt vs. 50-dagers - samme SMA-krysningslogikk som i strategies.py) med nyhetsdata fra hendelseslisten (bare hendelser fra de siste 90 dagene). Selskapsspesifikke negative nyheter demper et positivt teknisk signal til Hold; sektordrevne negative bevegelser demper et negativt signal fra Selg til Hold, siden slike fall ofte normaliserer med resten av sektoren.",
-    "generated_at": "2026-12-25T12:18:47Z",
+    "generated_at": "2026-12-26T11:45:42Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -2172,7 +2172,7 @@
   },
   "fundamental": {
     "methodology": "Enkel verdi- og lønnsomhetsscreen basert på nøkkeltall (P/E, resultat per aksje og dividendeavkastning) hentet direkte fra markedsdata. Selskaper med negativt resultat (EPS ≤ 0) flagges Selg uavhengig av kurs. Blant lønnsomme selskaper rangeres de laveste 30% på P/E som Kjøp (billigst), de høyeste 30% som Selg (dyrest), resten Hold. NB: fulle lønnsomhets- og gjeldsnøkkeltall (margin, ROE, D/E) har begrenset historikk-dekning for enkelte Oslo Børs-noterte selskaper i datakilden, så denne strategien bruker kun P/E, EPS-tegn og dividendeavkastning - en forenklet fundamental-screen, ikke en full kvalitetsanalyse.",
-    "generated_at": "2026-12-25T12:18:47Z",
+    "generated_at": "2026-12-26T11:45:42Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -2190,11 +2190,11 @@
         "navn": "Aker ASA",
         "sektor": "Holding",
         "label": "Kjøp",
-        "pe": 2.6414309,
-        "eps": 384.64,
+        "pe": 2.6813755,
+        "eps": 378.91,
         "dividend_yield_pct": 2.86,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 384.64) med lav prising: P/E 2.6 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 2.9% dividendeavkastning."
+        "rationale": "Lønnsomt selskap (EPS 378.91) med lav prising: P/E 2.7 er blant de 18 laveste av 61 lønnsomme aksjer i universet, pluss 2.9% dividendeavkastning."
       },
       {
         "ticker": "CMBTO.OL",
@@ -2641,11 +2641,11 @@
         "navn": "Gjensidige",
         "sektor": "Finans",
         "label": "Hold",
-        "pe": 21.581259,
-        "eps": 13.66,
+        "pe": 21.315979,
+        "eps": 13.83,
         "dividend_yield_pct": 3.43,
         "vurderbar": true,
-        "rationale": "Lønnsomt selskap (EPS 13.66) med P/E 21.6 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
+        "rationale": "Lønnsomt selskap (EPS 13.83) med P/E 21.3 i midtre del av universets verdsettelsesspenn - ingen tydelig verdi- eller overprisingssignal."
       },
       {
         "ticker": "VLCC.OL",
@@ -2970,7 +2970,7 @@
   },
   "risikofilter": {
     "methodology": "Strategi-Match med Risiko-filter: strategi-score teller kjøpsstemmer fra tre uavhengige kilder - trend (Momentum ELLER Teknisk + nyheter, som begge måler kursutviklingen og derfor teller én gang), kontrarian og fundamental - og skaleres til 0-100 (0, 33, 67 eller 100). Risiko-score summerer +25 poeng per utløst risikofaktor (0-100): (a) teknisk strekk - kurs >15% over 20- eller 50-dagers glidende snitt (fanger momentum-/teknisk-overreaksjon); (b) syklisk/spekulativ risiko - P/E under 4 kombinert med >40% avkastning siste 3 måneder (fanger P/E-blindhet der ekstremt lav P/E skyldes forbigående marginer, ikke sunn verdsettelse); (c) likviditetsrisiko - likviditetsgrad (omløpsmidler/kortsiktig gjeld) under 1.2, ekskludert for bank/forsikring der målet ikke er meningsfullt; (d) juridisk/nyhetsflagg - søk etter juridiske ord ('rettssak', 'dom', 'voldgift', 'forlik', 'søksmål' m.fl.) i nyheter og hendelser fra siste 365 dager; uten noen nyheter siste 180 dager står faktoren som 'kan ikke vurderes'. En høy strategi-score kombinert med en høy risiko-score betyr at aksjen utløser kjøpssignaler i modellene, men har underliggende risikofaktorer som modellene isolert sett ikke fanger opp - IKKE personlig eller lisensiert investeringsrådgivning. To supplerende faktorer vises i tillegg for alle aksjer, men teller ikke i risiko-scoren over (den forblir 0-100 basert på de 4 faktorene over): (e) shortsalg - minst én aktiv, meldepliktig shortposisjon (≥0,5%) registrert i Finanstilsynets offentlige shortregister (SSR) akkurat nå; (f) volumavvik - siste handelsdags volum ≥2,5x 20-dagers snittvolum kombinert med kursfall samme dag.",
-    "generated_at": "2026-12-25T12:18:47Z",
+    "generated_at": "2026-12-26T11:45:43Z",
     "signals": [
       {
         "ticker": "HUNT.OL",
@@ -5044,8 +5044,8 @@
             "faktor": "syklisk_pe",
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
-            "forklaring": "Svært lav P/E (2.6), men uten den kraftige kursoppgangen (>40% siste 3 mnd) som ville indikert syklisk overreaksjon.",
-            "verdi_pe": 2.6414309,
+            "forklaring": "Svært lav P/E (2.7), men uten den kraftige kursoppgangen (>40% siste 3 mnd) som ville indikert syklisk overreaksjon.",
+            "verdi_pe": 2.6813755,
             "verdi_avkastning_3m_pct": -30.29,
             "telles_i_score": true
           },
@@ -5622,7 +5622,7 @@
             "navn": "Syklisk/spekulativ lav P/E",
             "utlost": false,
             "forklaring": "P/E er ikke ekstremt lav nok til å utløse syklisk risikofaktor.",
-            "verdi_pe": 21.581259,
+            "verdi_pe": 21.315979,
             "verdi_avkastning_3m_pct": 13.26,
             "telles_i_score": true
           },
