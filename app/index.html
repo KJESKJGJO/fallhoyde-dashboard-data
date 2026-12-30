@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fallhøyde">
+<title>Fallhøyde</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Fallhøyde</h1>
+  <p class="muted" id="updated">Laster data …</p>
+</header>
+
+<main>
+  <section id="mine">
+    <div class="head">
+      <h2>Mine aksjer</h2>
+      <button type="button" class="link" id="edit-toggle">Legg til</button>
+    </div>
+    <form id="add-form" class="card form" hidden>
+      <label>Aksje
+        <input id="add-ticker" list="tickers" placeholder="Søk navn eller ticker" autocomplete="off" required>
+      </label>
+      <div class="row2">
+        <label>Kjøpskurs (kr)
+          <input id="add-price" type="number" step="0.01" min="0" inputmode="decimal" placeholder="Valgfri">
+        </label>
+        <label>Kjøpsdato
+          <input id="add-date" type="date">
+        </label>
+      </div>
+      <button type="submit" class="btn">Lagre</button>
+      <p class="muted small">Lagres bare på denne telefonen, ikke på GitHub.</p>
+    </form>
+    <div id="mine-list"></div>
+  </section>
+
+  <section id="detail" hidden>
+    <div class="head">
+      <h2 id="detail-title">—</h2>
+      <button type="button" class="link" id="detail-close">Lukk</button>
+    </div>
+    <div id="detail-body"></div>
+  </section>
+
+  <section>
+    <div class="head"><h2>Finn aksje</h2></div>
+    <input id="search" class="search" list="tickers" placeholder="Søk blant alle aksjene" autocomplete="off">
+    <datalist id="tickers"></datalist>
+  </section>
+
+  <section>
+    <div class="head"><h2>Kjøpssignaler</h2><span class="muted small">minst 2 av 3 stemmer</span></div>
+    <ul class="list" id="buy-list"></ul>
+  </section>
+
+  <section>
+    <div class="head"><h2>Lengst under toppen nå</h2></div>
+    <ul class="list" id="fall-list"></ul>
+  </section>
+
+  <p class="muted small foot">Regelbaserte signaler fra Fallhøyde-jobben, ikke investeringsråd. Kurser fra Yahoo Finance, nyheter fra Google News, short fra Finanstilsynet. Oppdateres hver børsdag etter kl. 17.</p>
+</main>
+
+<template id="tpl-card">
+  <article class="card stock">
+    <div class="stock-head">
+      <div>
+        <div class="name"></div>
+        <div class="muted small ticker"></div>
+      </div>
+      <div class="price-box">
+        <div class="price"></div>
+        <div class="day small"></div>
+      </div>
+    </div>
+    <div class="spark"></div>
+    <dl class="facts"></dl>
+    <div class="chips sig"></div>
+    <div class="chips risk"></div>
+    <ul class="news"></ul>
+    <div class="actions"></div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
