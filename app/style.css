@@ -46,6 +46,13 @@ section { margin-top: 22px; }
 .news { list-style: none; margin: 10px 0 0; padding: 0; }
 .news li { border-top: 1px solid var(--line); padding: 8px 0; font-size: 14px; }
 .news a { color: var(--fg); text-decoration: none; } .news .small { display: block; }
+.msg summary { cursor: pointer; list-style: none; }
+.msg summary::-webkit-details-marker { display: none; }
+.msg summary::after { content: ' ▾'; color: var(--muted); }
+.msg[open] summary::after { content: ' ▴'; }
+.msg-text { white-space: pre-line; margin: 8px 0; padding: 10px 12px; background: var(--bg);
+  border-radius: 10px; font-size: 14px; line-height: 1.45; max-height: 60vh; overflow: auto; }
+.msg a { color: var(--accent); }
 .actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 4px; }
 .list { list-style: none; margin: 0; padding: 0; background: var(--card); border-radius: 14px; overflow: hidden; }
 .list li { display: flex; justify-content: space-between; align-items: center; gap: 10px;

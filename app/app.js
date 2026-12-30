@@ -147,7 +147,18 @@ function card(t, holding) {
     if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     const meta = el('span', {className: 'muted small', textContent: `${dato(nItem.dato)} · ${nItem.kilde || ''}`});
     if (nItem.type === 'børsmelding') meta.prepend(el('span', {className: 'chip flag', textContent: 'Børsmelding'}), ' ');
-    ul.append(el('li', {}, meta, a));
+    const li = el('li', {}, meta);
+    if (nItem.tekst || (nItem.vedlegg || []).length) {
+      // Børsmelding med tekst: trykk på tittelen for å lese den her.
+      const d = el('details', {className: 'msg'}, el('summary', {textContent: nItem.tittel || ''}));
+      if (nItem.tekst) d.append(el('div', {className: 'msg-text', textContent: nItem.tekst}));
+      if ((nItem.vedlegg || []).length) d.append(el('p', {className: 'muted small', textContent: 'Vedlegg: ' + nItem.vedlegg.join(', ')}));
+      if (url) d.append(el('a', {className: 'small', href: url, target: '_blank', rel: 'noopener noreferrer', textContent: 'Åpne på Newsweb'}));
+      li.append(d);
+    } else {
+      li.append(a);
+    }
+    ul.append(li);
   }
   if (!t.news.length) ul.append(el('li', {className: 'muted', textContent: 'Ingen nyheter funnet.'}));
 
