@@ -141,11 +141,13 @@ function card(t, holding) {
     if (f.utlost) risk.append(el('span', {className: 'chip flag', textContent: '⚠ ' + f.navn, title: f.forklaring || ''}));
   }
   const ul = c.querySelector('.news');
-  for (const nItem of t.news.slice(0, holding ? 4 : 6)) {
+  for (const nItem of t.news.slice(0, holding ? 8 : 6)) {
     const url = safeUrl(nItem.url);
     const a = el(url ? 'a' : 'span', {textContent: nItem.tittel || ''});
     if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-    ul.append(el('li', {}, el('span', {className: 'muted small', textContent: `${dato(nItem.dato)} · ${nItem.kilde || ''}`}), a));
+    const meta = el('span', {className: 'muted small', textContent: `${dato(nItem.dato)} · ${nItem.kilde || ''}`});
+    if (nItem.type === 'børsmelding') meta.prepend(el('span', {className: 'chip flag', textContent: 'Børsmelding'}), ' ');
+    ul.append(el('li', {}, meta, a));
   }
   if (!t.news.length) ul.append(el('li', {className: 'muted', textContent: 'Ingen nyheter funnet.'}));
 
