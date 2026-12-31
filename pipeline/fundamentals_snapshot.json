@@ -281,9 +281,9 @@
   },
   "BNOR.OL": {
     "price": 520.0,
-    "pe": 536.08246,
+    "pe": 530.61224,
     "marketCap": 13294945280.0,
-    "eps": 0.97,
+    "eps": 0.98,
     "dividendYieldTTM": 0.0068473285,
     "currentRatio": 0.554
   },
@@ -345,7 +345,7 @@
   "ENDUR.OL": {
     "price": 166.6,
     "pe": 37.022224,
-    "marketCap": 8819886080.0,
+    "marketCap": 8877156352.0,
     "eps": 4.5,
     "dividendYieldTTM": 0.004778973,
     "currentRatio": 0.956
